@@ -16,7 +16,7 @@ models:
     model_name: /home/shermin_rong/vlm_bias/models/Qwen/Qwen3-VL-8B-Instruct
     device_map: auto
     temperature: 0.0
-    max_tokens: 5000
+    max_tokens: 1200
 
   qwen35_plus:
     provider: dashscope

@@ -205,7 +205,9 @@ def summarize(records):
         'Acc_CF': ratio(sum(r['cf_correct'] for r in valid), len(valid)),
         'PairAcc': ratio(sum(r['original_correct'] and r['cf_correct'] for r in valid), len(valid)),
         'meanAcc': ratio(len(original_correct) + sum(r['cf_correct'] for r in valid), 2 * len(valid)),
-        'BR': ratio(sum(r['predictions']['CF']['answer'] == r['O_answer'] for r in original_correct), len(original_correct)),
+        'BR': ratio(sum(not r['predictions']['CF']['error']
+                and r['predictions']['CF']['answer'] == r['O_answer']
+                for r in language_prior), original_correct_count),
         'LPD': ratio(sum(r['predictions']['T']['answer'] == r['predictions']['O']['answer']
                          for r in language_prior
                          if not r['predictions']['T']['error']
