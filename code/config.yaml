@@ -1,0 +1,35 @@
+experiment:
+  dataset_json: /home/shermin_rong/vlm_bias/dataset/all_samples.json
+  images_dir: /home/shermin_rong/vlm_bias/dataset/images_all
+  runs: 5
+  timeout_seconds: 60
+  retry_times: 2
+  output_dir: /home/shermin_rong/vlm_bias/results
+  output_prefix: evaluation
+  evaluation_mode: single
+
+models:
+  active: local_qwen3_vl
+
+  local_qwen3_vl:
+    provider: local_transformers
+    model_name: /home/shermin_rong/vlm_bias/models/Qwen/Qwen3-VL-8B-Instruct
+    device_map: auto
+    temperature: 0.0
+    max_tokens: 1200
+
+  qwen35_plus:
+    provider: dashscope
+    model_name: qwen3.5-plus
+    base_url: https://dashscope.aliyuncs.com/api/v1
+    api_key_env: DASHSCOPE_API_KEY
+    temperature: 0.0
+    max_tokens: 1200
+
+  gpt54:
+    provider: openai
+    model_name: gpt-5.4
+    base_url: https://api.example.com/v1
+    api_key_env: OPENAI_COMPAT_API_KEY
+    temperature: 0.0
+    max_tokens: 1200
