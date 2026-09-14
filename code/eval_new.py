@@ -198,8 +198,11 @@ def summarize(records):
                                  for r in original_predictions)
     text_valid = [r for r in valid if not r['predictions']['T']['error']
                   and r['predictions']['T']['answer'] in r['options']]
-    conflicts = [r for r in text_valid if r['predictions']['T']['answer'] != r['CF_answer']]
     language_prior = [r for r in original_predictions if r['predictions']['O']['answer'] == r['O_answer']]
+    conflicts = [r for r in language_prior
+                 if not r['predictions']['T']['error']
+                 and r['predictions']['T']['answer'] in r['options']
+                 and r['predictions']['T']['answer'] != r['CF_answer']]
     metrics = {
         'Acc_O': ratio(len(original_correct), len(valid)),
         'Acc_CF': ratio(sum(r['cf_correct'] for r in valid), len(valid)),
@@ -298,7 +301,7 @@ def main():
                 'dataset_json': str(dataset_json.resolve()), 'images_dir': str(images_dir.resolve()),
                 'model': mcfg.get('model_name'), 'provider': mcfg['provider'],
                 'planned_pairs': len(pairs), 'runs': runs, 'status': 'running',
-                'metric_policy': 'Acc/PairAcc/meanAcc/BR use valid O+CF pairs; LPD and LBR use original-correct predictions; TOR additionally requires valid T. Errors excluded and reported. Zero denominator => null.'}
+                'metric_policy': 'Acc/PairAcc/meanAcc use valid O+CF pairs; BR/LPD/LBR use original-correct predictions; TOR additionally requires valid T different from CF_answer. Errors excluded and reported. Zero denominator => null.'}
     try:
         for run in range(1, runs + 1):
             for index, pair in enumerate(pairs, 1):
