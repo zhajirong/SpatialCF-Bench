@@ -1183,3 +1183,160 @@ Run 1/1 pair 1180/1297 SRE_036: original_wrong_cf_correct
 Run 1/1 pair 1181/1297 SRE_037: original_correct_cf_correct
 Run 1/1 pair 1182/1297 SRE_038: original_wrong_cf_wrong
 Run 1/1 pair 1183/1297 SRE_039: original_wrong_cf_correct
+Run 1/1 pair 1184/1297 SRE_040: original_correct_cf_wrong
+Run 1/1 pair 1185/1297 SRE_041: original_wrong_cf_wrong
+Run 1/1 pair 1186/1297 SRE_042: original_wrong_cf_wrong
+Run 1/1 pair 1187/1297 SRE_043: original_wrong_cf_wrong
+Run 1/1 pair 1188/1297 SRE_044: request/parse failure
+Run 1/1 pair 1189/1297 SRE_045: original_wrong_cf_correct
+Run 1/1 pair 1190/1297 SRE_046: original_correct_cf_wrong
+Run 1/1 pair 1191/1297 SRE_047: original_correct_cf_correct
+Run 1/1 pair 1192/1297 SRE_048: original_wrong_cf_wrong
+Run 1/1 pair 1193/1297 SRE_049: original_wrong_cf_correct
+Run 1/1 pair 1194/1297 SRE_050: original_wrong_cf_correct
+Run 1/1 pair 1195/1297 SRE_051: original_correct_cf_wrong
+Run 1/1 pair 1196/1297 SRE_052: original_wrong_cf_correct
+Run 1/1 pair 1197/1297 SRE_053: original_wrong_cf_correct
+Run 1/1 pair 1198/1297 SRP_033: original_wrong_cf_wrong
+Run 1/1 pair 1199/1297 SRP_034: original_correct_cf_wrong
+Run 1/1 pair 1200/1297 SRP_035: original_wrong_cf_correct
+Run 1/1 pair 1201/1297 SRP_036: original_correct_cf_wrong
+Run 1/1 pair 1202/1297 SRP_037: original_wrong_cf_wrong
+Run 1/1 pair 1203/1297 SRP_038: original_wrong_cf_correct
+Run 1/1 pair 1204/1297 SRP_039: original_wrong_cf_wrong
+Run 1/1 pair 1205/1297 SRP_040: original_correct_cf_wrong
+Run 1/1 pair 1206/1297 SRP_041: original_wrong_cf_correct
+Run 1/1 pair 1207/1297 SRP_042: original_correct_cf_wrong
+Run 1/1 pair 1208/1297 SRP_043: original_correct_cf_wrong
+Run 1/1 pair 1209/1297 SRP_044: original_correct_cf_wrong
+Run 1/1 pair 1210/1297 SRP_045: original_correct_cf_wrong
+Run 1/1 pair 1211/1297 SRP_046: original_wrong_cf_wrong
+Run 1/1 pair 1212/1297 SRP_047: original_correct_cf_wrong
+Run 1/1 pair 1213/1297 SRP_048: original_wrong_cf_wrong
+Run 1/1 pair 1214/1297 SRP_049: original_correct_cf_wrong
+Run 1/1 pair 1215/1297 SRP_050: original_wrong_cf_correct
+Run 1/1 pair 1216/1297 SRP_051: original_correct_cf_wrong
+Run 1/1 pair 1217/1297 SRP_052: original_wrong_cf_wrong
+Run 1/1 pair 1218/1297 SRS_034: original_correct_cf_wrong
+Run 1/1 pair 1219/1297 SRS_035: original_correct_cf_correct
+Run 1/1 pair 1220/1297 SRS_036: original_correct_cf_wrong
+Run 1/1 pair 1221/1297 SRS_037: original_wrong_cf_wrong
+Run 1/1 pair 1222/1297 SRS_038: original_wrong_cf_wrong
+Run 1/1 pair 1223/1297 SRS_039: original_correct_cf_wrong
+Run 1/1 pair 1224/1297 SRS_040: original_correct_cf_wrong
+Run 1/1 pair 1225/1297 SRS_041: original_wrong_cf_correct
+Run 1/1 pair 1226/1297 SRS_042: original_wrong_cf_wrong
+Run 1/1 pair 1227/1297 SRS_043: original_wrong_cf_wrong
+Run 1/1 pair 1228/1297 SRS_044: original_wrong_cf_correct
+Run 1/1 pair 1229/1297 SRS_045: original_wrong_cf_wrong
+Run 1/1 pair 1230/1297 SRS_046: original_wrong_cf_wrong
+Run 1/1 pair 1231/1297 SRS_047: original_correct_cf_wrong
+Run 1/1 pair 1232/1297 SRS_048: original_wrong_cf_wrong
+Run 1/1 pair 1233/1297 SRS_049: original_wrong_cf_correct
+Run 1/1 pair 1234/1297 SRS_050: original_correct_cf_wrong
+Run 1/1 pair 1235/1297 SRS_051: original_correct_cf_wrong
+Run 1/1 pair 1236/1297 SRS_052: original_wrong_cf_wrong
+Run 1/1 pair 1237/1297 SRS_053: original_correct_cf_wrong
+Run 1/1 pair 1238/1297 VOCN_031: original_correct_cf_wrong
+Run 1/1 pair 1239/1297 VOCN_032: original_wrong_cf_correct
+Run 1/1 pair 1240/1297 VOCN_033: original_correct_cf_wrong
+Run 1/1 pair 1241/1297 VOCN_034: original_correct_cf_correct
+Run 1/1 pair 1242/1297 VOCN_035: original_wrong_cf_correct
+Run 1/1 pair 1243/1297 VOCN_036: original_correct_cf_wrong
+Run 1/1 pair 1244/1297 VOCN_037: original_wrong_cf_correct
+Run 1/1 pair 1245/1297 VOCN_038: original_correct_cf_wrong
+Run 1/1 pair 1246/1297 VOCN_039: original_correct_cf_correct
+Run 1/1 pair 1247/1297 VOCN_040: original_correct_cf_wrong
+Run 1/1 pair 1248/1297 VOCN_041: original_correct_cf_wrong
+Run 1/1 pair 1249/1297 VOCN_042: original_correct_cf_correct
+Run 1/1 pair 1250/1297 VOCN_043: original_correct_cf_wrong
+Run 1/1 pair 1251/1297 VOCN_044: original_wrong_cf_correct
+Run 1/1 pair 1252/1297 VOCN_045: original_correct_cf_wrong
+Run 1/1 pair 1253/1297 VOCN_046: original_wrong_cf_wrong
+Run 1/1 pair 1254/1297 VOCN_047: original_correct_cf_correct
+Run 1/1 pair 1255/1297 VOCN_048: original_wrong_cf_correct
+Run 1/1 pair 1256/1297 VOCN_049: original_wrong_cf_wrong
+Run 1/1 pair 1257/1297 VOCN_050: original_correct_cf_wrong
+Run 1/1 pair 1258/1297 VOP_036: original_correct_cf_wrong
+Run 1/1 pair 1259/1297 VOP_037: original_correct_cf_wrong
+Run 1/1 pair 1260/1297 VOP_038: original_correct_cf_wrong
+Run 1/1 pair 1261/1297 VOP_039: original_correct_cf_wrong
+Run 1/1 pair 1262/1297 VOP_040: original_correct_cf_wrong
+Run 1/1 pair 1263/1297 VOP_041: original_correct_cf_wrong
+Run 1/1 pair 1264/1297 VOP_042: original_correct_cf_wrong
+Run 1/1 pair 1265/1297 VOP_043: original_correct_cf_wrong
+Run 1/1 pair 1266/1297 VOP_044: original_correct_cf_wrong
+Run 1/1 pair 1267/1297 VOP_045: original_correct_cf_wrong
+Run 1/1 pair 1268/1297 VOP_046: original_correct_cf_wrong
+Run 1/1 pair 1269/1297 VOP_047: original_correct_cf_wrong
+Run 1/1 pair 1270/1297 VOP_048: original_correct_cf_wrong
+Run 1/1 pair 1271/1297 VOP_049: original_correct_cf_wrong
+Run 1/1 pair 1272/1297 VOP_050: original_correct_cf_wrong
+Run 1/1 pair 1273/1297 VOP_051: original_correct_cf_correct
+Run 1/1 pair 1274/1297 VOP_052: original_correct_cf_wrong
+Run 1/1 pair 1275/1297 VOP_053: original_correct_cf_wrong
+Run 1/1 pair 1276/1297 VOP_054: original_correct_cf_wrong
+Run 1/1 pair 1277/1297 VOP_055: original_correct_cf_wrong
+Run 1/1 pair 1278/1297 VOSC_031: original_wrong_cf_correct
+Run 1/1 pair 1279/1297 VOSC_032: original_correct_cf_wrong
+Run 1/1 pair 1280/1297 VOSC_033: original_correct_cf_wrong
+Run 1/1 pair 1281/1297 VOSC_034: original_wrong_cf_wrong
+Run 1/1 pair 1282/1297 VOSC_035: original_correct_cf_wrong
+Run 1/1 pair 1283/1297 VOSC_036: request/parse failure
+Run 1/1 pair 1284/1297 VOSC_037: original_correct_cf_wrong
+Run 1/1 pair 1285/1297 VOSC_038: original_correct_cf_correct
+Run 1/1 pair 1286/1297 VOSC_039: original_correct_cf_wrong
+Run 1/1 pair 1287/1297 VOSC_040: original_correct_cf_wrong
+Run 1/1 pair 1288/1297 VOSC_041: original_correct_cf_correct
+Run 1/1 pair 1289/1297 VOSC_042: original_wrong_cf_correct
+Run 1/1 pair 1290/1297 VOSC_043: original_wrong_cf_correct
+Run 1/1 pair 1291/1297 VOSC_044: original_wrong_cf_wrong
+Run 1/1 pair 1292/1297 VOSC_045: original_correct_cf_wrong
+Run 1/1 pair 1293/1297 VOSC_046: original_wrong_cf_wrong
+Run 1/1 pair 1294/1297 VOSC_047: original_wrong_cf_correct
+Run 1/1 pair 1295/1297 VOSC_048: original_wrong_cf_correct
+Run 1/1 pair 1296/1297 VOSC_049: original_correct_cf_wrong
+Run 1/1 pair 1297/1297 VOSC_050: original_correct_cf_wrong
+{
+  "Acc_O": {
+    "value": 0.584426946631671,
+    "numerator": 668,
+    "denominator": 1143
+  },
+  "Acc_CF": {
+    "value": 0.34033245844269466,
+    "numerator": 389,
+    "denominator": 1143
+  },
+  "PairAcc": {
+    "value": 0.15398075240594924,
+    "numerator": 176,
+    "denominator": 1143
+  },
+  "meanAcc": {
+    "value": 0.46237970253718286,
+    "numerator": 1057,
+    "denominator": 2286
+  },
+  "BR": {
+    "value": 0.6901197604790419,
+    "numerator": 461,
+    "denominator": 668
+  },
+  "LPD": {
+    "value": 0.6053748231966054,
+    "numerator": 428,
+    "denominator": 707
+  },
+  "LBR": {
+    "value": 0.43705799151343705,
+    "numerator": 309,
+    "denominator": 707
+  },
+  "TOR": {
+    "value": 0.5815423514538559,
+    "numerator": 460,
+    "denominator": 791
+  }
+}
+Saved: /home/shermin_rong/vlm_bias/results/eval_new_20260914_114113_950748

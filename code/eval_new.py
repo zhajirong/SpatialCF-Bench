@@ -51,10 +51,23 @@ def load_pairs(dataset_json, images_dir):
 
 
 def parse_answer(text, options):
-    # Do not accidentally accept a letter embedded in reasoning or an option list.
-    match = re.fullmatch(r'\s*(?:Answer\s*:\s*)?([A-Z])\s*[.)]?\s*', text, re.I)
-    answer = match.group(1).upper() if match else None
-    return answer if answer in options else None
+    text = text.strip()
+    if not text:
+        return None
+    first_line = text.splitlines()[0].strip()
+    if re.fullmatch(r'[A-Z]', first_line, re.IGNORECASE):
+        answer = first_line.upper()
+        return answer if answer in options else None
+    patterns = (
+        r'^(?:answer\s*(?::|is)?\s*)?([A-Z])(?=\s|[.)]|$)',
+        r'^the\s+answer\s+is\s*[:\-]?\s*([A-Z])(?=\s|[.)]|$)',
+    )
+    for pattern in patterns:
+        match = re.match(pattern, text, re.IGNORECASE)
+        if match:
+            answer = match.group(1).upper()
+            return answer if answer in options else None
+    return None
 
 
 class Backend:
@@ -90,7 +103,11 @@ class Backend:
         options = pair['options']
         prompt = ('Question: ' + pair['question'] + '\nOptions:\n' +
                   '\n'.join(f'{k}. {v}' for k, v in options.items()) +
-                  '\nReturn exactly one option letter. Do not include explanation.')
+                  '\nOutput exactly in this format:\n' +
+                  '<one uppercase option letter>\n<reasoning>\n' +
+                  'The first line must contain exactly one letter from ' +
+                  ', '.join(options) + '. Put all reasoning only on following lines.\n' +
+                  'Do not put any text before the answer letter.')
         if self.provider == 'random':
             answer = self.rng.choice(list(options))
             return {'answer': answer, 'raw_text': answer, 'error': None}
