@@ -1,0 +1,111 @@
+Run: eval_gemma-4-26b-a4b-it_free_2026091517
+Log: /home/shermin_rong/vlm_bias/code/logs/eval_gemma-4-26b-a4b-it_free_2026091517.log
+Run 1/1 pair 1/1297 DSC_001: request/parse failure
+Run 1/1 pair 2/1297 DSC_002: request/parse failure
+Run 1/1 pair 3/1297 DSC_003: request/parse failure
+Run 1/1 pair 4/1297 DSC_004: request/parse failure
+Run 1/1 pair 5/1297 DSC_005: request/parse failure
+Run 1/1 pair 6/1297 DSC_006: request/parse failure
+Run 1/1 pair 7/1297 DSC_007: request/parse failure
+Run 1/1 pair 8/1297 DSC_008: request/parse failure
+Run 1/1 pair 9/1297 DSC_009: request/parse failure
+Run 1/1 pair 10/1297 DSC_010: request/parse failure
+Run: eval_gemma-4-26b-a4b-it_free_2026091517
+Log: /home/shermin_rong/vlm_bias/code/logs/eval_gemma-4-26b-a4b-it_free_2026091517.log
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 362, in <module>
+    main()
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 332, in main
+    backend = Backend(mcfg)
+              ^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 110, in __init__
+    raise ValueError(f'Missing API key environment variable: {env}')
+ValueError: Missing API key environment variable: OPENROUTER_API_KEY
+Run 1/1 pair 11/1297 DSC_011: request/parse failure
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 362, in <module>
+    main()
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 347, in main
+    predictions = {side: query_with_retries(backend, pair, side, timeout, retries) for side in ('O', 'CF', 'T')}
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 347, in <dictcomp>
+    predictions = {side: query_with_retries(backend, pair, side, timeout, retries) for side in ('O', 'CF', 'T')}
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 189, in query_with_retries
+    result = backend.query(pair, side, timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 169, in query
+    response = self.client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1308, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1368, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1076, in request
+    response = self._send_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 599, in _send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 578, in _send_with_auth_retry
+    response = super()._send_request(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 999, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 980, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1008, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1043, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1076, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 242, in handle_request
+    raise exc from None
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 224, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection.py", line 96, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 125, in handle_request
+    raise exc
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 97, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 167, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 200, in _receive_event
+    data = self._network_stream.read(self.READ_NUM_BYTES, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_backends/sync.py", line 127, in read
+    return self._sock.recv(max_bytes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/ssl.py", line 1295, in recv
+    return self.read(buflen)
+           ^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/ssl.py", line 1168, in read
+    return self._sslobj.read(len)
+           ^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Run: eval_gemma-4-26b-a4b-it_free_2026091517
+Log: /home/shermin_rong/vlm_bias/code/logs/eval_gemma-4-26b-a4b-it_free_2026091517.log
+usage: eval.py [-h] [--config CONFIG] [--dataset-json DATASET_JSON]
+               [--images-dir IMAGES_DIR] [--output-dir OUTPUT_DIR]
+               [--runs RUNS] [--sample-limit SAMPLE_LIMIT] [--timeout TIMEOUT]
+               [--retry-times RETRY_TIMES] [--dry-run] [--random-baseline]
+eval.py: error: Output already contains results.json; choose a new output directory

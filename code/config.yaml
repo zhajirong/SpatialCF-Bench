@@ -9,7 +9,7 @@ experiment:
   evaluation_mode: single
 
 models:
-  active: local_qwen3_vl
+  active: gemma4
 
   local_qwen3_vl:
     provider: local_transformers
@@ -31,5 +31,13 @@ models:
     model_name: gpt-5.4
     base_url: https://api.example.com/v1
     api_key_env: OPENAI_COMPAT_API_KEY
+    temperature: 0.0
+    max_tokens: 1200
+
+  gemma4:
+    provider: openrouter
+    model_name: google/gemma-4-26b-a4b-it:free
+    base_url: https://openrouter.ai/api/v1/chat/completions
+    api_key_env: OPENROUTER_API_KEY
     temperature: 0.0
     max_tokens: 1200

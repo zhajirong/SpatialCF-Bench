@@ -1,0 +1,22 @@
+Run: eval_gemma-4-26b-a4b-it_free_2026091515
+Log: /home/shermin_rong/vlm_bias/code/logs/eval_gemma-4-26b-a4b-it_free_2026091515.log
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 353, in <module>
+    main()
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 323, in main
+    backend = Backend(mcfg)
+              ^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 120, in __init__
+    raise ValueError(f'Unsupported provider: {self.provider}')
+ValueError: Unsupported provider: openrouer
+Run: eval_gemma-4-26b-a4b-it_free_2026091515
+Log: /home/shermin_rong/vlm_bias/code/logs/eval_gemma-4-26b-a4b-it_free_2026091515.log
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 353, in <module>
+    main()
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 323, in main
+    backend = Backend(mcfg)
+              ^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 120, in __init__
+    raise ValueError(f'Unsupported provider: {self.provider}')
+ValueError: Unsupported provider: openrouter

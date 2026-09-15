@@ -10,12 +10,32 @@ import os
 from pathlib import Path
 import random
 import re
+import sys
 import time
 
 CATEGORIES = (
     'original_wrong_cf_correct', 'original_correct_cf_wrong',
     'original_wrong_cf_wrong', 'original_correct_cf_correct',
 )
+
+
+class Tee:
+    def __init__(self, *streams):
+        self.streams = streams
+
+    def write(self, value):
+        for stream in self.streams:
+            stream.write(value)
+            stream.flush()
+
+    def flush(self):
+        for stream in self.streams:
+            stream.flush()
+
+
+def model_label(model_cfg):
+    name = Path(str(model_cfg.get('model_name', 'model'))).name or 'model'
+    return re.sub(r'[^A-Za-z0-9_.-]+', '_', name)
 
 
 def load_pairs(dataset_json, images_dir):
@@ -81,16 +101,25 @@ class Backend:
             self.processor = AutoProcessor.from_pretrained(cfg['model_name'])
             self.model = Qwen3VLForConditionalGeneration.from_pretrained(
                 cfg['model_name'], dtype='auto', device_map=cfg.get('device_map', 'auto'))
-        elif self.provider in ('openai', 'dashscope'):
+        elif self.provider in ('openai', 'openrouter', 'dashscope'):
             env = cfg.get('api_key_env', 'OPENAI_API_KEY')
             if not re.fullmatch(r'[A-Za-z_][A-Za-z0-9_]*', env):
                 raise ValueError('api_key_env must be an environment variable name')
             key = os.environ.get(env)
             if not key:
                 raise ValueError(f'Missing API key environment variable: {env}')
-            if self.provider == 'openai':
+            if self.provider in ('openai', 'openrouter'):
                 from openai import OpenAI
-                self.client = OpenAI(api_key=key, base_url=cfg.get('base_url'), max_retries=0)
+                base_url = cfg.get('base_url')
+                if base_url:
+                    base_url = re.sub(r'/chat/completions/?$', '', base_url)
+                headers = {}
+                if cfg.get('http_referer'):
+                    headers['HTTP-Referer'] = cfg['http_referer']
+                if cfg.get('x_title'):
+                    headers['X-Title'] = cfg['x_title']
+                self.client = OpenAI(api_key=key, base_url=base_url,
+                                     default_headers=headers or None, max_retries=0)
             else:
                 import dashscope
                 self.dashscope, self.key = dashscope, key
@@ -133,7 +162,7 @@ class Backend:
             uri = f'data:{mime};base64,' + base64.b64encode(path.read_bytes()).decode('ascii')
         kwargs = dict(model=self.cfg['model_name'], temperature=self.cfg.get('temperature', 0.0),
                       max_tokens=self.cfg.get('max_tokens', 64), timeout=timeout)
-        if self.provider == 'openai':
+        if self.provider in ('openai', 'openrouter'):
             content = [{'type': 'text', 'text': prompt}]
             if uri:
                 content.insert(0, {'type': 'image_url', 'image_url': {'url': uri}})
@@ -281,6 +310,17 @@ def main():
         pairs = pairs[:args.sample_limit]
     if not pairs:
         parser.error('No samples selected')
+    mcfg = cfg['models'][cfg['models']['active']]
+    run_stamp = datetime.now().strftime('%Y%m%d%H')
+    run_name = f'eval_{model_label(mcfg)}_{run_stamp}'
+    logs_dir = here / 'logs'
+    logs_dir.mkdir(parents=True, exist_ok=True)
+    log_path = logs_dir / f'{run_name}.log'
+    log_file = log_path.open('a', encoding='utf-8', buffering=1)
+    sys.stdout = Tee(sys.stdout, log_file)
+    sys.stderr = Tee(sys.stderr, log_file)
+    print(f'Run: {run_name}')
+    print(f'Log: {log_path.resolve()}')
     if args.dry_run:
         print(f'Validated {len(pairs)} pairs / {2 * len(pairs)} images. No model calls made.')
         return
@@ -289,10 +329,9 @@ def main():
     retries = args.retry_times if args.retry_times is not None else int(ecfg.get('retry_times', 2))
     if runs < 1 or timeout <= 0 or retries < 0:
         parser.error('runs/timeout must be positive and retry-times nonnegative')
-    mcfg = cfg['models'][cfg['models']['active']]
     backend = Backend(mcfg)
-    output_root = Path(ecfg.get('output_dir', here.parent / 'results'))
-    output = args.output_dir or output_root / ('eval_new_' + datetime.now().strftime('%Y%m%d_%H%M%S_%f'))
+    output_root = here.parent / 'results'
+    output = args.output_dir or output_root / run_name
     output.mkdir(parents=True, exist_ok=True)
     if (output / 'results.json').exists():
         parser.error('Output already contains results.json; choose a new output directory')
