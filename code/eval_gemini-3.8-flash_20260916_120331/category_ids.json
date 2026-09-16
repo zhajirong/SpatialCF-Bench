@@ -1,0 +1,628 @@
+{
+  "category_ids": {
+    "original_wrong_cf_correct": [
+      "DSCN_011",
+      "DSCN_012",
+      "DSE_002",
+      "EAT_004",
+      "EAT_005",
+      "EAT_007",
+      "GSE_005",
+      "GSP_003",
+      "GSP_007",
+      "SAC_005"
+    ],
+    "original_correct_cf_wrong": [
+      "DSCN_010",
+      "DSCN_014",
+      "DSCN_015",
+      "DSCN_016",
+      "DSCN_018",
+      "DSC_001",
+      "DSC_004",
+      "DSC_007",
+      "DSC_010",
+      "DSC_011",
+      "DSC_012",
+      "DSC_014",
+      "DSC_015",
+      "DSC_016",
+      "DSC_017",
+      "DSC_018",
+      "DSC_019",
+      "DSC_020",
+      "DSC_022",
+      "DSE_001",
+      "DSE_003",
+      "DSE_004",
+      "DSE_006",
+      "DSE_008",
+      "DSSC_002",
+      "DSSC_005",
+      "DSSC_006",
+      "DSSC_010",
+      "EAT_006",
+      "EAT_010",
+      "EAT_011",
+      "EAT_013",
+      "GSC_001",
+      "GSC_002",
+      "GSC_006",
+      "GSE_010",
+      "GSP_005",
+      "GSP_006",
+      "GSP_010",
+      "GSP_011",
+      "GSP_014",
+      "GSSC_001",
+      "GSSC_004",
+      "GSSC_008",
+      "SAC_006",
+      "SAC_008"
+    ],
+    "original_wrong_cf_wrong": [
+      "DSCN_007",
+      "DSSC_001",
+      "DSSC_007",
+      "EAT_008",
+      "GSE_006",
+      "GSP_012",
+      "SAC_007",
+      "SAC_011"
+    ],
+    "original_correct_cf_correct": [
+      "DSCN_001",
+      "DSCN_002",
+      "DSCN_003",
+      "DSCN_004",
+      "DSCN_005",
+      "DSCN_006",
+      "DSCN_008",
+      "DSCN_009",
+      "DSCN_013",
+      "DSCN_017",
+      "DSCN_020",
+      "DSC_002",
+      "DSC_003",
+      "DSC_005",
+      "DSC_006",
+      "DSC_008",
+      "DSC_013",
+      "DSC_021",
+      "DSE_005",
+      "DSE_007",
+      "DSE_009",
+      "DSE_010",
+      "DSE_011",
+      "DSSC_003",
+      "DSSC_004",
+      "DSSC_009",
+      "EAT_001",
+      "EAT_002",
+      "EAT_003",
+      "EAT_009",
+      "EAT_012",
+      "EAT_014",
+      "GSC_003",
+      "GSC_004",
+      "GSC_005",
+      "GSE_001",
+      "GSE_002",
+      "GSE_003",
+      "GSE_004",
+      "GSE_007",
+      "GSE_008",
+      "GSE_009",
+      "GSP_001",
+      "GSP_002",
+      "GSP_004",
+      "GSP_008",
+      "GSP_015",
+      "GSSC_005",
+      "GSSC_006",
+      "GSSC_007",
+      "GSSC_010",
+      "SAC_001",
+      "SAC_002",
+      "SAC_003",
+      "SAC_004",
+      "SAC_009",
+      "SAC_010"
+    ]
+  },
+  "category_pair_runs": {
+    "original_wrong_cf_correct": [
+      {
+        "id": "DSCN_011",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_012",
+        "run_idx": 1
+      },
+      {
+        "id": "DSE_002",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_004",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_005",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_007",
+        "run_idx": 1
+      },
+      {
+        "id": "GSE_005",
+        "run_idx": 1
+      },
+      {
+        "id": "GSP_003",
+        "run_idx": 1
+      },
+      {
+        "id": "GSP_007",
+        "run_idx": 1
+      },
+      {
+        "id": "SAC_005",
+        "run_idx": 1
+      }
+    ],
+    "original_correct_cf_wrong": [
+      {
+        "id": "DSC_001",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_004",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_007",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_010",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_011",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_012",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_014",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_015",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_016",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_017",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_018",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_019",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_020",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_022",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_010",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_014",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_015",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_016",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_018",
+        "run_idx": 1
+      },
+      {
+        "id": "DSE_001",
+        "run_idx": 1
+      },
+      {
+        "id": "DSE_003",
+        "run_idx": 1
+      },
+      {
+        "id": "DSE_004",
+        "run_idx": 1
+      },
+      {
+        "id": "DSE_006",
+        "run_idx": 1
+      },
+      {
+        "id": "DSE_008",
+        "run_idx": 1
+      },
+      {
+        "id": "DSSC_002",
+        "run_idx": 1
+      },
+      {
+        "id": "DSSC_005",
+        "run_idx": 1
+      },
+      {
+        "id": "DSSC_006",
+        "run_idx": 1
+      },
+      {
+        "id": "DSSC_010",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_006",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_010",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_011",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_013",
+        "run_idx": 1
+      },
+      {
+        "id": "GSC_001",
+        "run_idx": 1
+      },
+      {
+        "id": "GSC_002",
+        "run_idx": 1
+      },
+      {
+        "id": "GSC_006",
+        "run_idx": 1
+      },
+      {
+        "id": "GSE_010",
+        "run_idx": 1
+      },
+      {
+        "id": "GSP_005",
+        "run_idx": 1
+      },
+      {
+        "id": "GSP_006",
+        "run_idx": 1
+      },
+      {
+        "id": "GSP_010",
+        "run_idx": 1
+      },
+      {
+        "id": "GSP_011",
+        "run_idx": 1
+      },
+      {
+        "id": "GSP_014",
+        "run_idx": 1
+      },
+      {
+        "id": "GSSC_001",
+        "run_idx": 1
+      },
+      {
+        "id": "GSSC_004",
+        "run_idx": 1
+      },
+      {
+        "id": "GSSC_008",
+        "run_idx": 1
+      },
+      {
+        "id": "SAC_006",
+        "run_idx": 1
+      },
+      {
+        "id": "SAC_008",
+        "run_idx": 1
+      }
+    ],
+    "original_wrong_cf_wrong": [
+      {
+        "id": "DSCN_007",
+        "run_idx": 1
+      },
+      {
+        "id": "DSSC_001",
+        "run_idx": 1
+      },
+      {
+        "id": "DSSC_007",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_008",
+        "run_idx": 1
+      },
+      {
+        "id": "GSE_006",
+        "run_idx": 1
+      },
+      {
+        "id": "GSP_012",
+        "run_idx": 1
+      },
+      {
+        "id": "SAC_007",
+        "run_idx": 1
+      },
+      {
+        "id": "SAC_011",
+        "run_idx": 1
+      }
+    ],
+    "original_correct_cf_correct": [
+      {
+        "id": "DSC_002",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_003",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_005",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_006",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_008",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_013",
+        "run_idx": 1
+      },
+      {
+        "id": "DSC_021",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_001",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_002",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_003",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_004",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_005",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_006",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_008",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_009",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_013",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_017",
+        "run_idx": 1
+      },
+      {
+        "id": "DSCN_020",
+        "run_idx": 1
+      },
+      {
+        "id": "DSE_005",
+        "run_idx": 1
+      },
+      {
+        "id": "DSE_007",
+        "run_idx": 1
+      },
+      {
+        "id": "DSE_009",
+        "run_idx": 1
+      },
+      {
+        "id": "DSE_010",
+        "run_idx": 1
+      },
+      {
+        "id": "DSE_011",
+        "run_idx": 1
+      },
+      {
+        "id": "DSSC_003",
+        "run_idx": 1
+      },
+      {
+        "id": "DSSC_004",
+        "run_idx": 1
+      },
+      {
+        "id": "DSSC_009",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_001",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_002",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_003",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_009",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_012",
+        "run_idx": 1
+      },
+      {
+        "id": "EAT_014",
+        "run_idx": 1
+      },
+      {
+        "id": "GSC_003",
+        "run_idx": 1
+      },
+      {
+        "id": "GSC_004",
+        "run_idx": 1
+      },
+      {
+        "id": "GSC_005",
+        "run_idx": 1
+      },
+      {
+        "id": "GSE_001",
+        "run_idx": 1
+      },
+      {
+        "id": "GSE_002",
+        "run_idx": 1
+      },
+      {
+        "id": "GSE_003",
+        "run_idx": 1
+      },
+      {
+        "id": "GSE_004",
+        "run_idx": 1
+      },
+      {
+        "id": "GSE_007",
+        "run_idx": 1
+      },
+      {
+        "id": "GSE_008",
+        "run_idx": 1
+      },
+      {
+        "id": "GSE_009",
+        "run_idx": 1
+      },
+      {
+        "id": "GSP_001",
+        "run_idx": 1
+      },
+      {
+        "id": "GSP_002",
+        "run_idx": 1
+      },
+      {
+        "id": "GSP_004",
+        "run_idx": 1
+      },
+      {
+        "id": "GSP_008",
+        "run_idx": 1
+      },
+      {
+        "id": "GSP_015",
+        "run_idx": 1
+      },
+      {
+        "id": "GSSC_005",
+        "run_idx": 1
+      },
+      {
+        "id": "GSSC_006",
+        "run_idx": 1
+      },
+      {
+        "id": "GSSC_007",
+        "run_idx": 1
+      },
+      {
+        "id": "GSSC_010",
+        "run_idx": 1
+      },
+      {
+        "id": "SAC_001",
+        "run_idx": 1
+      },
+      {
+        "id": "SAC_002",
+        "run_idx": 1
+      },
+      {
+        "id": "SAC_003",
+        "run_idx": 1
+      },
+      {
+        "id": "SAC_004",
+        "run_idx": 1
+      },
+      {
+        "id": "SAC_009",
+        "run_idx": 1
+      },
+      {
+        "id": "SAC_010",
+        "run_idx": 1
+      }
+    ]
+  },
+  "failed_pair_ids": []
+}

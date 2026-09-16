@@ -1,0 +1,193 @@
+# 多模型并行评测专用配置；由 eval_multi.py 默认读取。
+experiment:
+  dataset_json: /home/shermin_rong/vlm_bias/dataset/all_samples_v2.json
+  images_dir: /home/shermin_rong/vlm_bias/dataset/images_all
+  runs: 1 # 5
+  timeout_seconds: 120  
+  retry_times: 2
+  evaluation_mode: single  # 当前仅支持单选题；每题评估 O、CF、T 三种输入
+  sample_limit: 0  # 0 表示全部样本
+  dry_run: false  # true 仅校验数据，不加载模型或调用 API
+  logs_dir: logs
+  retry_backoff_base: 2
+  retry_backoff_max: 8
+  model_workers: 1  # 同时运行的模型数；一个本地模型加一个 API 模型建议设为 2
+
+models:
+  # active 可写单个名称，也可写名称列表。多个本地模型并行可能造成 GPU 显存不足。
+  active:
+    - local_qwen3_vl_8b
+    # - local_qwen3_vl_2b
+
+  # ---------------- Local VLMs ----------------
+  local_qwen3_vl_8b:
+    provider: local_transformers
+    model_name: /home/shermin_rong/vlm_bias/models/Qwen/Qwen3-VL-8B-Instruct
+    adapter: hf_chat_template
+    chat_template_kwargs: {}
+    model_class: Qwen3VLForConditionalGeneration
+    processor_class: AutoProcessor
+    model_kwargs:
+      dtype: auto
+      device_map: auto
+    processor_kwargs: {}
+    generation_kwargs: {}  # 可添加 top_p 等 generate 参数；采样由 temperature 控制
+    temperature: 0.0
+    max_tokens: 1200
+
+  local_qwen3_vl_2b:
+    provider: local_transformers
+    model_name: /home/shermin_rong/vlm_bias/models/Qwen/Qwen3-VL-2B-Instruct
+    adapter: hf_chat_template
+    chat_template_kwargs: {}
+    model_class: AutoModelForVision2Seq
+    processor_class: AutoProcessor
+    model_kwargs:
+      dtype: auto
+      device_map: auto
+    processor_kwargs: {}
+    generation_kwargs: {}  # 可添加 top_p 等 generate 参数；采样由 temperature 控制
+    temperature: 0.0
+    max_tokens: 1200
+  
+  local_internvl3:
+    provider: local_transformers
+    adapter: internvl_chat  # 原版 InternVL3；HF 转换版需使用对应适配器
+    model_name: /home/shermin_rong/vlm_bias/models/InternVL/InternVL3-8B
+    model_class: AutoModel
+    model_kwargs:
+      dtype: bfloat16
+      device_map: cuda:0  # 单卡需容纳整个模型；多卡需按官方示例配置 device_map 字典
+      trust_remote_code: true
+      low_cpu_mem_usage: true
+      use_flash_attn: false
+    tokenizer_kwargs:
+      trust_remote_code: true
+      use_fast: false
+    image_preprocess:
+      image_size: 448
+      max_tiles: 12
+      use_thumbnail: true
+      mean: [0.485, 0.456, 0.406]
+      std: [0.229, 0.224, 0.225]
+    generation_kwargs: {}
+    temperature: 0.0
+    max_tokens: 1200
+
+  local_minicpm_4.6:
+    provider: local_transformers
+    model_name: /home/shermin_rong/vlm_bias/models/MiniCPM/MiniCPM-V-4.6
+    adapter: hf_chat_template
+    chat_template_kwargs:
+        downsample_mode: "4x"
+        max_slice_nums: 36
+    model_class: AutoModel
+    processor_class: AutoProcessor
+    model_kwargs:
+        dtype: auto
+        device_map: auto
+        trust_remote_code: true
+    processor_kwargs:
+        trust_remote_code: true
+    generation_kwargs: {}
+    temperature: 0.0
+    max_tokens: 1200
+
+
+  random_baseline:
+    provider: random
+    model_name: random-baseline
+    seed: 42
+    temperature: 0.0
+    max_tokens: 1200
+
+  # ---------------- Quanzil VLMs ----------------
+  gemini-3.8-flash:
+    provider: openai
+    model_name: gemini-3.8-flash
+    base_url: https://quanzil.com/v1/chat/completions
+    api_key_env: QUANZIL_API_KEY
+    temperature: 0.0
+    max_tokens: 1200
+
+  qwen35_plus:
+    provider: dashscope
+    model_name: qwen3.5-plus
+    base_url: https://dashscope.aliyuncs.com/api/v1
+    api_key_env: DASHSCOPE_API_KEY
+    temperature: 0.0
+    max_tokens: 1200
+
+  gpt54:
+    provider: openai
+    model_name: gpt-5.4
+    base_url: https://api.example.com/v1
+    api_key_env: OPENAI_COMPAT_API_KEY
+    temperature: 0.0
+    max_tokens: 1200
+
+  # ---------------- OpenRouter VLMs ----------------
+  qwen2_5_vl_72b_free:
+    provider: openrouter
+    extra_body: {}  # 可配置 reasoning/provider 等扩展参数；不自动更换模型
+    model_name: qwen/qwen-2.5-vl-72b-instruct:free
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    temperature: 0.0
+    max_tokens: 1200
+    http_referer: https://localhost
+    x_title: VLM-Spatial-Bias-Eval
+
+  gemma_3_27b_free:
+    provider: openrouter
+    extra_body: {}  # 可配置 reasoning/provider 等扩展参数；不自动更换模型
+    model_name: google/gemma-3-27b-it:free
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    temperature: 0.0
+    max_tokens: 1200
+    http_referer: https://localhost
+    x_title: VLM-Spatial-Bias-Eval
+
+
+# 所有模型共用同一协议；O/CF 仅图片不同，T 仅改变输入条件说明。
+# 不向模型提供 O/CF 标签、正确答案、偏置分类或前一轮答案。
+input_context:
+  image: |-
+    One image is provided. Answer the question about this image.
+    Use the visible evidence and the reference frame specified in the question.
+  text: |-
+    No image is provided in this trial. Select the most plausible answer from the
+    question and options alone. Do not claim to have observed an image.
+    Make one best-effort choice even when visual evidence would normally be needed;
+    absence of an image alone does not imply that an object is absent or occluded.
+
+# 占位符：input_context、question、options、option_letters。
+# 输出答案在前、简短证据在后；不要求长篇思维链，以减少截断和格式偏移。
+prompt_template: |-
+  You are answering a single-choice question about spatial understanding.
+  {input_context}
+
+  Task requirements:
+  - Identify the exact target objects and the relation or property being asked about.
+  - Follow the question's stated reference frame and decision rule. Distinguish
+    image-plane position or projected size from scene depth, physical size, and
+    object-centered orientation. Do not substitute one quantity for another.
+  - Choose the one option that best answers the question. If an option explicitly
+    describes insufficient visibility, select it only when supported by the available
+    evidence. Treat all option letters equally.
+  - Provide a brief justification relevant to the requested spatial judgment.
+    Do not restate every option or provide a long analysis.
+
+  Question:
+  {question}
+
+  Options:
+  {options}
+
+  Response requirements:
+  Write exactly two lines, with no Markdown, code fences, or additional headings.
+  Begin the first line directly with "Answer:"; do not print "Line 1" or any prefix.
+  Use this exact structure:
+  Answer: <one uppercase letter from {option_letters}>
+  Evidence: <one or two concise sentences supporting your choice>

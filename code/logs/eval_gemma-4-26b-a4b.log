@@ -1,8 +1,0 @@
-nohup: ignoring input
-Run: eval_gemma-4-26b-a4b-it_free_2026091517
-Log: /home/shermin_rong/vlm_bias/code/logs/eval_gemma-4-26b-a4b-it_free_2026091517.log
-usage: eval.py [-h] [--config CONFIG] [--dataset-json DATASET_JSON]
-               [--images-dir IMAGES_DIR] [--output-dir OUTPUT_DIR]
-               [--runs RUNS] [--sample-limit SAMPLE_LIMIT] [--timeout TIMEOUT]
-               [--retry-times RETRY_TIMES] [--dry-run] [--random-baseline]
-eval.py: error: Output already contains results.json; choose a new output directory

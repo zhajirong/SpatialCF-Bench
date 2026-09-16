@@ -12,11 +12,14 @@ import random
 import re
 import sys
 import time
+import traceback
+from collections import Counter
 
 CATEGORIES = (
     'original_wrong_cf_correct', 'original_correct_cf_wrong',
     'original_wrong_cf_wrong', 'original_correct_cf_correct',
 )
+OPTION_LETTERS = ('A', 'B', 'C', 'D')
 
 
 class Tee:
@@ -54,8 +57,11 @@ def load_pairs(dataset_json, images_dir):
             raise ValueError(f'{sid}: only single-choice is supported')
         if not isinstance(p['question'], str) or not p['question'].strip():
             raise ValueError(f'{sid}: empty question')
-        if not p['options'] or any(not re.fullmatch('[A-Z]', k) for k in p['options']):
-            raise ValueError(f'{sid}: options must use single uppercase letter keys')
+        if not isinstance(p.get('options'), dict) or set(p['options']) != set(OPTION_LETTERS):
+            raise ValueError(f'{sid}: options must contain exactly A, B, C and D')
+        if any(not isinstance(p['options'][key], str) or not p['options'][key].strip()
+               for key in OPTION_LETTERS):
+            raise ValueError(f'{sid}: option text must be a nonempty string')
         for side in ('O', 'CF'):
             if p[f'{side}_answer'] not in p['options']:
                 raise ValueError(f'{sid}: invalid {side} answer')
@@ -71,23 +77,115 @@ def load_pairs(dataset_json, images_dir):
 
 
 def parse_answer(text, options):
-    text = text.strip()
-    if not text:
+    if not isinstance(text, str) or not text.strip():
         return None
-    first_line = text.splitlines()[0].strip()
-    if re.fullmatch(r'[A-Z]', first_line, re.IGNORECASE):
-        answer = first_line.upper()
-        return answer if answer in options else None
-    patterns = (
-        r'^(?:answer\s*(?::|is)?\s*)?([A-Z])(?=\s|[.)]|$)',
-        r'^the\s+answer\s+is\s*[:\-]?\s*([A-Z])(?=\s|[.)]|$)',
-    )
-    for pattern in patterns:
-        match = re.match(pattern, text, re.IGNORECASE)
+    # Internal thinking is not a final answer; never pick a letter out of prose.
+    text = re.sub(r'<think>.*?</think>', '', text, flags=re.S | re.I).strip()
+    if re.search(r'<think>', text, re.I):
+        return None
+    lines = [re.sub(r'[*`_]', '', line).strip() for line in text.splitlines()]
+    answers = []
+    for line in lines:
+        match = re.fullmatch(
+            r'(?:(?:line|第)\s*1\s*(?::|：)\s*)?'
+            r'(?:final\s+answer|answer|the\s+answer|答案)\s*(?::|：|is)\s*'
+            r'\(?([A-D])\)?[.!。]?', line, re.I)
         if match:
-            answer = match.group(1).upper()
-            return answer if answer in options else None
-    return None
+            answers.append(match.group(1).upper())
+    first = next((line for line in lines if line), '')
+    match = re.fullmatch(r'\(?([A-D])\)?[.)]?', first, re.I)
+    if not match:
+        match = re.match(r'^([A-D])[.)]\s+', first, re.I)
+    if match:
+        answers.append(match.group(1).upper())
+    # Accept a JSON object only when the entire reply is that object.
+    try:
+        obj = json.loads(re.sub(r'^```(?:json)?\s*|\s*```$', '', text, flags=re.I))
+        if isinstance(obj, dict) and isinstance(obj.get('answer'), str):
+            answers.append(obj['answer'].strip().upper())
+    except (ValueError, TypeError):
+        pass
+    unique = set(answers)
+    return next(iter(unique)) if len(unique) == 1 and next(iter(unique)) in options else None
+
+
+def text_content(content):
+    if isinstance(content, str):
+        return content
+    if isinstance(content, list):
+        return '\n'.join(x['text'] for x in content
+                         if isinstance(x, dict) and isinstance(x.get('text'), str))
+    return ''
+
+
+def prediction(text, options, finish_reason=None, **details):
+    answer = parse_answer(text, options)
+    error = None if answer else ('empty_content' if not text.strip() else 'invalid_answer')
+    if error and finish_reason == 'length':
+        error += '_length'
+    return dict(answer=answer, raw_text=text, error=error,
+                error_type='response' if error else None,
+                finish_reason=finish_reason, **details)
+
+
+def parse_chat_response(payload, options):
+    choices = payload.get('choices') or []
+    choice = choices[0] if choices else {}
+    message = choice.get('message') or {}
+    result = prediction(text_content(message.get('content')), options,
+                        choice.get('finish_reason'), response_id=payload.get('id'),
+                        response_model=payload.get('model'), response_provider=payload.get('provider'),
+                        usage=payload.get('usage'), reasoning=message.get('reasoning'),
+                        reasoning_details=message.get('reasoning_details'))
+    api_error = payload.get('error') or choice.get('error')
+    if api_error or not choices:
+        result.update(answer=None, error='api_error: ' + json.dumps(api_error) if api_error else 'missing_choices',
+                      error_type='request')
+    elif message.get('refusal') or choice.get('finish_reason') == 'content_filter':
+        result.update(answer=None, error='content_filter_or_refusal', error_type='response')
+    return result
+
+
+def build_prompt(cfg, pair, side):
+    return cfg['prompt_template'].format(
+        question=pair['question'],
+        options='\n'.join(f'{key}. {pair["options"][key]}' for key in OPTION_LETTERS),
+        option_letters=', '.join(OPTION_LETTERS),
+        input_context=cfg['input_context']['text' if side == 'T' else 'image'])
+
+
+def internvl_tiles(image, cfg):
+    """Choose a tile grid close to the source aspect ratio, then add a global view."""
+    width, height = image.size
+    size, maximum = cfg['image_size'], cfg['max_tiles']
+    candidates = [(cols, rows) for cols in range(1, maximum + 1)
+                  for rows in range(1, maximum + 1) if cols * rows <= maximum]
+    # For equal aspect mismatch, larger grids are useful only for large source images.
+    def rank(grid):
+        cols, rows = grid
+        area = cols * rows
+        adequate = width * height > 0.5 * size * size * area
+        return (abs(width / height - cols / rows), -area if adequate else area)
+    cols, rows = min(candidates, key=rank)
+    resized = image.resize((cols * size, rows * size))
+    tiles = [resized.crop((x * size, y * size, (x + 1) * size, (y + 1) * size))
+             for y in range(rows) for x in range(cols)]
+    if cfg['use_thumbnail'] and len(tiles) > 1:
+        tiles.append(image.resize((size, size)))
+    return tiles
+
+
+def internvl_pixels(path, cfg):
+    import numpy as np
+    import torch
+    from PIL import Image
+    with Image.open(path) as source:
+        tiles = internvl_tiles(source.convert('RGB'), cfg)
+    mean = np.asarray(cfg['mean'], dtype=np.float32)
+    std = np.asarray(cfg['std'], dtype=np.float32)
+    arrays = [((np.asarray(tile, dtype=np.float32) / 255 - mean) / std).transpose(2, 0, 1)
+              for tile in tiles]
+    return torch.from_numpy(np.stack(arrays))
 
 
 class Backend:
@@ -95,14 +193,28 @@ class Backend:
         self.cfg = cfg
         self.provider = cfg['provider']
         if self.provider == 'random':
-            self.rng = random.Random(cfg.get('seed', 42))
+            self.rng = random.Random(cfg['seed'])
         elif self.provider == 'local_transformers':
-            from transformers import AutoProcessor, Qwen3VLForConditionalGeneration
-            self.processor = AutoProcessor.from_pretrained(cfg['model_name'])
-            self.model = Qwen3VLForConditionalGeneration.from_pretrained(
-                cfg['model_name'], dtype='auto', device_map=cfg.get('device_map', 'auto'))
+            import torch
+            import transformers
+            self.adapter = cfg['adapter']
+            model_kwargs = dict(cfg['model_kwargs'])
+            for key in ('dtype', 'torch_dtype'):
+                if model_kwargs.get(key) not in (None, 'auto'):
+                    model_kwargs[key] = getattr(torch, model_kwargs[key])
+            model_class = getattr(transformers, cfg['model_class'])
+            self.model = model_class.from_pretrained(cfg['model_name'], **model_kwargs).eval()
+            if self.adapter == 'internvl_chat':
+                self.tokenizer = transformers.AutoTokenizer.from_pretrained(
+                    cfg['model_name'], **cfg['tokenizer_kwargs'])
+                if not callable(getattr(self.model, 'chat', None)):
+                    raise ValueError('internvl_chat requires an original InternVL model exposing model.chat')
+            else:
+                processor_class = getattr(transformers, cfg['processor_class'])
+                self.processor = processor_class.from_pretrained(
+                    cfg['model_name'], **cfg['processor_kwargs'])
         elif self.provider in ('openai', 'openrouter', 'dashscope'):
-            env = cfg.get('api_key_env', 'OPENAI_API_KEY')
+            env = cfg['api_key_env']
             if not re.fullmatch(r'[A-Za-z_][A-Za-z0-9_]*', env):
                 raise ValueError('api_key_env must be an environment variable name')
             key = os.environ.get(env)
@@ -130,45 +242,27 @@ class Backend:
 
     def query(self, pair, side, timeout):
         options = pair['options']
-        prompt = ('Question: ' + pair['question'] + '\nOptions:\n' +
-                  '\n'.join(f'{k}. {v}' for k, v in options.items()) +
-                  '\nOutput exactly in this format:\n' +
-                  '<one uppercase option letter>\n<reasoning>\n' +
-                  'The first line must contain exactly one letter from ' +
-                  ', '.join(options) + '. Put all reasoning only on following lines.\n' +
-                  'Do not put any text before the answer letter.')
+        prompt = build_prompt(self.cfg, pair, side)
         if self.provider == 'random':
             answer = self.rng.choice(list(options))
             return {'answer': answer, 'raw_text': answer, 'error': None}
         if self.provider == 'local_transformers':
-            content = [{'type': 'text', 'text': prompt}]
-            if side != 'T':
-                content.insert(0, {'type': 'image', 'image': pair[f'{side}_resolved_path']})
-            messages = [{'role': 'user', 'content': content}]
-            inputs = self.processor.apply_chat_template(
-                messages, tokenize=True, add_generation_prompt=True,
-                return_dict=True, return_tensors='pt')
-            inputs = inputs.to(self.model.device)
-            generated_ids = self.model.generate(
-                **inputs, max_new_tokens=self.cfg.get('max_tokens', 64))
-            new_ids = generated_ids[:, inputs.input_ids.shape[1]:]
-            text = self.processor.batch_decode(new_ids, skip_special_tokens=True)[0]
-            answer = parse_answer(text, options)
-            return {'answer': answer, 'raw_text': text, 'error': None if answer else 'invalid_answer'}
+            return self.query_local(pair, side, prompt, timeout)
         uri = None
         if side != 'T':
             path = Path(pair[f'{side}_resolved_path'])
             mime = mimetypes.guess_type(path.name)[0] or 'image/png'
             uri = f'data:{mime};base64,' + base64.b64encode(path.read_bytes()).decode('ascii')
-        kwargs = dict(model=self.cfg['model_name'], temperature=self.cfg.get('temperature', 0.0),
-                      max_tokens=self.cfg.get('max_tokens', 64), timeout=timeout)
+        kwargs = dict(model=self.cfg['model_name'], temperature=self.cfg['temperature'],
+                      max_tokens=self.cfg['max_tokens'], timeout=timeout)
         if self.provider in ('openai', 'openrouter'):
             content = [{'type': 'text', 'text': prompt}]
             if uri:
                 content.insert(0, {'type': 'image_url', 'image_url': {'url': uri}})
             response = self.client.chat.completions.create(
-                messages=[{'role': 'user', 'content': content}], **kwargs)
-            text = response.model_dump()['choices'][0]['message'].get('content') or ''
+                messages=[{'role': 'user', 'content': content}],
+                extra_body=self.cfg.get('extra_body', {}), **kwargs)
+            return parse_chat_response(response.model_dump(), options)
         else:
             content = [{'text': prompt}]
             if uri:
@@ -177,22 +271,82 @@ class Backend:
                 api_key=self.key, messages=[{'role': 'user', 'content': content}], **kwargs)
             if response.status_code != 200:
                 raise RuntimeError(f'DashScope status {response.status_code}: {response.message}')
-            text = ''.join(x.get('text', '') for x in response.output.choices[0].message.content)
-        answer = parse_answer(text, options)
-        return {'answer': answer, 'raw_text': text, 'error': None if answer else 'invalid_answer'}
+            text = text_content(response.output.choices[0].message.content)
+        return prediction(text, options)
 
 
-def query_with_retries(backend, pair, side, timeout, retries):
-    result = None
+    def query_local(self, pair, side, prompt, timeout):
+        import torch
+        generation = dict(self.cfg['generation_kwargs'])
+        generation.update(max_new_tokens=self.cfg['max_tokens'],
+                          do_sample=self.cfg['temperature'] > 0)
+        if self.adapter == 'hf_chat_template' and 'pad_token_id' not in generation:
+            tokenizer = getattr(self.processor, 'tokenizer', None)
+            pad_token_id = getattr(tokenizer, 'pad_token_id', None)
+            if pad_token_id is None:
+                pad_token_id = getattr(tokenizer, 'eos_token_id', None)
+            if pad_token_id is not None:
+                generation['pad_token_id'] = pad_token_id
+        if generation['do_sample']:
+            generation['temperature'] = self.cfg['temperature']
+        else:
+            for key in ('temperature', 'top_p', 'top_k', 'min_p', 'typical_p'):
+                generation.pop(key, None)
+        # Transformers max_time is a soft generation limit, not a hard load/preprocess timeout.
+        generation['max_time'] = timeout
+        with torch.inference_mode():
+            if self.adapter == 'internvl_chat':
+                pixels = None
+                if side != 'T':
+                    pixels = internvl_pixels(pair[f'{side}_resolved_path'], self.cfg['image_preprocess'])
+                    vision_param = next(self.model.vision_model.parameters())
+                    pixels = pixels.to(device=vision_param.device, dtype=vision_param.dtype)
+                    prompt = '<image>\n' + prompt
+                text = self.model.chat(self.tokenizer, pixels, prompt, generation,
+                                       history=None, return_history=False)
+                return prediction(text, pair['options'])
+            content = [{'type': 'text', 'text': prompt}]
+            if side != 'T':
+                content.insert(0, {'type': 'image', 'image': pair[f'{side}_resolved_path']})
+            inputs = self.processor.apply_chat_template(
+                [{'role': 'user', 'content': content}], tokenize=True, add_generation_prompt=True,
+                return_dict=True, return_tensors='pt', **self.cfg['chat_template_kwargs'])
+            inputs = inputs.to(self.model.device)
+            generated = self.model.generate(**inputs, **generation)
+            ids = generated.sequences if hasattr(generated, 'sequences') else generated
+            if not getattr(self.model.config, 'is_encoder_decoder', False):
+                ids = ids[:, inputs.input_ids.shape[1]:]
+            text = self.processor.batch_decode(ids, skip_special_tokens=True)[0]
+            finish = 'length' if ids.shape[1] >= self.cfg['max_tokens'] else None
+            return prediction(text, pair['options'], finish)
+
+
+def query_with_retries(backend, pair, side, timeout, retries, backoff_base, backoff_max):
+    attempts = []
     for attempt in range(retries + 1):
+        started = time.monotonic()
         try:
             result = backend.query(pair, side, timeout)
         except Exception as exc:
-            result = {'answer': None, 'raw_text': '', 'error': f'{type(exc).__name__}: {exc}'}
+            result = {'answer': None, 'raw_text': '', 'error': f'{type(exc).__name__}: {exc}',
+                      'error_type': 'inference' if backend.provider == 'local_transformers' else 'request',
+                      'traceback': traceback.format_exc(),
+                      'status_code': getattr(exc, 'status_code', None)}
+        result['elapsed_seconds'] = time.monotonic() - started
+        attempts.append(dict(result))
         if not result['error']:
             break
+        print(f"Failure id={pair['id']} side={side} attempt={attempt + 1}: "
+              f"{result['error']} finish_reason={result.get('finish_reason')} "
+              f"raw_text={result['raw_text'][:240]!r}", flush=True)
+        if result.get('traceback'):
+            print(result['traceback'], flush=True)
+        # A local API/type/shape error is deterministic; repetition will not repair it.
+        if result.get('error_type') == 'inference' or result.get('status_code') in (400, 401, 403, 404, 422):
+            break
         if attempt < retries:
-            time.sleep(min(2 ** attempt, 8))
+            time.sleep(min(backoff_base ** attempt, backoff_max))
+    result['attempts'] = attempts
     return result
 
 
@@ -254,6 +408,9 @@ def summarize(records):
     }
     return {'total_pair_runs': len(records), 'valid_pair_runs': len(valid),
             'failed_pair_runs': len(records) - len(valid), 'valid_text_pair_runs': len(text_valid),
+            'failure_counts': dict(Counter(
+                f"{side}:{r['predictions'][side]['error']}" for r in records
+                for side in ('O', 'CF', 'T') if r['predictions'][side]['error'])),
             'metrics': metrics,
             'category_counts': {k: sum(r['category'] == k for r in valid) for k in CATEGORIES},
             'category_ids': {k: sorted({r['id'] for r in valid if r['category'] == k}) for k in CATEGORIES},
@@ -281,39 +438,102 @@ def save_output(output, records, metadata):
     return payload
 
 
+def load_config(path):
+    """Read all runtime settings from YAML; relative paths use its directory."""
+    import yaml
+    path = Path(path).resolve()
+    cfg = yaml.safe_load(path.read_text(encoding='utf-8'))
+    if not isinstance(cfg, dict):
+        raise ValueError('Config must be a YAML mapping')
+    ecfg = cfg['experiment']
+    for key in ('runs', 'sample_limit', 'retry_times'):
+        value = ecfg[key]
+        minimum = 1 if key == 'runs' else 0
+        if type(value) is not int or value < minimum:
+            raise ValueError(f'experiment.{key} must be an integer >= {minimum}')
+    for key in ('timeout_seconds', 'retry_backoff_base', 'retry_backoff_max'):
+        value = ecfg[key]
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or not 0 < value < float('inf'):
+            raise ValueError(f'experiment.{key} must be finite and positive')
+    if type(ecfg['dry_run']) is not bool:
+        raise ValueError('experiment.dry_run must be true or false')
+    if ecfg['evaluation_mode'] != 'single':
+        raise ValueError('Only evaluation_mode: single (single-choice) is supported')
+    for key in ('dataset_json', 'images_dir', 'logs_dir'):
+        value = Path(ecfg[key]).expanduser()
+        ecfg[key] = str((path.parent / value).resolve())
+    active = cfg['models']['active']
+    if active == 'active' or active not in cfg['models']:
+        raise ValueError(f'Unknown active model: {active}')
+    mcfg = cfg['models'][active]
+    if mcfg['provider'] not in ('random', 'local_transformers', 'openai', 'openrouter', 'dashscope'):
+        raise ValueError(f"Unsupported provider: {mcfg['provider']}")
+    if not isinstance(mcfg['model_name'], str) or not mcfg['model_name'].strip():
+        raise ValueError('model_name must be a nonempty string')
+    if type(mcfg['max_tokens']) is not int or mcfg['max_tokens'] < 1:
+        raise ValueError('max_tokens must be a positive integer')
+    temperature = mcfg['temperature']
+    if isinstance(temperature, bool) or not isinstance(temperature, (int, float)) or not 0 <= temperature < float('inf'):
+        raise ValueError('temperature must be finite and nonnegative')
+    if not isinstance(mcfg.get('extra_body', {}), dict):
+        raise ValueError('extra_body must be a mapping')
+    if {'model', 'messages', 'stream', 'temperature', 'max_tokens'} & mcfg.get('extra_body', {}).keys():
+        raise ValueError('extra_body cannot override primary request fields')
+    if mcfg['provider'] == 'local_transformers':
+        if mcfg['adapter'] not in ('hf_chat_template', 'internvl_chat'):
+            raise ValueError('Unknown local adapter')
+        for key in ('model_kwargs', 'generation_kwargs'):
+            if not isinstance(mcfg[key], dict):
+                raise ValueError(f'{key} must be a mapping')
+        if mcfg['adapter'] == 'internvl_chat':
+            if mcfg['model_class'] != 'AutoModel':
+                raise ValueError('Original InternVL uses model_class: AutoModel')
+            if not isinstance(mcfg['tokenizer_kwargs'], dict):
+                raise ValueError('tokenizer_kwargs must be a mapping')
+            image_cfg = mcfg['image_preprocess']
+            for key in ('image_size', 'max_tiles'):
+                if type(image_cfg[key]) is not int or image_cfg[key] < 1:
+                    raise ValueError(f'image_preprocess.{key} must be a positive integer')
+            if type(image_cfg['use_thumbnail']) is not bool:
+                raise ValueError('use_thumbnail must be a boolean')
+            for key in ('mean', 'std'):
+                if len(image_cfg[key]) != 3 or any(not isinstance(x, (int, float)) for x in image_cfg[key]):
+                    raise ValueError(f'{key} must have three numeric values')
+            if any(x <= 0 for x in image_cfg['std']):
+                raise ValueError('std must be positive')
+        else:
+            for key in ('processor_class', 'processor_kwargs', 'chat_template_kwargs'):
+                if key not in mcfg:
+                    raise ValueError(f'Local model is missing {key}')
+    mcfg['prompt_template'] = cfg['prompt_template']
+    mcfg['input_context'] = cfg['input_context']
+    prompt_fixture = {'question': 'test',
+                      'options': {key: f'option {key}' for key in OPTION_LETTERS}}
+    for side in ('O', 'T'):
+        build_prompt(mcfg, prompt_fixture, side)
+    return cfg, ecfg, mcfg
+
+
 def main():
     here = Path(__file__).resolve().parent
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--config', type=Path, default=here / 'config.yaml')
-    parser.add_argument('--dataset-json', type=Path)
-    parser.add_argument('--images-dir', type=Path)
-    parser.add_argument('--output-dir', type=Path)
-    parser.add_argument('--runs', type=int)
-    parser.add_argument('--sample-limit', type=int, default=0)
-    parser.add_argument('--timeout', type=float)
-    parser.add_argument('--retry-times', type=int)
-    parser.add_argument('--dry-run', action='store_true', help='Validate all selected pairs without model calls')
-    parser.add_argument('--random-baseline', action='store_true', help='Offline pipeline check; no model/API calls')
+    parser.add_argument('--config', type=Path, default=here / 'config.yaml',
+                        help='All experiment and model settings are read from this YAML file')
     args = parser.parse_args()
-    if args.sample_limit < 0:
-        parser.error('--sample-limit must be >= 0')
-    if args.random_baseline:
-        cfg = {'experiment': {}, 'models': {'active': 'random', 'random': {'provider': 'random', 'model_name': 'random-baseline', 'seed': 42}}}
-    else:
-        import yaml
-        cfg = yaml.safe_load(args.config.read_text(encoding='utf-8'))
-    ecfg = cfg.get('experiment', {})
-    dataset_json = args.dataset_json or Path(ecfg.get('dataset_json', here.parent / 'dataset/all_samples_merged.json'))
-    images_dir = args.images_dir or Path(ecfg.get('images_dir', here.parent / 'dataset/images_new'))
+    try:
+        cfg, ecfg, mcfg = load_config(args.config)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+        parser.error(f'Invalid config: {exc}')
+    dataset_json = Path(ecfg['dataset_json'])
+    images_dir = Path(ecfg['images_dir'])
     pairs = load_pairs(dataset_json, images_dir)
-    if args.sample_limit:
-        pairs = pairs[:args.sample_limit]
+    if ecfg['sample_limit']:
+        pairs = pairs[:ecfg['sample_limit']]
     if not pairs:
         parser.error('No samples selected')
-    mcfg = cfg['models'][cfg['models']['active']]
-    run_stamp = datetime.now().strftime('%Y%m%d%H')
-    run_name = f'eval_{model_label(mcfg)}_{run_stamp}'
-    logs_dir = here / 'logs'
+    run_stamp = datetime.now().strftime('%Y%m%d_%H%M%S')
+    run_name = f"eval_{model_label(mcfg)}_{run_stamp}"
+    logs_dir = Path(ecfg['logs_dir'])
     logs_dir.mkdir(parents=True, exist_ok=True)
     log_path = logs_dir / f'{run_name}.log'
     log_file = log_path.open('a', encoding='utf-8', buffering=1)
@@ -321,20 +541,18 @@ def main():
     sys.stderr = Tee(sys.stderr, log_file)
     print(f'Run: {run_name}')
     print(f'Log: {log_path.resolve()}')
-    if args.dry_run:
+    if ecfg['dry_run']:
         print(f'Validated {len(pairs)} pairs / {2 * len(pairs)} images. No model calls made.')
         return
-    runs = args.runs if args.runs is not None else int(ecfg.get('runs', 1))
-    timeout = args.timeout if args.timeout is not None else float(ecfg.get('timeout_seconds', 60))
-    retries = args.retry_times if args.retry_times is not None else int(ecfg.get('retry_times', 2))
-    if runs < 1 or timeout <= 0 or retries < 0:
-        parser.error('runs/timeout must be positive and retry-times nonnegative')
-    backend = Backend(mcfg)
-    output_root = here.parent / 'results'
-    output = args.output_dir or output_root / run_name
+    runs = ecfg['runs']
+    timeout = ecfg['timeout_seconds']
+    retries = ecfg['retry_times']
+    output = here / run_name
     output.mkdir(parents=True, exist_ok=True)
     if (output / 'results.json').exists():
         parser.error('Output already contains results.json; choose a new output directory')
+    write_json(output / 'config_snapshot.json', cfg)
+    backend = Backend(mcfg)
     records = []
     metadata = {'generated_at': datetime.now(timezone.utc).isoformat(),
                 'dataset_json': str(dataset_json.resolve()), 'images_dir': str(images_dir.resolve()),
@@ -344,10 +562,11 @@ def main():
     try:
         for run in range(1, runs + 1):
             for index, pair in enumerate(pairs, 1):
-                predictions = {side: query_with_retries(backend, pair, side, timeout, retries) for side in ('O', 'CF', 'T')}
+                predictions = {side: query_with_retries(backend, pair, side, timeout, retries,
+                                                        ecfg['retry_backoff_base'], ecfg['retry_backoff_max']) for side in ('O', 'CF', 'T')}
                 records.append(make_record(pair, run, predictions))
                 save_output(output, records, metadata)
-                print(f'Run {run}/{runs} pair {index}/{len(pairs)} {pair["id"]}: {records[-1]["category"] or "request/parse failure"}', flush=True)
+                print(f'Run {run}/{runs} pair {index}/{len(pairs)} {pair["id"]}: {records[-1]["category"] or "failed (see per-side diagnostics)"}', flush=True)
     except BaseException:
         metadata['status'] = 'interrupted'
         save_output(output, records, metadata)
@@ -355,6 +574,7 @@ def main():
     metadata['status'] = 'complete'
     result = save_output(output, records, metadata)
     print(json.dumps(result['metrics'], indent=2))
+    print('Failure counts:', json.dumps(result['failure_counts'], ensure_ascii=False))
     print(f'Saved: {output.resolve()}')
 
 

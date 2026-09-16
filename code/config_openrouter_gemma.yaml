@@ -1,0 +1,17 @@
+experiment:
+  dataset_json: /home/shermin_rong/vlm_bias/dataset/all_samples_v2.json
+  images_dir: /home/shermin_rong/vlm_bias/dataset/images_all
+  runs: 5
+  timeout_seconds: 60
+  retry_times: 2
+  output_dir: /home/shermin_rong/vlm_bias/results
+  output_prefix: evaluation
+  evaluation_mode: single
+  request_interval: 4
+models:
+  active: openrouter_gemma
+  openrouter_gemma:
+    provider: openrouter
+    model_name: google/gemma-4-26b-a4b-it:free
+    max_tokens: 4096
+    reasoning_enabled: true

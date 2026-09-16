@@ -1,0 +1,48 @@
+Run: evaluation_Qwen3-VL-8B-Instruct_20260916_102959_623793
+Log: /home/shermin_rong/vlm_bias/code/logs/evaluation_Qwen3-VL-8B-Instruct_20260916_102959_623793.log
+Loading weights:   0%|          | 0/750 [00:00<?, ?it/s]Loading weights:   0%|          | 1/750 [00:00<02:56,  4.25it/s]Loading weights:   0%|          | 2/750 [00:25<3:06:58, 15.00s/it]Loading weights:   1%|          | 4/750 [00:27<1:16:28,  6.15s/it]Loading weights:   1%|          | 5/750 [00:30<1:06:37,  5.37s/it]Loading weights:   1%|          | 6/750 [00:33<54:13,  4.37s/it]  Loading weights:   1%|1         | 9/750 [00:33<24:12,  1.96s/it]Loading weights:   1%|1         | 10/750 [00:34<20:47,  1.69s/it]Loading weights:   1%|1         | 11/750 [00:34<17:46,  1.44s/it]Loading weights:   2%|1         | 13/750 [00:35<11:21,  1.08it/s]Loading weights:   2%|2         | 15/750 [00:37<12:07,  1.01it/s]Loading weights:   2%|2         | 16/750 [00:39<15:51,  1.30s/it]Loading weights:   2%|2         | 17/750 [00:42<18:32,  1.52s/it]Loading weights:   3%|2         | 20/750 [00:42<09:53,  1.23it/s]Loading weights:   3%|2         | 21/750 [00:43<09:51,  1.23it/s]Loading weights:   3%|3         | 23/750 [00:44<08:41,  1.39it/s]Loading weights:   3%|3         | 24/750 [00:44<07:29,  1.62it/s]Loading weights:   3%|3         | 26/750 [00:45<07:59,  1.51it/s]Loading weights:   4%|3         | 27/750 [00:47<10:51,  1.11it/s]Loading weights:   4%|3         | 28/750 [00:49<14:27,  1.20s/it]Loading weights:   4%|4         | 31/750 [00:50<07:58,  1.50it/s]Loading weights:   4%|4         | 32/750 [00:50<07:45,  1.54it/s]Loading weights:   5%|4         | 34/750 [00:51<06:31,  1.83it/s]Loading weights:   5%|4         | 35/750 [00:51<05:37,  2.12it/s]Loading weights:   5%|4         | 36/750 [00:52<06:08,  1.94it/s]Loading weights:   6%|6         | 45/750 [00:52<01:39,  7.05it/s]Loading weights:   7%|6         | 50/750 [00:52<01:09, 10.12it/s]Loading weights:   8%|8         | 60/750 [00:52<00:37, 18.44it/s]Loading weights:   9%|9         | 70/750 [00:52<00:25, 26.92it/s]Loading weights:  10%|#         | 76/750 [00:53<00:21, 30.70it/s]Loading weights:  11%|#1        | 83/750 [00:53<00:18, 35.31it/s]Loading weights:  12%|#2        | 93/750 [00:53<00:14, 45.09it/s]Loading weights:  14%|#3        | 103/750 [00:53<00:12, 53.35it/s]Loading weights:  15%|#4        | 110/750 [00:53<00:12, 52.74it/s]Loading weights:  16%|#5        | 117/750 [00:53<00:12, 49.12it/s]Loading weights:  17%|#6        | 126/750 [00:53<00:11, 53.86it/s]Loading weights:  18%|#8        | 136/750 [00:53<00:10, 59.18it/s]Loading weights:  19%|#9        | 143/750 [00:54<00:09, 60.76it/s]Loading weights:  20%|##        | 150/750 [00:54<00:10, 58.98it/s]Loading weights:  21%|##1       | 159/750 [00:54<00:09, 64.46it/s]Loading weights:  23%|##2       | 169/750 [00:54<00:08, 68.96it/s]Loading weights:  24%|##3       | 177/750 [00:54<00:08, 67.60it/s]Loading weights:  25%|##4       | 184/750 [00:54<00:09, 60.89it/s]Loading weights:  26%|##5       | 192/750 [00:54<00:09, 60.85it/s]Loading weights:  27%|##6       | 202/750 [00:54<00:08, 65.58it/s]Loading weights:  28%|##7       | 209/750 [00:55<00:08, 64.96it/s]Loading weights:  29%|##8       | 216/750 [00:55<00:09, 58.91it/s]Loading weights:  30%|###       | 225/750 [00:55<00:08, 62.60it/s]Loading weights:  31%|###1      | 235/750 [00:55<00:07, 67.46it/s]Loading weights:  32%|###2      | 242/750 [00:55<00:07, 66.33it/s]Loading weights:  33%|###3      | 249/750 [00:55<00:09, 54.48it/s]Loading weights:  34%|###4      | 258/750 [00:55<00:08, 59.00it/s]Loading weights:  36%|###5      | 268/750 [00:56<00:07, 64.55it/s]Loading weights:  37%|###6      | 275/750 [00:56<00:07, 60.69it/s]Loading weights:  38%|###7      | 282/750 [00:56<00:08, 57.95it/s]Loading weights:  39%|###8      | 291/750 [00:56<00:07, 62.17it/s]Loading weights:  40%|####      | 301/750 [00:56<00:06, 66.53it/s]Loading weights:  41%|####1     | 308/750 [00:56<00:06, 65.95it/s]Loading weights:  42%|####2     | 315/750 [00:56<00:07, 58.30it/s]Loading weights:  43%|####3     | 324/750 [00:56<00:06, 62.46it/s]Loading weights:  45%|####4     | 334/750 [00:57<00:05, 69.49it/s]Loading weights:  46%|####5     | 342/750 [00:57<00:06, 67.66it/s]Loading weights:  47%|####6     | 349/750 [00:57<00:06, 63.97it/s]Loading weights:  48%|####7     | 357/750 [00:57<00:06, 64.87it/s]Loading weights:  49%|####8     | 367/750 [00:57<00:05, 70.70it/s]Loading weights:  50%|#####     | 375/750 [00:57<00:05, 69.04it/s]Loading weights:  51%|#####     | 382/750 [00:57<00:05, 63.19it/s]Loading weights:  52%|#####2    | 390/750 [00:57<00:05, 63.02it/s]Loading weights:  54%|#####4    | 408/750 [00:58<00:03, 92.47it/s]Loading weights:  64%|######3   | 479/750 [00:58<00:01, 255.40it/s]Loading weights:  73%|#######3  | 549/750 [00:58<00:00, 372.31it/s]Loading weights:  81%|########1 | 611/750 [00:58<00:00, 439.02it/s]Loading weights:  92%|#########1| 689/750 [00:58<00:00, 535.37it/s]Loading weights:  99%|#########9| 745/750 [00:58<00:00, 424.41it/s]Loading weights: 100%|##########| 750/750 [00:58<00:00, 12.78it/s] 
+Run 1/1 pair 1/1 DSC_001: original_correct_cf_wrong
+{
+  "Acc_O": {
+    "value": 1.0,
+    "numerator": 1,
+    "denominator": 1
+  },
+  "Acc_CF": {
+    "value": 0.0,
+    "numerator": 0,
+    "denominator": 1
+  },
+  "PairAcc": {
+    "value": 0.0,
+    "numerator": 0,
+    "denominator": 1
+  },
+  "meanAcc": {
+    "value": 0.5,
+    "numerator": 1,
+    "denominator": 2
+  },
+  "BR": {
+    "value": 1.0,
+    "numerator": 1,
+    "denominator": 1
+  },
+  "LPD": {
+    "value": 1.0,
+    "numerator": 1,
+    "denominator": 1
+  },
+  "LBR": {
+    "value": 1.0,
+    "numerator": 1,
+    "denominator": 1
+  },
+  "TOR": {
+    "value": 1.0,
+    "numerator": 1,
+    "denominator": 1
+  }
+}
+Failure counts: {}
+Saved: /home/shermin_rong/vlm_bias/results/evaluation_Qwen3-VL-8B-Instruct_20260916_102959_623793
