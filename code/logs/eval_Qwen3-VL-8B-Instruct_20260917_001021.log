@@ -1,0 +1,139 @@
+Active models: ['local_qwen3_vl']
+Model workers: 1
+Log: /home/shermin_rong/vlm_bias/code/logs/eval_Qwen3-VL-8B-Instruct_20260917_001021.log
+[local_qwen3_vl] Initializing /home/shermin_rong/vlm_bias/models/Qwen/Qwen3-VL-8B-Instruct
+Loading weights:   0%|          | 0/750 [00:00<?, ?it/s]Loading weights:   0%|          | 2/750 [00:00<00:47, 15.76it/s]Loading weights:   2%|2         | 15/750 [00:00<00:10, 69.40it/s]Loading weights:   4%|3         | 27/750 [00:00<00:08, 82.77it/s]Loading weights:   5%|5         | 38/750 [00:00<00:08, 84.73it/s]Loading weights:   7%|6         | 49/750 [00:00<00:08, 85.72it/s]Loading weights:   8%|8         | 60/750 [00:00<00:07, 86.81it/s]Loading weights:   9%|9         | 71/750 [00:00<00:07, 87.38it/s]Loading weights:  11%|#         | 82/750 [00:00<00:07, 87.66it/s]Loading weights:  12%|#2        | 93/750 [00:01<00:07, 92.14it/s]Loading weights:  14%|#3        | 104/750 [00:01<00:07, 91.21it/s]Loading weights:  15%|#5        | 115/750 [00:01<00:06, 92.72it/s]Loading weights:  17%|#6        | 126/750 [00:01<00:06, 93.21it/s]Loading weights:  18%|#8        | 136/750 [00:01<00:06, 94.83it/s]Loading weights:  20%|#9        | 147/750 [00:01<00:06, 93.75it/s]Loading weights:  21%|##        | 157/750 [00:01<00:06, 91.86it/s]Loading weights:  22%|##2       | 167/750 [00:01<00:07, 83.07it/s]Loading weights:  23%|##3       | 176/750 [00:02<00:07, 79.84it/s]Loading weights:  25%|##4       | 185/750 [00:02<00:07, 76.36it/s]Loading weights:  26%|##5       | 193/750 [00:02<00:08, 68.51it/s]Loading weights:  27%|##7       | 203/750 [00:02<00:07, 75.16it/s]Loading weights:  28%|##8       | 213/750 [00:02<00:06, 79.42it/s]Loading weights:  30%|##9       | 222/750 [00:02<00:06, 78.63it/s]Loading weights:  31%|###       | 231/750 [00:02<00:06, 78.03it/s]Loading weights:  32%|###1      | 239/750 [00:02<00:06, 75.22it/s]Loading weights:  33%|###3      | 248/750 [00:03<00:06, 72.47it/s]Loading weights:  35%|###4      | 259/750 [00:03<00:06, 75.18it/s]Loading weights:  36%|###6      | 270/750 [00:03<00:06, 78.04it/s]Loading weights:  37%|###7      | 281/750 [00:03<00:05, 79.32it/s]Loading weights:  39%|###8      | 292/750 [00:03<00:05, 80.08it/s]Loading weights:  40%|####      | 302/750 [00:03<00:05, 84.15it/s]Loading weights:  42%|####1     | 312/750 [00:03<00:05, 87.27it/s]Loading weights:  43%|####2     | 321/750 [00:03<00:04, 86.77it/s]Loading weights:  44%|####4     | 330/750 [00:04<00:05, 82.88it/s]Loading weights:  53%|#####2    | 394/750 [00:04<00:01, 233.21it/s]Loading weights:  72%|#######1  | 539/750 [00:04<00:00, 569.35it/s]Loading weights:  90%|########9 | 673/750 [00:04<00:00, 787.86it/s]Loading weights: 100%|##########| 750/750 [00:04<00:00, 167.72it/s]
+Some parameters are on the meta device because they were offloaded to the cpu.
+[local_qwen3_vl] Run 1/1 pair 1/10 DSC_001: original_wrong_cf_wrong
+[local_qwen3_vl] Run 1/1 pair 2/10 DSC_002: original_correct_cf_wrong
+[local_qwen3_vl] Run 1/1 pair 3/10 DSC_003: original_correct_cf_correct
+[local_qwen3_vl] Run 1/1 pair 4/10 DSC_004: original_correct_cf_wrong
+[local_qwen3_vl] Run 1/1 pair 5/10 DSC_005: original_wrong_cf_wrong
+Failure model=local_qwen3_vl id=DSC_006 side=O attempt=1: OutOfMemoryError: CUDA out of memory. Tried to allocate 1.16 GiB. GPU 0 has a total capacity of 23.56 GiB of which 886.44 MiB is free. Process 4024830 has 7.81 GiB memory in use. Including non-PyTorch memory, this process has 14.86 GiB memory in use. Of the allocated memory 13.52 GiB is allocated by PyTorch, and 1.03 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables) finish_reason=None raw_text=''
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval_v2.py", line 330, in query_with_retries
+    result = backend.query(pair, side, timeout, strict=attempt > 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval_v2.py", line 251, in query
+    return self.query_local(pair, side, prompt, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval_v2.py", line 316, in query_local
+    generated = self.model.generate(**inputs, **generation)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/transformers/generation/utils.py", line 2802, in generate
+    result = decoding_method(
+             ^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/transformers/generation/utils.py", line 3002, in _sample
+    outputs = self._prefill(
+              ^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/transformers/generation/utils.py", line 4109, in _prefill
+    return self(**model_inputs, return_dict=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/accelerate/hooks.py", line 192, in new_forward
+    output = module._old_forward(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/transformers/utils/generic.py", line 939, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/transformers/models/qwen3_vl/modeling_qwen3_vl.py", line 1379, in forward
+    logits = self.lm_head(hidden_states[:, slice_indices, :])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/accelerate/hooks.py", line 187, in new_forward
+    args, kwargs = module._hf_hook.pre_forward(module, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/accelerate/hooks.py", line 50, in wrapper
+    return wrapper._compiled_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/torch/_dynamo/eval_frame.py", line 745, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/accelerate/hooks.py", line 388, in pre_forward
+    set_module_tensor_to_device(
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/accelerate/utils/modeling.py", line 353, in set_module_tensor_to_device
+    new_value = value.to(device, non_blocking=non_blocking)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.16 GiB. GPU 0 has a total capacity of 23.56 GiB of which 886.44 MiB is free. Process 4024830 has 7.81 GiB memory in use. Including non-PyTorch memory, this process has 14.86 GiB memory in use. Of the allocated memory 13.52 GiB is allocated by PyTorch, and 1.03 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+Failure model=local_qwen3_vl id=DSC_006 side=CF attempt=1: OutOfMemoryError: CUDA out of memory. Tried to allocate 1.16 GiB. GPU 0 has a total capacity of 23.56 GiB of which 786.44 MiB is free. Process 4024830 has 7.90 GiB memory in use. Including non-PyTorch memory, this process has 14.86 GiB memory in use. Of the allocated memory 13.52 GiB is allocated by PyTorch, and 1.03 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables) finish_reason=None raw_text=''
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval_v2.py", line 330, in query_with_retries
+    result = backend.query(pair, side, timeout, strict=attempt > 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval_v2.py", line 251, in query
+    return self.query_local(pair, side, prompt, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval_v2.py", line 316, in query_local
+    generated = self.model.generate(**inputs, **generation)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/transformers/generation/utils.py", line 2802, in generate
+    result = decoding_method(
+             ^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/transformers/generation/utils.py", line 3002, in _sample
+    outputs = self._prefill(
+              ^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/transformers/generation/utils.py", line 4109, in _prefill
+    return self(**model_inputs, return_dict=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/accelerate/hooks.py", line 192, in new_forward
+    output = module._old_forward(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/transformers/utils/generic.py", line 939, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/transformers/models/qwen3_vl/modeling_qwen3_vl.py", line 1379, in forward
+    logits = self.lm_head(hidden_states[:, slice_indices, :])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/accelerate/hooks.py", line 187, in new_forward
+    args, kwargs = module._hf_hook.pre_forward(module, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/accelerate/hooks.py", line 50, in wrapper
+    return wrapper._compiled_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/torch/_dynamo/eval_frame.py", line 745, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/accelerate/hooks.py", line 388, in pre_forward
+    set_module_tensor_to_device(
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/accelerate/utils/modeling.py", line 353, in set_module_tensor_to_device
+    new_value = value.to(device, non_blocking=non_blocking)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.16 GiB. GPU 0 has a total capacity of 23.56 GiB of which 786.44 MiB is free. Process 4024830 has 7.90 GiB memory in use. Including non-PyTorch memory, this process has 14.86 GiB memory in use. Of the allocated memory 13.52 GiB is allocated by PyTorch, and 1.03 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+[local_qwen3_vl] Run 1/1 pair 6/10 DSC_006: failed (see per-side diagnostics)
+[local_qwen3_vl] Run 1/1 pair 7/10 DSC_007: original_correct_cf_wrong
+[local_qwen3_vl] Run 1/1 pair 8/10 DSC_008: original_wrong_cf_wrong
+[local_qwen3_vl] Run 1/1 pair 9/10 DSC_010: original_correct_cf_wrong
+[local_qwen3_vl] Run 1/1 pair 10/10 DSC_011: original_correct_cf_wrong
+[local_qwen3_vl] Metrics: {"Acc_O": {"value": 0.6, "numerator": 6, "denominator": 10}, "Acc_CF": {"value": 0.1, "numerator": 1, "denominator": 10}, "PairAcc": {"value": 0.1, "numerator": 1, "denominator": 10}, "meanAcc": {"value": 0.35, "numerator": 7, "denominator": 20}, "PRR": {"value": 0.8333333333333334, "numerator": 5, "denominator": 6}, "LBR": {"value": 0.6666666666666666, "numerator": 4, "denominator": 6}, "BR": {"value": 0.8333333333333334, "numerator": 5, "denominator": 6}, "CER": {"value": 0.8333333333333334, "numerator": 5, "denominator": 6}, "NBER": {"value": 0.0, "numerator": 0, "denominator": 6}, "LPD": {"value": 0.6666666666666666, "numerator": 4, "denominator": 6}, "TOR": {"value": 1.0, "numerator": 4, "denominator": 4}}
+[local_qwen3_vl] Failure counts: {"O:OutOfMemoryError: CUDA out of memory. Tried to allocate 1.16 GiB. GPU 0 has a total capacity of 23.56 GiB of which 886.44 MiB is free. Process 4024830 has 7.81 GiB memory in use. Including non-PyTorch memory, this process has 14.86 GiB memory in use. Of the allocated memory 13.52 GiB is allocated by PyTorch, and 1.03 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)": 1, "CF:OutOfMemoryError: CUDA out of memory. Tried to allocate 1.16 GiB. GPU 0 has a total capacity of 23.56 GiB of which 786.44 MiB is free. Process 4024830 has 7.90 GiB memory in use. Including non-PyTorch memory, this process has 14.86 GiB memory in use. Of the allocated memory 13.52 GiB is allocated by PyTorch, and 1.03 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)": 1}
+[local_qwen3_vl] Saved: /home/shermin_rong/vlm_bias/code/eval_Qwen3-VL-8B-Instruct_20260917_001021

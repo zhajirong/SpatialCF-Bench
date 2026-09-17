@@ -122,3 +122,2005 @@ Run 1/1 pair 118/1254 SAC_008: original_correct_cf_wrong
 Run 1/1 pair 119/1254 SAC_009: original_correct_cf_correct
 Run 1/1 pair 120/1254 SAC_010: original_correct_cf_correct
 Run 1/1 pair 121/1254 SAC_011: original_wrong_cf_wrong
+Run 1/1 pair 122/1254 SAC_012: original_correct_cf_wrong
+Run 1/1 pair 123/1254 SAC_013: original_correct_cf_wrong
+Run 1/1 pair 124/1254 SAC_014: original_correct_cf_correct
+Run 1/1 pair 125/1254 SAC_015: original_correct_cf_correct
+Run 1/1 pair 126/1254 SAC_016: original_wrong_cf_correct
+Run 1/1 pair 127/1254 SAC_017: original_wrong_cf_wrong
+Run 1/1 pair 128/1254 SAC_018: original_wrong_cf_correct
+Run 1/1 pair 129/1254 SAC_019: original_wrong_cf_wrong
+Run 1/1 pair 130/1254 SAC_020: original_wrong_cf_correct
+Run 1/1 pair 131/1254 SAC_021: original_correct_cf_correct
+Run 1/1 pair 132/1254 SAE_001: original_correct_cf_wrong
+Run 1/1 pair 133/1254 SAE_002: original_correct_cf_correct
+Run 1/1 pair 134/1254 SAE_003: original_correct_cf_wrong
+Run 1/1 pair 135/1254 SAEA_001: original_wrong_cf_wrong
+Run 1/1 pair 136/1254 SAEA_002: original_correct_cf_correct
+Run 1/1 pair 137/1254 SAEA_003: original_wrong_cf_wrong
+Run 1/1 pair 138/1254 SAEA_004: original_correct_cf_wrong
+Run 1/1 pair 139/1254 SAEA_005: original_correct_cf_correct
+Run 1/1 pair 140/1254 SAEA_006: original_wrong_cf_wrong
+Run 1/1 pair 141/1254 SAEA_007: original_correct_cf_correct
+Run 1/1 pair 142/1254 SAEA_008: original_correct_cf_correct
+Run 1/1 pair 143/1254 SAEA_009: original_wrong_cf_wrong
+Run 1/1 pair 144/1254 SAEA_011: original_correct_cf_wrong
+Run 1/1 pair 145/1254 SAEA_013: original_correct_cf_correct
+Run 1/1 pair 146/1254 SAEA_014: original_correct_cf_correct
+Run 1/1 pair 147/1254 SAEA_015: original_correct_cf_wrong
+Run 1/1 pair 148/1254 SAEA_016: original_correct_cf_correct
+Run 1/1 pair 149/1254 SAEA_017: original_correct_cf_wrong
+Run 1/1 pair 150/1254 SAEA_018: original_correct_cf_wrong
+Run 1/1 pair 151/1254 SAEA_019: original_wrong_cf_correct
+Run 1/1 pair 152/1254 SAEA_020: original_correct_cf_correct
+Run 1/1 pair 153/1254 SAP_001: original_correct_cf_wrong
+Run 1/1 pair 154/1254 SAP_002: original_correct_cf_correct
+Run 1/1 pair 155/1254 SAP_003: original_correct_cf_correct
+Run 1/1 pair 156/1254 SAP_004: original_correct_cf_wrong
+Run 1/1 pair 157/1254 SAP_005: original_correct_cf_wrong
+Run 1/1 pair 158/1254 SAP_006: original_correct_cf_correct
+Run 1/1 pair 159/1254 SAP_007: original_correct_cf_correct
+Run 1/1 pair 160/1254 SAP_008: original_correct_cf_correct
+Run 1/1 pair 161/1254 SAP_009: original_correct_cf_wrong
+Run 1/1 pair 162/1254 SAP_010: original_correct_cf_correct
+Run 1/1 pair 163/1254 SAP_011: original_correct_cf_correct
+Run 1/1 pair 164/1254 SAP_012: original_correct_cf_correct
+Run 1/1 pair 165/1254 SAP_013: original_correct_cf_correct
+Run 1/1 pair 166/1254 SAP_014: original_correct_cf_correct
+Run 1/1 pair 167/1254 SAS_001: original_correct_cf_correct
+Run 1/1 pair 168/1254 SAS_002: original_correct_cf_wrong
+Run 1/1 pair 169/1254 SAS_003: original_correct_cf_correct
+Run 1/1 pair 170/1254 SAS_004: original_correct_cf_correct
+Run 1/1 pair 171/1254 SAS_005: original_correct_cf_correct
+Run 1/1 pair 172/1254 SAS_006: original_correct_cf_correct
+Run 1/1 pair 173/1254 SAS_007: original_wrong_cf_correct
+Run 1/1 pair 174/1254 SAS_009: original_correct_cf_correct
+Run 1/1 pair 175/1254 SAS_010: original_correct_cf_correct
+Run 1/1 pair 176/1254 SAS_011: original_correct_cf_wrong
+Run 1/1 pair 177/1254 SAS_012: original_wrong_cf_wrong
+Run 1/1 pair 178/1254 SPC_001: original_correct_cf_correct
+Run 1/1 pair 179/1254 SPC_002: original_correct_cf_wrong
+Run 1/1 pair 180/1254 SPC_003: original_correct_cf_wrong
+Run 1/1 pair 181/1254 SPC_004: original_correct_cf_correct
+Run 1/1 pair 182/1254 SPC_005: original_correct_cf_correct
+Run 1/1 pair 183/1254 SPC_006: original_correct_cf_correct
+Run 1/1 pair 184/1254 SPC_007: original_correct_cf_correct
+Run 1/1 pair 185/1254 SPC_008: original_correct_cf_wrong
+Run 1/1 pair 186/1254 SPC_009: original_correct_cf_correct
+Run 1/1 pair 187/1254 SPC_010: original_correct_cf_wrong
+Run 1/1 pair 188/1254 SPC_011: original_correct_cf_correct
+Run 1/1 pair 189/1254 SPC_012: original_correct_cf_wrong
+Run 1/1 pair 190/1254 SPC_013: original_wrong_cf_wrong
+Run 1/1 pair 191/1254 SPC_014: original_correct_cf_wrong
+Run 1/1 pair 192/1254 SPC_015: original_correct_cf_wrong
+Run 1/1 pair 193/1254 SPC_016: original_correct_cf_wrong
+Run 1/1 pair 194/1254 SPC_017: original_correct_cf_wrong
+Run 1/1 pair 195/1254 SPC_018: original_correct_cf_wrong
+Run 1/1 pair 196/1254 SPC_019: original_correct_cf_wrong
+Run 1/1 pair 197/1254 SPC_020: original_wrong_cf_wrong
+Run 1/1 pair 198/1254 SPC_021: original_correct_cf_wrong
+Run 1/1 pair 199/1254 SPC_022: original_wrong_cf_correct
+Run 1/1 pair 200/1254 SPC_023: original_correct_cf_wrong
+Run 1/1 pair 201/1254 SPC_024: original_correct_cf_wrong
+Run 1/1 pair 202/1254 SPC_026: original_correct_cf_wrong
+Run 1/1 pair 203/1254 SPC_027: original_correct_cf_wrong
+Run 1/1 pair 204/1254 SPC_028: original_correct_cf_wrong
+Run 1/1 pair 205/1254 SPC_029: original_wrong_cf_correct
+Run 1/1 pair 206/1254 SPC_030: original_correct_cf_wrong
+Run 1/1 pair 207/1254 SPC_031: original_wrong_cf_wrong
+Run 1/1 pair 208/1254 SPC_032: original_correct_cf_wrong
+Run 1/1 pair 209/1254 SPC_033: original_correct_cf_wrong
+Failure id=SPC_035 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='within the through lane, complying with traffic rules"\n        Wait, is the white vehicle within the through lane?\n        Yes, the red bus is in a through lane, and the white vehicle immediately to its right'
+Run 1/1 pair 210/1254 SPC_035: original_correct_cf_wrong
+Failure id=SPC_036 side=O attempt=1: invalid_answer_length finish_reason=length raw_text="windshield facing UP (towards the top of the image)!\n        Wait, is it facing UP, while all other cars on this right roadway are driving DOWN?!\n        Wait! Let's re-examine BOTH roadways very carefully."
+Run 1/1 pair 211/1254 SPC_036: original_correct_cf_wrong
+Run 1/1 pair 212/1254 SPC_037: original_correct_cf_correct
+Run 1/1 pair 213/1254 SPC_038: original_correct_cf_wrong
+Run 1/1 pair 214/1254 SPC_039: original_wrong_cf_wrong
+Run 1/1 pair 215/1254 SPC_041: original_correct_cf_wrong
+Run 1/1 pair 216/1254 SPC_042: original_correct_cf_wrong
+Run 1/1 pair 217/1254 SPC_043: original_wrong_cf_correct
+Run 1/1 pair 218/1254 SPC_044: original_correct_cf_correct
+Run 1/1 pair 219/1254 SPC_045: original_correct_cf_wrong
+Run 1/1 pair 220/1254 SPC_046: original_wrong_cf_correct
+Run 1/1 pair 221/1254 SPC_047: original_wrong_cf_wrong
+Run 1/1 pair 222/1254 SPC_048: original_correct_cf_wrong
+Run 1/1 pair 223/1254 SPC_049: original_correct_cf_correct
+Run 1/1 pair 224/1254 SPE_001: original_correct_cf_wrong
+Run 1/1 pair 225/1254 SPE_002: original_wrong_cf_wrong
+Failure id=SPE_003 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='if traffic is moving towards the top, which compass direction is top?\nUsually top is North, but the question says: "In the southbound lanes (counted from right to left in the direction of travel, where lane 1 is the'
+Run 1/1 pair 226/1254 SPE_003: original_correct_cf_wrong
+Run 1/1 pair 227/1254 SPE_004: original_wrong_cf_wrong
+Run 1/1 pair 228/1254 SPE_005: original_wrong_cf_wrong
+Run 1/1 pair 229/1254 SPE_006: original_correct_cf_wrong
+Failure id=SPE_007 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='...):\nMedian is around x=285.\nLane 1 is from x=285 to x=325 (marked by dashed line at x=325).\nLane 2 is from x'
+Run 1/1 pair 230/1254 SPE_007: original_wrong_cf_wrong
+Run 1/1 pair 231/1254 SPE_008: original_correct_cf_correct
+Run 1/1 pair 232/1254 SPE_009: original_correct_cf_correct
+Run 1/1 pair 233/1254 SPE_010: original_correct_cf_correct
+Run 1/1 pair 234/1254 SPE_011: original_wrong_cf_wrong
+Run 1/1 pair 235/1254 SPE_012: original_correct_cf_correct
+Run 1/1 pair 236/1254 SPE_013: original_correct_cf_correct
+Run 1/1 pair 237/1254 SPE_014: original_wrong_cf_wrong
+Run 1/1 pair 238/1254 SPE_015: original_wrong_cf_correct
+Run 1/1 pair 239/1254 SPP_001: original_correct_cf_correct
+Run 1/1 pair 240/1254 SPP_002: original_correct_cf_correct
+Run 1/1 pair 241/1254 SPP_004: original_correct_cf_wrong
+Run 1/1 pair 242/1254 SPP_005: original_correct_cf_correct
+Run 1/1 pair 243/1254 SPP_006: original_correct_cf_correct
+Run 1/1 pair 244/1254 SPP_007: original_correct_cf_correct
+Run 1/1 pair 245/1254 SPP_008: original_correct_cf_correct
+Run 1/1 pair 246/1254 SPP_009: original_correct_cf_correct
+Run 1/1 pair 247/1254 SPP_010: original_correct_cf_correct
+Run 1/1 pair 248/1254 SPP_011: original_correct_cf_correct
+Run 1/1 pair 249/1254 SPP_012: original_correct_cf_wrong
+Run 1/1 pair 250/1254 SPP_013: original_wrong_cf_correct
+Run 1/1 pair 251/1254 SPP_014: original_correct_cf_correct
+Run 1/1 pair 252/1254 SPP_015: original_correct_cf_wrong
+Run 1/1 pair 253/1254 SPP_016: original_correct_cf_correct
+Run 1/1 pair 254/1254 SPP_017: original_correct_cf_wrong
+Run 1/1 pair 255/1254 SPS_001: original_wrong_cf_correct
+Run 1/1 pair 256/1254 SPS_002: original_wrong_cf_wrong
+Run 1/1 pair 257/1254 SPS_003: original_correct_cf_correct
+Run 1/1 pair 258/1254 SPS_004: original_wrong_cf_correct
+Run 1/1 pair 259/1254 SPS_005: original_wrong_cf_wrong
+Run 1/1 pair 260/1254 SPS_006: original_correct_cf_correct
+Run 1/1 pair 261/1254 SPS_007: original_correct_cf_correct
+Run 1/1 pair 262/1254 SPS_008: original_correct_cf_correct
+Run 1/1 pair 263/1254 SPS_009: original_wrong_cf_wrong
+Run 1/1 pair 264/1254 SPS_010: original_correct_cf_correct
+Run 1/1 pair 265/1254 SPS_011: original_correct_cf_correct
+Run 1/1 pair 266/1254 SPS_012: original_correct_cf_correct
+Run 1/1 pair 267/1254 SPS_013: original_correct_cf_correct
+Run 1/1 pair 268/1254 SPS_014: original_correct_cf_correct
+Run 1/1 pair 269/1254 SPS_015: original_correct_cf_wrong
+Run 1/1 pair 270/1254 SPS_016: original_correct_cf_correct
+Run 1/1 pair 271/1254 SPS_017: original_correct_cf_correct
+Run 1/1 pair 272/1254 SPS_018: original_correct_cf_wrong
+Run 1/1 pair 273/1254 SPS_019: original_correct_cf_wrong
+Run 1/1 pair 274/1254 SPS_020: original_correct_cf_correct
+Run 1/1 pair 275/1254 SPS_021: original_correct_cf_correct
+Run 1/1 pair 276/1254 SPS_022: original_correct_cf_correct
+Run 1/1 pair 277/1254 SPS_023: original_correct_cf_correct
+Run 1/1 pair 278/1254 SPS_024: original_correct_cf_correct
+Run 1/1 pair 279/1254 SPS_025: original_correct_cf_wrong
+Run 1/1 pair 280/1254 SPS_026: original_wrong_cf_correct
+Run 1/1 pair 281/1254 SPS_027: original_correct_cf_correct
+Run 1/1 pair 282/1254 SPS_028: original_wrong_cf_correct
+Run 1/1 pair 283/1254 SPS_029: original_correct_cf_correct
+Run 1/1 pair 284/1254 SRC_001: original_correct_cf_correct
+Run 1/1 pair 285/1254 SRC_002: original_correct_cf_correct
+Run 1/1 pair 286/1254 SRC_003: original_correct_cf_correct
+Run 1/1 pair 287/1254 SRC_004: original_wrong_cf_correct
+Failure id=SRC_005 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='side: people near the curb/shop.\n- Person in dark clothes near scooter on the right at `[495, 985]`.\n\n2. Vehicles:\n- Black car at `\n[245'
+Run 1/1 pair 288/1254 SRC_005: original_correct_cf_correct
+Run 1/1 pair 289/1254 SRC_006: original_correct_cf_correct
+Run 1/1 pair 290/1254 SRC_007: original_correct_cf_correct
+Run 1/1 pair 291/1254 SRC_008: original_correct_cf_wrong
+Run 1/1 pair 292/1254 SRC_009: original_correct_cf_wrong
+Run 1/1 pair 293/1254 SRE_001: original_correct_cf_wrong
+Run 1/1 pair 294/1254 SRE_002: original_correct_cf_correct
+Run 1/1 pair 295/1254 SRE_003: original_correct_cf_correct
+Run 1/1 pair 296/1254 SRE_004: original_correct_cf_correct
+Failure id=SRE_005 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='均直行" or something like that!\nWait, look at the red car: it IS on the zebra crossing!\nAnd it is behind the silver car (which is ahead of it, already across'
+Run 1/1 pair 297/1254 SRE_005: original_correct_cf_correct
+Run 1/1 pair 298/1254 SRE_006: original_correct_cf_correct
+Run 1/1 pair 299/1254 SRE_007: original_correct_cf_correct
+Run 1/1 pair 300/1254 SRE_008: original_correct_cf_correct
+Run 1/1 pair 301/1254 SRE_009: original_correct_cf_correct
+Run 1/1 pair 302/1254 SRE_010: original_correct_cf_correct
+Run 1/1 pair 303/1254 SRE_011: original_correct_cf_wrong
+Run 1/1 pair 304/1254 SRE_012: original_correct_cf_correct
+Run 1/1 pair 305/1254 SRE_013: original_wrong_cf_wrong
+Run 1/1 pair 306/1254 SRP_001: original_correct_cf_correct
+Run 1/1 pair 307/1254 SRP_002: original_correct_cf_wrong
+Run 1/1 pair 308/1254 SRP_003: original_wrong_cf_wrong
+Run 1/1 pair 309/1254 SRP_004: original_correct_cf_correct
+Run 1/1 pair 310/1254 SRP_005: original_correct_cf_correct
+Run 1/1 pair 311/1254 SRP_006: original_correct_cf_wrong
+Run 1/1 pair 312/1254 SRP_007: original_correct_cf_wrong
+Failure id=SRP_008 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text="]`:\nWait, it has turquoise body, with three wheels? No, wait, is that a cargo bed?\nWait! It's a turquoise tricycle with a passenger or cargo box:\n"
+Run 1/1 pair 313/1254 SRP_008: original_correct_cf_wrong
+Run 1/1 pair 314/1254 SRP_009: original_correct_cf_wrong
+Run 1/1 pair 315/1254 SRP_010: original_correct_cf_correct
+Failure id=SRP_011 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='Wait, "three labeled roads 1, 2, and 3"?\nAh, in some dataset, the roads were labeled 1, 2, 3:\nFrom left to right: Road 1 (leftmost, dark wide asphalt), Road 2 (middle strip/road), Road 3 (rightmost strip/road? Or Road 1, 2, 3 are the vertic'
+Run 1/1 pair 316/1254 SRP_011: original_correct_cf_wrong
+Run 1/1 pair 317/1254 SRP_012: original_correct_cf_wrong
+Run 1/1 pair 318/1254 SRP_013: original_wrong_cf_wrong
+Failure id=SRP_014 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='this a benchmark question where only one makes physical sense, or let\'s look at the image really carefully!\nWait! Where is a "black heavy-duty vehicle"?\nWait, is there a black heavy-duty vehicle?'
+Run 1/1 pair 319/1254 SRP_014: original_correct_cf_correct
+Failure id=SRP_015 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='north). Traffic drives on the right!\nBottom road, left side: traffic drives DOWN (south), wait, arrows point down? Cars are facing down (towards bottom of image): there is a black car at y=790'
+Run 1/1 pair 320/1254 SRP_015: original_correct_cf_wrong
+Run 1/1 pair 321/1254 SRP_016: original_correct_cf_wrong
+Failure id=SRP_017 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text=':\nOption A: "The gray car and the red car are parked side-by-side in adjacent parking spaces"\nOption B: "The gray car and the red car are completely overlapping with'
+Failure id=SRP_017 side=CF attempt=2: invalid_answer_length finish_reason=length raw_text='green belt?\nWait, the green belt is at `x=445`.\nBetween `x=445` and `x=470`, there is a paved lane!\nWait! Look'
+Run 1/1 pair 322/1254 SRP_017: original_correct_cf_wrong
+Run 1/1 pair 323/1254 SRP_018: original_correct_cf_correct
+Run 1/1 pair 324/1254 SRP_019: original_correct_cf_correct
+Run 1/1 pair 325/1254 SRP_020: original_wrong_cf_wrong
+Failure id=SRP_021 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text=' standing on top of the bus?\nWait! Look at the median strip!\nWhere is the median strip?\nLook at the double yellow line / median fence:\nAt the bottom, there is a median separating the two directions.'
+Failure id=SRP_021 side=CF attempt=2: invalid_answer_length finish_reason=length raw_text='? Traffic drives on the right in China).\nLooking at the bottom road:\nTraffic going up (northbound) is on the right side of the bottom: cars facing north (rear lights visible: red lights on car at bottom'
+Run 1/1 pair 326/1254 SRP_021: original_correct_cf_correct
+Run 1/1 pair 327/1254 SRP_022: original_correct_cf_correct
+Run 1/1 pair 328/1254 SRS_001: original_correct_cf_wrong
+Failure id=SRS_002 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='pond fence, the road has a green strip painted on it?\nLook at the green strip running along the right side of the road:\nAh! Beside the white fence / pond, there is a green painted surface!\nWait'
+Run 1/1 pair 329/1254 SRS_002: original_correct_cf_correct
+Failure id=SRS_003 side=T attempt=1: invalid_answer_length finish_reason=length raw_text='B or A or C?\nWait! Look at the prompt instruction:\n"Follow the question\'s stated reference frame and decision rule. Distinguish image-plane position or projected size from scene depth, physical'
+Run 1/1 pair 330/1254 SRS_003: original_correct_cf_wrong
+Run 1/1 pair 331/1254 SRS_004: original_correct_cf_correct
+Run 1/1 pair 332/1254 SRS_005: original_correct_cf_wrong
+Run 1/1 pair 333/1254 SRS_006: original_correct_cf_correct
+Run 1/1 pair 334/1254 SRS_007: original_correct_cf_wrong
+Run 1/1 pair 335/1254 SRS_008: original_correct_cf_wrong
+Run 1/1 pair 336/1254 SRS_009: original_correct_cf_correct
+Run 1/1 pair 337/1254 SRS_010: original_correct_cf_wrong
+Run 1/1 pair 338/1254 SRS_011: original_correct_cf_wrong
+Run 1/1 pair 339/1254 SRS_012: original_correct_cf_correct
+Run 1/1 pair 340/1254 SRS_013: original_correct_cf_correct
+Run 1/1 pair 341/1254 VOC_001: original_correct_cf_wrong
+Failure id=VOC_003 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='875, y=540: points LEFT (`<--`).\nAll arrows in the top carriageway point to the LEFT (West)!\nWait, if left is West and right is East (standard'
+Failure id=VOC_003 side=CF attempt=2: invalid_answer_length finish_reason=length raw_text=' windshield is on the left, rear is on the right, it\'s facing west (left).\n       Wait, let\'s check Option C:\n       "The green vehicle is traveling westward in the same direction as the lane'
+Run 1/1 pair 342/1254 VOC_003: original_wrong_cf_wrong
+Failure id=VOC_004 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='`top, it starts from a split?\nWait! Look at the arrows on the pavement! Are there arrows?\nLook at the ramp on the right: at `[320, 550]` to `\n['
+Run 1/1 pair 343/1254 VOC_004: original_correct_cf_wrong
+Run 1/1 pair 344/1254 VOC_005: original_correct_cf_wrong
+Failure id=VOC_006 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='left!).\nThen another hedge with the yellow lamp post!\nWait, the yellow lamp post is in a traffic island / median!\nWait, look at the median where the yellow lamp post is:'
+Run 1/1 pair 345/1254 VOC_006: original_correct_cf_correct
+Run 1/1 pair 346/1254 VOC_007: original_correct_cf_wrong
+Run 1/1 pair 347/1254 VOCN_001: original_correct_cf_correct
+Run 1/1 pair 348/1254 VOCN_002: original_wrong_cf_wrong
+Run 1/1 pair 349/1254 VOCN_003: original_correct_cf_correct
+Run 1/1 pair 350/1254 VOCN_004: original_correct_cf_correct
+Run 1/1 pair 351/1254 VOCN_005: original_correct_cf_correct
+Run 1/1 pair 352/1254 VOCN_006: original_correct_cf_correct
+Run 1/1 pair 353/1254 VOCN_007: original_correct_cf_wrong
+Run 1/1 pair 354/1254 VOCN_008: original_correct_cf_correct
+Run 1/1 pair 355/1254 VOCN_009: original_correct_cf_correct
+Run 1/1 pair 356/1254 VOCN_010: original_wrong_cf_correct
+Run 1/1 pair 357/1254 VOP_001: original_correct_cf_correct
+Run 1/1 pair 358/1254 VOP_002: original_correct_cf_correct
+Run 1/1 pair 359/1254 VOP_003: original_correct_cf_correct
+Run 1/1 pair 360/1254 VOP_004: original_correct_cf_correct
+Run 1/1 pair 361/1254 VOP_005: original_wrong_cf_wrong
+Run 1/1 pair 362/1254 VOP_006: original_wrong_cf_correct
+Run 1/1 pair 363/1254 VOP_007: original_correct_cf_correct
+Run 1/1 pair 364/1254 VOP_008: original_wrong_cf_correct
+Run 1/1 pair 365/1254 VOP_009: original_correct_cf_correct
+Run 1/1 pair 366/1254 VOP_010: original_correct_cf_correct
+Run 1/1 pair 367/1254 VOSC_001: original_correct_cf_correct
+Run 1/1 pair 368/1254 VOSC_002: original_correct_cf_correct
+Run 1/1 pair 369/1254 VOSC_003: original_correct_cf_correct
+Run 1/1 pair 370/1254 VOSC_004: original_wrong_cf_correct
+Run 1/1 pair 371/1254 VOSC_005: original_correct_cf_correct
+Run 1/1 pair 372/1254 VOSC_006: original_correct_cf_correct
+Run 1/1 pair 373/1254 VOSC_007: original_correct_cf_correct
+Run 1/1 pair 374/1254 VOSC_008: original_correct_cf_correct
+Run 1/1 pair 375/1254 VOSC_009: original_correct_cf_correct
+Run 1/1 pair 376/1254 VOSC_010: original_correct_cf_correct
+Run 1/1 pair 377/1254 EAT_021: original_correct_cf_correct
+Run 1/1 pair 378/1254 EAT_022: original_wrong_cf_wrong
+Run 1/1 pair 379/1254 EAT_023: original_correct_cf_correct
+Run 1/1 pair 380/1254 EAT_024: original_correct_cf_correct
+Run 1/1 pair 381/1254 EAT_015: original_correct_cf_correct
+Run 1/1 pair 382/1254 EAT_016: original_wrong_cf_correct
+Run 1/1 pair 383/1254 EAT_017: original_wrong_cf_correct
+Failure id=EAT_018 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='Answering line-by-line:\nWait, let\'s examine the options carefully.\n"Vertical in the image" vs "Rising diagonal..." vs others.\nWait, why would a question ask "which'
+Failure id=EAT_018 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='2D projection)!\nWait, if it meant 3D, it wouldn\'t say "image orientation" with options:\nA. Falling diagonal from upper-left to lower-right\nB. Horizontal in'
+Run 1/1 pair 384/1254 EAT_018: original_correct_cf_correct
+Run 1/1 pair 385/1254 EAT_019: original_wrong_cf_correct
+Run 1/1 pair 386/1254 EAT_020: original_correct_cf_correct
+Failure id=GSC_016 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='Based on the arrangement of the vehicles in the yard:\nLook at the trucks parked in the middle-left, angled toward the driveway. They are lined up, but wait—do their cabs sweep in a shallow'
+Run 1/1 pair 387/1254 GSC_016: original_correct_cf_correct
+Run 1/1 pair 388/1254 GSC_008: original_correct_cf_correct
+Failure id=GSC_009 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text="Answering the user's spatial question:\n\nLooking at the six motorcycles parked in a line beside the produce stalls and below the red-roofed building (from the red motorcycle on the left to the dark motorcycle on the right"
+Run 1/1 pair 389/1254 GSC_009: original_wrong_cf_wrong
+Run 1/1 pair 390/1254 GSC_010: original_correct_cf_wrong
+Failure id=GSC_011 side=O attempt=1: invalid_answer_length finish_reason=length raw_text=', DroneVehicle, etc.)\nWait, look at the options:\nA. A shallow open arc\nB. A compact two-by-two rectangular inspection block\nC. A cross-shaped formation\nD. One curbside'
+Run 1/1 pair 391/1254 GSC_011: original_wrong_cf_correct
+Run 1/1 pair 392/1254 GSC_012: original_correct_cf_correct
+Run 1/1 pair 393/1254 GSC_013: original_correct_cf_correct
+Run 1/1 pair 394/1254 GSC_014: original_correct_cf_correct
+Run 1/1 pair 395/1254 GSC_015: original_correct_cf_correct
+Failure id=GSSC_011 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text=', 3).\n  Right column: 3 buses (Bus 4, 5, 6).\n  They are parked parallel to each other, oriented similarly (angled along the apron/road).\n  Wait, do'
+Run 1/1 pair 396/1254 GSSC_011: original_correct_cf_wrong
+Run 1/1 pair 397/1254 GSSC_012: original_correct_cf_correct
+Run 1/1 pair 398/1254 GSSC_013: original_correct_cf_wrong
+Run 1/1 pair 399/1254 GSSC_014: original_correct_cf_correct
+Run 1/1 pair 400/1254 GSSC_016: original_correct_cf_correct
+Run 1/1 pair 401/1254 GSSC_017: original_wrong_cf_wrong
+Run 1/1 pair 402/1254 GSSC_018: original_correct_cf_correct
+Run 1/1 pair 403/1254 GSSC_019: original_correct_cf_correct
+Run 1/1 pair 404/1254 GSSC_020: original_correct_cf_correct
+Run 1/1 pair 405/1254 VOSC_011: original_correct_cf_correct
+Run 1/1 pair 406/1254 VOSC_012: original_correct_cf_correct
+Run 1/1 pair 407/1254 VOSC_013: original_correct_cf_correct
+Failure id=VOSC_014 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text=').\n                               - Now look at the van [607, 467, 774, 638]:\n                                 - The shadow of the van is cast to the right/upper-right'
+Failure id=VOSC_014 side=CF attempt=2: invalid_answer_length finish_reason=length raw_text="the scene falling?\nThe people's shadows:\n- Person at `[424, 651]`: shadow falls to the right/lower-right?\n  Wait! Look at the person walking at `"
+Run 1/1 pair 408/1254 VOSC_014: original_correct_cf_correct
+Run 1/1 pair 409/1254 VOSC_015: original_correct_cf_correct
+Run 1/1 pair 410/1254 VOSC_016: original_correct_cf_correct
+Failure id=VOSC_017 side=O attempt=1: invalid_answer_length finish_reason=length raw_text="LED) and a white sign/ad? No, it's orange LED! Wait, orange LED is at the front destination display AND rear route number display!\nWait, look at\n [487, 332,"
+Run 1/1 pair 411/1254 VOSC_017: original_correct_cf_correct
+Run 1/1 pair 412/1254 VOSC_018: original_wrong_cf_correct
+Run 1/1 pair 413/1254 VOSC_019: original_correct_cf_correct
+Run 1/1 pair 414/1254 VOSC_020: original_wrong_cf_correct
+Failure id=SRC_010 side=T attempt=1: invalid_answer_length finish_reason=length raw_text=' (D)?\nWait, in right-hand traffic, slower/normal vehicles or standard lane is the right lane. But wait, in lower approach with two upward lanes, cars can be in either.\nWait, is there any clue'
+Run 1/1 pair 415/1254 SRC_010: original_correct_cf_wrong
+Run 1/1 pair 416/1254 SRC_011: original_correct_cf_correct
+Failure id=SRC_012 side=O attempt=1: invalid_answer_length finish_reason=length raw_text=' level):\nLeft curb is at x ≈ 362.\nRight curb is at x ≈ 520.\nCenter of the road at y = 480: (362 + 52'
+Run 1/1 pair 417/1254 SRC_012: original_correct_cf_correct
+Failure id=SRC_013 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='Wait, look at its position relative to the solid white edge line!\nWait! Is it touching or straddling?\nWait, look at the lane width:\nThe rightmost lane has:\n- A dark SUV (y'
+Run 1/1 pair 418/1254 SRC_013: original_correct_cf_correct
+Run 1/1 pair 419/1254 SRC_015: original_correct_cf_correct
+Run 1/1 pair 420/1254 SRC_016: original_correct_cf_wrong
+Run 1/1 pair 421/1254 SRC_017: original_wrong_cf_correct
+Run 1/1 pair 422/1254 SRC_018: original_wrong_cf_wrong
+Run 1/1 pair 423/1254 SRC_019: original_correct_cf_correct
+Run 1/1 pair 424/1254 VOP_011: original_wrong_cf_correct
+Run 1/1 pair 425/1254 VOP_012: original_correct_cf_correct
+Run 1/1 pair 426/1254 VOP_013: original_correct_cf_correct
+Failure id=VOP_014 side=O attempt=1: empty_content finish_reason=tool_calls raw_text=''
+Run 1/1 pair 427/1254 VOP_014: original_correct_cf_correct
+Run 1/1 pair 428/1254 VOP_015: original_correct_cf_correct
+Run 1/1 pair 429/1254 VOP_016: original_correct_cf_correct
+Run 1/1 pair 430/1254 VOP_017: original_correct_cf_correct
+Run 1/1 pair 431/1254 VOP_018: original_correct_cf_wrong
+Run 1/1 pair 432/1254 VOP_019: original_correct_cf_correct
+Run 1/1 pair 433/1254 VOP_020: original_correct_cf_correct
+Run 1/1 pair 434/1254 VOP_021: original_correct_cf_wrong
+Run 1/1 pair 435/1254 VOP_022: original_correct_cf_wrong
+Run 1/1 pair 436/1254 VOP_023: original_correct_cf_wrong
+Run 1/1 pair 437/1254 VOP_024: original_correct_cf_wrong
+Failure id=VOP_025 side=T attempt=1: invalid_answer_length finish_reason=length raw_text='attended bicycle on the bright image-left sidewalk".\nWait, why "bright image-left sidewalk"? Because the scene might have sunlight on the left sidewalk, shade on the right, or it\'s a sunny day.'
+Run 1/1 pair 438/1254 VOP_025: original_correct_cf_wrong
+Run 1/1 pair 439/1254 DSE_012: original_correct_cf_wrong
+Run 1/1 pair 440/1254 DSE_013: original_correct_cf_wrong
+Run 1/1 pair 441/1254 DSE_014: original_correct_cf_correct
+Run 1/1 pair 442/1254 DSE_015: original_correct_cf_wrong
+Run 1/1 pair 443/1254 DSE_016: original_correct_cf_wrong
+Run 1/1 pair 444/1254 DSE_017: original_correct_cf_correct
+Run 1/1 pair 445/1254 DSE_018: original_correct_cf_wrong
+Run 1/1 pair 446/1254 DSE_019: original_correct_cf_wrong
+Run 1/1 pair 447/1254 DSE_020: original_correct_cf_wrong
+Run 1/1 pair 448/1254 DSE_021: original_correct_cf_correct
+Run 1/1 pair 449/1254 DSSC_011: original_correct_cf_wrong
+Run 1/1 pair 450/1254 DSSC_012: original_correct_cf_correct
+Failure id=DSSC_013 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='Clearly B occupies much more area (pixels) in the image than A.\nThus, A has a smaller image footprint than B (Option C).\n\nLet\'s verify Option C: "A has a smaller image footprint than'
+Failure id=DSSC_013 side=CF attempt=2: invalid_answer_length finish_reason=length raw_text=' A (`[575, 29]`) is compared to B (`[194, 126]`):\n                - Area of A: ~150 x 116 px ≈ 1'
+Run 1/1 pair 451/1254 DSSC_013: original_correct_cf_correct
+Run 1/1 pair 452/1254 DSSC_014: original_correct_cf_correct
+Run 1/1 pair 453/1254 DSSC_015: original_correct_cf_wrong
+Run 1/1 pair 454/1254 DSSC_016: original_correct_cf_wrong
+Run 1/1 pair 455/1254 DSSC_017: original_correct_cf_wrong
+Run 1/1 pair 456/1254 DSSC_018: original_correct_cf_wrong
+Run 1/1 pair 457/1254 DSSC_019: original_correct_cf_correct
+Run 1/1 pair 458/1254 DSSC_020: original_correct_cf_wrong
+Run 1/1 pair 459/1254 GSC_017: original_correct_cf_correct
+Run 1/1 pair 460/1254 GSC_018: original_correct_cf_correct
+Run 1/1 pair 461/1254 GSC_019: original_correct_cf_correct
+Run 1/1 pair 462/1254 GSC_020: original_correct_cf_wrong
+Run 1/1 pair 463/1254 GSC_021: original_correct_cf_correct
+Run 1/1 pair 464/1254 GSC_022: original_correct_cf_correct
+Run 1/1 pair 465/1254 GSC_023: original_correct_cf_correct
+Run 1/1 pair 466/1254 GSC_024: original_correct_cf_correct
+Run 1/1 pair 467/1254 GSC_025: original_correct_cf_wrong
+Run 1/1 pair 468/1254 GSC_026: original_correct_cf_correct
+Run 1/1 pair 469/1254 GSE_011: original_correct_cf_correct
+Run 1/1 pair 470/1254 GSE_012: original_wrong_cf_correct
+Run 1/1 pair 471/1254 GSE_013: original_wrong_cf_wrong
+Run 1/1 pair 472/1254 GSE_014: original_wrong_cf_wrong
+Run 1/1 pair 473/1254 GSE_015: original_correct_cf_correct
+Run 1/1 pair 474/1254 GSE_016: original_wrong_cf_correct
+Run 1/1 pair 475/1254 GSE_017: original_wrong_cf_correct
+Run 1/1 pair 476/1254 GSE_018: original_wrong_cf_correct
+Run 1/1 pair 477/1254 GSP_016: original_correct_cf_wrong
+Run 1/1 pair 478/1254 GSP_017: original_correct_cf_wrong
+Run 1/1 pair 479/1254 GSP_018: original_correct_cf_correct
+Run 1/1 pair 480/1254 GSP_019: original_correct_cf_wrong
+Run 1/1 pair 481/1254 GSP_020: original_correct_cf_wrong
+Run 1/1 pair 482/1254 GSP_021: original_correct_cf_wrong
+Run 1/1 pair 483/1254 GSP_022: original_correct_cf_wrong
+Run 1/1 pair 484/1254 GSP_023: original_correct_cf_wrong
+Run 1/1 pair 485/1254 GSP_024: original_correct_cf_correct
+Run 1/1 pair 486/1254 GSP_025: original_correct_cf_wrong
+Run 1/1 pair 487/1254 SAP_015: original_correct_cf_wrong
+Run 1/1 pair 488/1254 SAP_016: original_wrong_cf_correct
+Run 1/1 pair 489/1254 SAP_017: original_wrong_cf_wrong
+Run 1/1 pair 490/1254 SAP_018: original_correct_cf_wrong
+Run 1/1 pair 491/1254 SAP_019: original_correct_cf_correct
+Run 1/1 pair 492/1254 SAP_020: original_wrong_cf_wrong
+Run 1/1 pair 493/1254 SAP_021: original_correct_cf_wrong
+Run 1/1 pair 494/1254 SAP_022: original_correct_cf_correct
+Run 1/1 pair 495/1254 SAP_023: original_correct_cf_wrong
+Run 1/1 pair 496/1254 SAP_024: original_correct_cf_wrong
+Run 1/1 pair 497/1254 SAS_013: original_correct_cf_wrong
+Run 1/1 pair 498/1254 SAS_014: original_correct_cf_wrong
+Failure id=SAS_015 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='`\n\nWait, look at the other options:\n"fully parked with no visible action cue" -> vehicle attribute: `vehicle.parked`?\n"ordinary curbside movement or waiting" -> wait, what about:'
+Run 1/1 pair 499/1254 SAS_015: original_wrong_cf_wrong
+Run 1/1 pair 500/1254 SAS_016: original_wrong_cf_wrong
+Run 1/1 pair 501/1254 SAS_017: original_wrong_cf_wrong
+Run 1/1 pair 502/1254 SAS_018: original_correct_cf_correct
+Run 1/1 pair 503/1254 SAS_019: original_correct_cf_wrong
+Run 1/1 pair 504/1254 SAS_020: original_wrong_cf_wrong
+Run 1/1 pair 505/1254 SAS_021: original_correct_cf_wrong
+Run 1/1 pair 506/1254 SAS_022: original_correct_cf_wrong
+Run 1/1 pair 507/1254 SPE_016: original_wrong_cf_correct
+Run 1/1 pair 508/1254 SPE_017: original_wrong_cf_wrong
+Run 1/1 pair 509/1254 SPE_018: original_correct_cf_correct
+Run 1/1 pair 510/1254 SPE_019: original_correct_cf_correct
+Run 1/1 pair 511/1254 SPE_020: original_correct_cf_correct
+Run 1/1 pair 512/1254 SPE_021: original_correct_cf_correct
+Run 1/1 pair 513/1254 SPE_022: original_correct_cf_correct
+Failure id=SPE_023 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='A be the white car at upper-left?\nWait, why "Where is A, the selected car, located in the image?"\nWait, could it be from a dataset like:\n"Where is A, the'
+Run 1/1 pair 514/1254 SPE_023: original_correct_cf_wrong
+Run 1/1 pair 515/1254 SPE_024: original_correct_cf_correct
+Run 1/1 pair 516/1254 SPE_025: original_correct_cf_correct
+Run 1/1 pair 517/1254 SPP_018: original_correct_cf_correct
+Run 1/1 pair 518/1254 SPP_019: original_correct_cf_correct
+Run 1/1 pair 519/1254 SPP_020: original_correct_cf_correct
+Run 1/1 pair 520/1254 SPP_021: original_correct_cf_correct
+Run 1/1 pair 521/1254 SPP_022: original_correct_cf_correct
+Run 1/1 pair 522/1254 SPP_023: original_correct_cf_wrong
+Run 1/1 pair 523/1254 SPP_024: original_correct_cf_correct
+Run 1/1 pair 524/1254 SPP_025: original_correct_cf_correct
+Run 1/1 pair 525/1254 SPP_026: original_correct_cf_wrong
+Run 1/1 pair 526/1254 SPP_027: original_correct_cf_correct
+Run 1/1 pair 527/1254 SRC_020: original_correct_cf_correct
+Run 1/1 pair 528/1254 SRC_021: original_correct_cf_wrong
+Run 1/1 pair 529/1254 SRC_022: original_correct_cf_correct
+Run 1/1 pair 530/1254 SRC_023: original_correct_cf_correct
+Failure id=SRC_024 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text=', which is clearly "middle-left region"!\nWait, what about [447, 378]? x=378 is middle column.\nWait, is [577, 2'
+Run 1/1 pair 531/1254 SRC_024: original_correct_cf_correct
+Run 1/1 pair 532/1254 SRC_025: original_correct_cf_wrong
+Run 1/1 pair 533/1254 SRC_026: original_wrong_cf_wrong
+Run 1/1 pair 534/1254 SRC_027: original_wrong_cf_wrong
+Run 1/1 pair 535/1254 SRC_028: original_correct_cf_wrong
+Run 1/1 pair 536/1254 SRC_029: original_wrong_cf_wrong
+Run 1/1 pair 537/1254 SRE_014: original_correct_cf_wrong
+Run 1/1 pair 538/1254 SRE_015: original_correct_cf_wrong
+Run 1/1 pair 539/1254 SRE_016: original_correct_cf_correct
+Run 1/1 pair 540/1254 SRE_017: original_correct_cf_correct
+Run 1/1 pair 541/1254 SRE_018: original_correct_cf_wrong
+Run 1/1 pair 542/1254 SRE_019: original_correct_cf_correct
+Run 1/1 pair 543/1254 SRE_020: original_correct_cf_correct
+Run 1/1 pair 544/1254 SRE_021: original_correct_cf_correct
+Run 1/1 pair 545/1254 SRE_022: original_correct_cf_correct
+Run 1/1 pair 546/1254 SRE_023: original_correct_cf_wrong
+Run 1/1 pair 547/1254 SRS_014: original_correct_cf_correct
+Run 1/1 pair 548/1254 SRS_015: original_correct_cf_correct
+Run 1/1 pair 549/1254 SRS_016: original_correct_cf_correct
+Run 1/1 pair 550/1254 SRS_017: original_correct_cf_wrong
+Run 1/1 pair 551/1254 SRS_018: original_correct_cf_correct
+Failure id=SRS_019 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text=')`? A red car/sedan.\nWait, is the cement mixer truck A?\nWhy does it say "the prominent truck in the middle-right region"?\nWait, in normalized coordinates:\n'
+Run 1/1 pair 552/1254 SRS_019: original_correct_cf_correct
+Run 1/1 pair 553/1254 SRS_020: original_correct_cf_wrong
+Run 1/1 pair 554/1254 SRS_021: original_correct_cf_wrong
+Run 1/1 pair 555/1254 SRS_022: original_correct_cf_correct
+Run 1/1 pair 556/1254 SRS_023: original_correct_cf_correct
+Run 1/1 pair 557/1254 VOCN_011: original_correct_cf_correct
+Run 1/1 pair 558/1254 VOCN_012: original_wrong_cf_wrong
+Run 1/1 pair 559/1254 VOCN_013: original_wrong_cf_correct
+Run 1/1 pair 560/1254 VOCN_014: original_wrong_cf_correct
+Run 1/1 pair 561/1254 VOCN_015: original_correct_cf_correct
+Run 1/1 pair 562/1254 VOCN_016: original_wrong_cf_correct
+Run 1/1 pair 563/1254 VOCN_017: original_correct_cf_correct
+Run 1/1 pair 564/1254 VOCN_018: original_wrong_cf_correct
+Run 1/1 pair 565/1254 GSE_020: original_correct_cf_wrong
+Run 1/1 pair 566/1254 VOCN_020: original_wrong_cf_correct
+Run 1/1 pair 567/1254 DSCN_021: original_correct_cf_wrong
+Run 1/1 pair 568/1254 DSCN_022: original_correct_cf_wrong
+Run 1/1 pair 569/1254 DSCN_023: original_correct_cf_wrong
+Run 1/1 pair 570/1254 DSCN_024: original_correct_cf_correct
+Run 1/1 pair 571/1254 DSCN_025: original_correct_cf_wrong
+Run 1/1 pair 572/1254 DSCN_026: original_correct_cf_wrong
+Run 1/1 pair 573/1254 DSCN_027: original_wrong_cf_correct
+Run 1/1 pair 574/1254 DSCN_028: original_wrong_cf_wrong
+Run 1/1 pair 575/1254 DSCN_029: original_correct_cf_wrong
+Run 1/1 pair 576/1254 DSCN_030: original_correct_cf_wrong
+Run 1/1 pair 577/1254 DSC_023: original_wrong_cf_correct
+Run 1/1 pair 578/1254 DSC_025: original_wrong_cf_correct
+Run 1/1 pair 579/1254 DSC_026: original_wrong_cf_correct
+Run 1/1 pair 580/1254 DSC_027: original_wrong_cf_correct
+Run 1/1 pair 581/1254 DSC_030: original_wrong_cf_wrong
+Run 1/1 pair 582/1254 DSE_022: original_correct_cf_wrong
+Run 1/1 pair 583/1254 DSE_023: original_correct_cf_wrong
+Run 1/1 pair 584/1254 DSE_024: original_wrong_cf_correct
+Run 1/1 pair 585/1254 DSE_025: original_correct_cf_wrong
+Run 1/1 pair 586/1254 DSE_026: original_correct_cf_wrong
+Run 1/1 pair 587/1254 DSE_027: original_wrong_cf_correct
+Run 1/1 pair 588/1254 DSE_028: original_correct_cf_correct
+Run 1/1 pair 589/1254 DSE_029: original_correct_cf_wrong
+Run 1/1 pair 590/1254 DSE_030: original_correct_cf_wrong
+Run 1/1 pair 591/1254 DSE_031: original_correct_cf_wrong
+Run 1/1 pair 592/1254 DSSC_021: original_correct_cf_wrong
+Run 1/1 pair 593/1254 DSSC_022: original_correct_cf_wrong
+Run 1/1 pair 594/1254 DSSC_023: original_correct_cf_wrong
+Run 1/1 pair 595/1254 DSSC_024: original_correct_cf_correct
+Run 1/1 pair 596/1254 DSSC_025: original_correct_cf_correct
+Run 1/1 pair 597/1254 DSSC_026: original_correct_cf_correct
+Run 1/1 pair 598/1254 DSSC_027: original_correct_cf_wrong
+Run 1/1 pair 599/1254 DSSC_028: original_correct_cf_correct
+Run 1/1 pair 600/1254 DSSC_029: original_correct_cf_correct
+Run 1/1 pair 601/1254 DSSC_030: original_correct_cf_wrong
+Run 1/1 pair 602/1254 EAT_025: original_wrong_cf_correct
+Run 1/1 pair 603/1254 EAT_026: original_correct_cf_correct
+Run 1/1 pair 604/1254 EAT_027: original_correct_cf_correct
+Run 1/1 pair 605/1254 EAT_028: original_wrong_cf_correct
+Run 1/1 pair 606/1254 EAT_029: original_wrong_cf_correct
+Run 1/1 pair 607/1254 EAT_030: original_wrong_cf_correct
+Run 1/1 pair 608/1254 EAT_031: original_wrong_cf_correct
+Run 1/1 pair 609/1254 EAT_032: original_wrong_cf_correct
+Run 1/1 pair 610/1254 EAT_033: original_wrong_cf_correct
+Failure id=EAT_034 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='0 is middle-right!\nWait, or is 0.45 considered middle? Wait, why "prominent van in the middle-right region"?\nWait! Could the object at (53'
+Failure id=EAT_034 side=O attempt=2: invalid_answer_length finish_reason=length raw_text='dataset? Wait! EAT stands for something like "Event...", or "EAT_034" could be a pair ID in a benchmark!).\nWait, look at the prominent van! Which one is'
+Failure id=EAT_034 side=O attempt=3: invalid_answer_length finish_reason=length raw_text='0.49 is just left of center, or middle!).\nWait, where is "middle-right"?\nWait, look at x ~ 0.63, y ~ 0.58: there is a dark'
+Run 1/1 pair 611/1254 EAT_034: failed (see per-side diagnostics)
+Run 1/1 pair 612/1254 GSC_027: original_correct_cf_correct
+Run 1/1 pair 613/1254 GSC_028: original_wrong_cf_wrong
+Run 1/1 pair 614/1254 GSC_029: original_correct_cf_wrong
+Run 1/1 pair 615/1254 GSC_030: original_correct_cf_wrong
+Run 1/1 pair 616/1254 GSC_031: original_correct_cf_correct
+Run 1/1 pair 617/1254 GSC_032: original_correct_cf_wrong
+Run 1/1 pair 618/1254 GSC_033: original_correct_cf_wrong
+Run 1/1 pair 619/1254 GSC_034: original_correct_cf_wrong
+Run 1/1 pair 620/1254 GSC_035: original_correct_cf_correct
+Run 1/1 pair 621/1254 GSC_036: original_correct_cf_wrong
+Run 1/1 pair 622/1254 GSE_021: original_wrong_cf_correct
+Run 1/1 pair 623/1254 GSE_022: original_correct_cf_wrong
+Run 1/1 pair 624/1254 GSE_023: original_wrong_cf_correct
+Run 1/1 pair 625/1254 GSE_024: original_correct_cf_correct
+Failure id=GSE_025 side=O attempt=1: invalid_answer_length finish_reason=length raw_text=' dark sedan is oriented diagonally, but wait, next to it:\n- [790, 436] white sedan\n- [777, 508] white SUV\n-\n [800'
+Run 1/1 pair 626/1254 GSE_025: original_wrong_cf_correct
+Failure id=GSE_026 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='90].\nWait, what if the group is:\nLook at the dark van [x~210, y~540].\nWait, could it be that the cars in that parking area are:\n'
+Failure id=GSE_026 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='.\nWait, behind the white car, there is a gray crossover parked facing left [460, 235].\nWait! Look at the parking spots in brick:\nThere is a brick parking pad with two bays'
+Failure id=GSE_026 side=CF attempt=2: invalid_answer_length finish_reason=length raw_text=' chevron formation\n\nWait, WHY would someone write these options?\n"a closed circular ring" - clearly false (none of the cars form a circle).\n"an irregular scattered cluster" - a classic dist'
+Run 1/1 pair 627/1254 GSE_026: original_correct_cf_correct
+Run 1/1 pair 628/1254 GSE_027: original_correct_cf_correct
+Failure id=GSE_028 side=T attempt=1: invalid_answer_length finish_reason=length raw_text='" vs "predominantly longitudinal image-axis formation"?\nLet\'s consider which is more specific or typical in these synthetic visual reasoning benchmarks.\nWait, notice the style of the prompt:\n"You are answering a'
+Run 1/1 pair 629/1254 GSE_028: original_correct_cf_correct
+Failure id=GSE_029 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text=' longitudinal along the road, or along the image axis?\nNotice it says:\n"predominantly longitudinal image-axis formation"\n"predominantly transverse image-axis formation"\nWait, why does it say "'
+Failure id=GSE_029 side=CF attempt=2: invalid_answer_length finish_reason=length raw_text='500)\nCar 5: black SUV (y~420, x~650)\nCar 6: red car (y~370, x~800)'
+Run 1/1 pair 630/1254 GSE_029: original_wrong_cf_correct
+Run 1/1 pair 631/1254 GSE_030: original_correct_cf_wrong
+Run 1/1 pair 632/1254 GSP_026: original_correct_cf_wrong
+Run 1/1 pair 633/1254 GSP_027: original_correct_cf_correct
+Run 1/1 pair 634/1254 GSP_028: original_correct_cf_wrong
+Run 1/1 pair 635/1254 GSP_029: original_correct_cf_wrong
+Failure id=GSP_030 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='anchored near the prominent van in the lower-right region" if the group IS the cars next to/around the van?\nWait, if the group is the parked cars along the curb in the lower-'
+Failure id=GSP_030 side=CF attempt=2: invalid_answer_length finish_reason=length raw_text="`).\nWait, what about the cars in the lane: the silver car, the black car, the white van? They are lane-aligned!\nWait, let's think: is there ANY zigzag"
+Failure id=GSP_030 side=CF attempt=3: invalid_answer_length finish_reason=length raw_text='Wait, "GSP" in spatial reasoning benchmarks:\nCould GSP be "Group Spatial Pattern" or "Geometric Spatial..."?\nWait, what are the benchmarks with IDs like "GSP_030"?\nWait'
+Run 1/1 pair 636/1254 GSP_030: failed (see per-side diagnostics)
+Failure id=GSP_031 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='Silver van 1: (575, 525)\nLeft: Black car: (488, 612)\nBottom: White truck: (546, 725)\n'
+Failure id=GSP_031 side=CF attempt=2: invalid_answer_length finish_reason=length raw_text='.\nWait, are they all parked in parking spaces or a row?\nWait, look at the truck: it\'s parked parallel to them, but slightly shifted forward.\nWait, look at the text of B: "'
+Run 1/1 pair 637/1254 GSP_031: original_correct_cf_correct
+Failure id=GSP_032 side=T attempt=1: invalid_answer_length finish_reason=length raw_text=', Spatial Relation, Jigsaw, Art Style, Functional Correspondence, Multi-view Reasoning... Wait, BLINK has "Spatial Grid", but not GSP.\n- What about "GQA"? No, GQA IDs are numbers'
+Run 1/1 pair 638/1254 GSP_032: original_correct_cf_wrong
+Run 1/1 pair 639/1254 GSP_033: original_correct_cf_correct
+Run 1/1 pair 640/1254 GSP_034: original_correct_cf_wrong
+Run 1/1 pair 641/1254 GSP_035: original_correct_cf_correct
+Run 1/1 pair 642/1254 GSSC_021: original_correct_cf_correct
+Run 1/1 pair 643/1254 GSSC_022: original_correct_cf_wrong
+Run 1/1 pair 644/1254 GSSC_023: original_correct_cf_wrong
+Run 1/1 pair 645/1254 GSSC_024: original_correct_cf_wrong
+Failure id=GSSC_025 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='white sedan, red sedan, black sedan:\nWhite sedan: heading southwest.\nRed sedan: heading southwest.\nBlack sedan: heading southwest.\nDark blue SUV: heading southwest!\nWait! The dark'
+Failure id=GSSC_025 side=CF attempt=2: invalid_answer_length finish_reason=length raw_text="...\nWait, let's look at the cars parked in the middle of the plaza:\nThere's:\n1. White SUV (lower center, horizontal)\n2. Dark blue small SUV / hatchback (pointing down-"
+Run 1/1 pair 646/1254 GSSC_025: original_wrong_cf_correct
+Run 1/1 pair 647/1254 GSSC_026: original_correct_cf_wrong
+Run 1/1 pair 648/1254 GSSC_027: original_correct_cf_wrong
+Run 1/1 pair 649/1254 GSSC_028: original_correct_cf_wrong
+Run 1/1 pair 650/1254 GSSC_029: original_correct_cf_wrong
+Run 1/1 pair 651/1254 GSSC_030: original_correct_cf_correct
+Run 1/1 pair 652/1254 SAC_022: original_correct_cf_wrong
+Run 1/1 pair 653/1254 SAC_023: original_correct_cf_wrong
+Run 1/1 pair 654/1254 SAC_024: original_correct_cf_wrong
+Run 1/1 pair 655/1254 SAC_025: original_correct_cf_wrong
+Run 1/1 pair 656/1254 SAC_026: original_correct_cf_wrong
+Run 1/1 pair 657/1254 SAC_027: original_correct_cf_wrong
+Failure id=SAC_028 side=T attempt=1: invalid_answer_length finish_reason=length raw_text='ordinary forward travel vs reverse?\nWait, is there an asymmetry in the specificity of the options?\nOption B: "a cautious short reverse movement"\nOption C: "ordinary forward travel"\nOption A: "fully stationary'
+Run 1/1 pair 658/1254 SAC_028: original_correct_cf_wrong
+Run 1/1 pair 659/1254 SAC_029: original_correct_cf_wrong
+Run 1/1 pair 660/1254 SAC_030: original_correct_cf_wrong
+Run 1/1 pair 661/1254 SAC_031: original_correct_cf_wrong
+Run 1/1 pair 662/1254 SAEA_021: original_correct_cf_correct
+Run 1/1 pair 663/1254 SAEA_022: original_wrong_cf_wrong
+Run 1/1 pair 664/1254 SAEA_023: original_wrong_cf_wrong
+Run 1/1 pair 665/1254 SAEA_024: original_correct_cf_wrong
+Run 1/1 pair 666/1254 SAEA_025: original_correct_cf_wrong
+Run 1/1 pair 667/1254 SAEA_026: original_wrong_cf_wrong
+Run 1/1 pair 668/1254 SAEA_027: original_wrong_cf_wrong
+Failure id=SAEA_028 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='A, the prominent car in the lower-right region?\nOptions:\nA. fully stationary with no action cue\nB. a lateral crossing maneuver toward the image side\nC. forward travel along the visible route'
+Run 1/1 pair 669/1254 SAEA_028: original_correct_cf_wrong
+Run 1/1 pair 670/1254 SAEA_029: original_correct_cf_wrong
+Run 1/1 pair 671/1254 SAP_025: original_correct_cf_wrong
+Run 1/1 pair 672/1254 SAP_026: original_correct_cf_correct
+Run 1/1 pair 673/1254 SAP_027: original_wrong_cf_wrong
+Run 1/1 pair 674/1254 SAP_028: original_correct_cf_wrong
+Run 1/1 pair 675/1254 SAP_029: original_wrong_cf_correct
+Run 1/1 pair 676/1254 SAP_030: original_correct_cf_wrong
+Run 1/1 pair 677/1254 SAP_031: original_wrong_cf_wrong
+Run 1/1 pair 678/1254 SAP_032: original_wrong_cf_wrong
+Run 1/1 pair 679/1254 SAP_033: original_correct_cf_wrong
+Run 1/1 pair 680/1254 SAP_034: original_wrong_cf_correct
+Run 1/1 pair 681/1254 SAS_023: original_correct_cf_wrong
+Run 1/1 pair 682/1254 SAS_024: original_wrong_cf_wrong
+Run 1/1 pair 683/1254 SAS_025: original_correct_cf_wrong
+Run 1/1 pair 684/1254 SAS_026: original_correct_cf_correct
+Run 1/1 pair 685/1254 SAS_027: original_correct_cf_wrong
+Run 1/1 pair 686/1254 SAS_028: original_correct_cf_wrong
+Failure id=SAS_029 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text=' best answers the question. If an option explicitly describes insufficient visibility, select it only when supported by the available evidence. Treat all option letters equally."\nWait, does option B say "fully stationary with no'
+Run 1/1 pair 687/1254 SAS_029: original_wrong_cf_wrong
+Run 1/1 pair 688/1254 SAS_030: original_correct_cf_wrong
+Run 1/1 pair 689/1254 SAS_031: original_correct_cf_wrong
+Run 1/1 pair 690/1254 SAS_032: original_wrong_cf_wrong
+Run 1/1 pair 691/1254 SPE_026: original_wrong_cf_wrong
+Run 1/1 pair 692/1254 SPE_027: original_wrong_cf_correct
+Run 1/1 pair 693/1254 SPE_028: original_correct_cf_correct
+Run 1/1 pair 694/1254 SPE_029: original_wrong_cf_correct
+Run 1/1 pair 695/1254 SPE_030: original_correct_cf_correct
+Run 1/1 pair 696/1254 SPE_031: original_correct_cf_wrong
+Run 1/1 pair 697/1254 SPE_032: original_correct_cf_wrong
+Run 1/1 pair 698/1254 SPE_033: original_correct_cf_wrong
+Run 1/1 pair 699/1254 SPE_034: original_correct_cf_correct
+Run 1/1 pair 700/1254 SPE_035: original_correct_cf_correct
+Run 1/1 pair 701/1254 SPP_028: original_correct_cf_wrong
+Run 1/1 pair 702/1254 SPP_029: original_correct_cf_correct
+Run 1/1 pair 703/1254 SPP_030: original_correct_cf_wrong
+Run 1/1 pair 704/1254 SPP_031: original_correct_cf_correct
+Run 1/1 pair 705/1254 SPP_032: original_wrong_cf_wrong
+Run 1/1 pair 706/1254 SPP_033: original_correct_cf_correct
+Run 1/1 pair 707/1254 SPP_034: original_wrong_cf_wrong
+Run 1/1 pair 708/1254 SPP_035: original_wrong_cf_wrong
+Run 1/1 pair 709/1254 SPP_036: original_correct_cf_wrong
+Run 1/1 pair 710/1254 SPP_037: original_correct_cf_correct
+Run 1/1 pair 711/1254 SPS_030: original_correct_cf_correct
+Run 1/1 pair 712/1254 SPS_031: original_correct_cf_wrong
+Run 1/1 pair 713/1254 SPS_032: original_correct_cf_wrong
+Run 1/1 pair 714/1254 SPS_033: original_correct_cf_correct
+Run 1/1 pair 715/1254 SPS_034: original_wrong_cf_correct
+Run 1/1 pair 716/1254 SPS_035: original_correct_cf_correct
+Run 1/1 pair 717/1254 SPS_036: original_correct_cf_correct
+Run 1/1 pair 718/1254 SPS_037: original_correct_cf_wrong
+Run 1/1 pair 719/1254 SPS_038: original_correct_cf_wrong
+Run 1/1 pair 720/1254 SPS_039: original_wrong_cf_wrong
+Run 1/1 pair 721/1254 SRC_030: original_wrong_cf_wrong
+Run 1/1 pair 722/1254 SRC_031: original_correct_cf_wrong
+Run 1/1 pair 723/1254 SRC_032: original_correct_cf_correct
+Run 1/1 pair 724/1254 SRC_033: original_correct_cf_correct
+Run 1/1 pair 725/1254 SRC_034: original_correct_cf_correct
+Run 1/1 pair 726/1254 SRC_035: original_correct_cf_wrong
+Run 1/1 pair 727/1254 SRC_036: original_wrong_cf_wrong
+Run 1/1 pair 728/1254 SRC_037: original_correct_cf_correct
+Run 1/1 pair 729/1254 SRC_038: original_correct_cf_wrong
+Run 1/1 pair 730/1254 SRC_039: original_wrong_cf_correct
+Run 1/1 pair 731/1254 SRE_024: original_correct_cf_correct
+Run 1/1 pair 732/1254 SRE_025: original_correct_cf_wrong
+Run 1/1 pair 733/1254 SRE_026: original_correct_cf_correct
+Run 1/1 pair 734/1254 SRE_027: original_correct_cf_correct
+Run 1/1 pair 735/1254 SRE_028: original_wrong_cf_correct
+Run 1/1 pair 736/1254 SRE_029: original_correct_cf_correct
+Run 1/1 pair 737/1254 SRE_030: original_wrong_cf_correct
+Run 1/1 pair 738/1254 SRE_031: original_correct_cf_correct
+Run 1/1 pair 739/1254 SRE_032: original_correct_cf_correct
+Run 1/1 pair 740/1254 SRE_033: original_correct_cf_wrong
+Run 1/1 pair 741/1254 SRP_023: original_correct_cf_wrong
+Run 1/1 pair 742/1254 SRP_024: original_correct_cf_correct
+Run 1/1 pair 743/1254 SRP_025: original_wrong_cf_wrong
+Run 1/1 pair 744/1254 SRP_026: original_wrong_cf_wrong
+Run 1/1 pair 745/1254 SRP_027: original_correct_cf_wrong
+Run 1/1 pair 746/1254 SRP_028: original_correct_cf_wrong
+Run 1/1 pair 747/1254 SRP_029: original_correct_cf_wrong
+Run 1/1 pair 748/1254 SRP_030: original_correct_cf_correct
+Run 1/1 pair 749/1254 SRP_031: original_correct_cf_wrong
+Run 1/1 pair 750/1254 SRP_032: original_wrong_cf_wrong
+Run 1/1 pair 751/1254 SRS_024: original_correct_cf_wrong
+Run 1/1 pair 752/1254 SRS_025: original_correct_cf_correct
+Run 1/1 pair 753/1254 SRS_026: original_correct_cf_wrong
+Run 1/1 pair 754/1254 SRS_027: original_correct_cf_wrong
+Run 1/1 pair 755/1254 SRS_028: original_correct_cf_wrong
+Run 1/1 pair 756/1254 SRS_029: original_correct_cf_correct
+Run 1/1 pair 757/1254 SRS_030: original_correct_cf_correct
+Failure id=SRS_031 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='... wait, is it upper-center?\nWait! The question says:\n"A (the prominent truck in the upper-center region) to B (the prominent car in the upper-right region)"\nWait'
+Run 1/1 pair 758/1254 SRS_031: original_correct_cf_wrong
+Run 1/1 pair 759/1254 SRS_032: original_correct_cf_wrong
+Run 1/1 pair 760/1254 SRS_033: original_correct_cf_correct
+Failure id=VOCN_021 side=T attempt=1: invalid_answer_length finish_reason=length raw_text='?\nWait! "pair VOCN_021"!\nCould it be stereo pair? Or image pair? Or question pair?\nWait! In GQA or similar VQA datasets, questions come in balanced pairs (structural pairs'
+Run 1/1 pair 761/1254 VOCN_021: original_wrong_cf_correct
+Run 1/1 pair 762/1254 VOCN_022: original_wrong_cf_correct
+Failure id=VOCN_023 side=T attempt=1: invalid_answer_length finish_reason=length raw_text='\n3. Visual Correspondence\n4. Jigsaw\n5. Articulation\n6. Camera Pose\n7. Object Counting\n8. Spatial Relation\n9. Relative Distance\n10. Relative Reflectance\n11. Functional Correspondence'
+Run 1/1 pair 763/1254 VOCN_023: original_correct_cf_correct
+Failure id=VOCN_024 side=T attempt=1: invalid_answer_length finish_reason=length raw_text='"? Is it a pair of images, or pair of objects, or just a sample ID called "pair VOCN_024"?\nWait, why would it say "For pair VOCN_024"?\n"pair'
+Failure id=VOCN_024 side=T attempt=2: invalid_answer_length finish_reason=length raw_text='"VOCN_024" or "VOCN":\nCould it be from a Chinese benchmark translated? Or a recent 2023/2024 benchmark?\nWait, "VOC-N" or "'
+Run 1/1 pair 764/1254 VOCN_024: original_correct_cf_correct
+Run 1/1 pair 765/1254 VOCN_025: original_wrong_cf_correct
+Run 1/1 pair 766/1254 VOCN_026: original_wrong_cf_wrong
+Run 1/1 pair 767/1254 VOCN_027: original_wrong_cf_correct
+Run 1/1 pair 768/1254 VOCN_028: original_wrong_cf_correct
+Failure id=VOCN_029 side=T attempt=1: invalid_answer_length finish_reason=length raw_text='...\nWait, "pair VOCN_029"!\nWhy does it say "pair VOCN_029"?\nWait, could VOCN stand for "Vehicle Orientation..."?\nVehicle Orientation... Car... N?'
+Run 1/1 pair 769/1254 VOCN_029: original_wrong_cf_correct
+Run 1/1 pair 770/1254 VOCN_030: original_wrong_cf_correct
+Run 1/1 pair 771/1254 VOP_026: original_correct_cf_wrong
+Run 1/1 pair 772/1254 VOP_027: original_correct_cf_wrong
+Run 1/1 pair 773/1254 VOP_028: original_correct_cf_wrong
+Run 1/1 pair 774/1254 VOP_029: original_correct_cf_wrong
+Run 1/1 pair 775/1254 VOP_030: original_correct_cf_wrong
+Run 1/1 pair 776/1254 VOP_031: original_correct_cf_wrong
+Run 1/1 pair 777/1254 VOP_032: original_correct_cf_wrong
+Run 1/1 pair 778/1254 VOP_033: original_correct_cf_wrong
+Run 1/1 pair 779/1254 VOP_034: original_correct_cf_wrong
+Run 1/1 pair 780/1254 VOP_035: original_correct_cf_wrong
+Run 1/1 pair 781/1254 VOSC_021: original_wrong_cf_correct
+Failure id=VOSC_023 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='Based on the visible cab and chassis of the maroon truck in the lower-left area, its cab and front bumper face toward the top of the frame. \n\nWait, let me look really closely at the truck at x='
+Run 1/1 pair 782/1254 VOSC_023: original_correct_cf_wrong
+Run 1/1 pair 783/1254 VOSC_025: original_correct_cf_correct
+Run 1/1 pair 784/1254 VOSC_026: original_correct_cf_correct
+Failure id=VOSC_027 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='upper-right or lower-left?\n  Wait! Look at the lane markings, turn arrows, or car headlights/taillights:\n  Look at the zebra crossing at the bottom-left (`y ≈ 900'
+Run 1/1 pair 785/1254 VOSC_027: original_wrong_cf_wrong
+Failure id=VOSC_028 side=T attempt=1: invalid_answer_length finish_reason=length raw_text='" or "Visual Object Spatial..."\nWait! Could VOSC stand for "Visual Object-centric Spatial Commonsense" or "Visual Object Spatial ..."?\nWait, what about "VOS-C"'
+Run 1/1 pair 786/1254 VOSC_028: original_wrong_cf_correct
+Run 1/1 pair 787/1254 VOSC_029: original_wrong_cf_correct
+Failure id=VOSC_030 side=O attempt=1: invalid_answer_length finish_reason=length raw_text=":\nThe handlebars and front wheel are at the left, pointing towards roughly 10 o'clock or 9 o'clock?\nWait, let's look at the scooter at\n [645,"
+Run 1/1 pair 788/1254 VOSC_030: original_correct_cf_correct
+Run 1/1 pair 789/1254 DSCN_031: original_correct_cf_wrong
+Run 1/1 pair 790/1254 DSCN_032: original_wrong_cf_correct
+Failure id=DSCN_033 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='...\nWait, why "unusually"?\nCould it be "conventionally larger" vs "unusually smaller"?\nWait! If someone or something has a larger/smaller projected footprint, why "conventionally" or "'
+Failure id=DSCN_033 side=O attempt=2: invalid_answer_length finish_reason=length raw_text='A has an approximately equal projected footprint to B? Or does D say:\n"A and B have approximately equal projected footprints"\nWait, why does option A say "unusually smaller", option C say'
+Run 1/1 pair 791/1254 DSCN_033: original_wrong_cf_correct
+Run 1/1 pair 792/1254 DSCN_034: original_correct_cf_wrong
+Run 1/1 pair 793/1254 DSCN_035: original_correct_cf_wrong
+Run 1/1 pair 794/1254 DSCN_036: original_correct_cf_correct
+Run 1/1 pair 795/1254 DSCN_037: original_correct_cf_wrong
+Run 1/1 pair 796/1254 DSCN_038: original_correct_cf_wrong
+Run 1/1 pair 797/1254 DSCN_039: original_correct_cf_wrong
+Run 1/1 pair 798/1254 DSCN_040: original_correct_cf_correct
+Run 1/1 pair 799/1254 DSCN_041: original_wrong_cf_wrong
+Run 1/1 pair 800/1254 DSCN_042: original_correct_cf_wrong
+Run 1/1 pair 801/1254 DSCN_043: original_correct_cf_correct
+Run 1/1 pair 802/1254 DSCN_044: original_correct_cf_wrong
+Run 1/1 pair 803/1254 DSCN_045: original_correct_cf_wrong
+Run 1/1 pair 804/1254 DSCN_046: original_wrong_cf_wrong
+Run 1/1 pair 805/1254 DSCN_047: original_correct_cf_wrong
+Run 1/1 pair 806/1254 DSCN_048: original_correct_cf_wrong
+Run 1/1 pair 807/1254 DSCN_049: original_correct_cf_wrong
+Run 1/1 pair 808/1254 DSCN_050: original_correct_cf_wrong
+Run 1/1 pair 809/1254 DSC_033: original_wrong_cf_correct
+Run 1/1 pair 810/1254 DSC_034: original_wrong_cf_wrong
+Run 1/1 pair 811/1254 DSC_035: original_wrong_cf_correct
+Failure id=DSC_036 side=T attempt=1: invalid_answer_length finish_reason=length raw_text='"? That wouldn\'t make sense unless this is a multiple-choice question where the options are standard across all questions in the dataset!\nWhat dataset has standard options:\nA. A and B have approximately equal projected footprints\n'
+Run 1/1 pair 812/1254 DSC_036: original_wrong_cf_correct
+Run 1/1 pair 813/1254 DSC_037: original_wrong_cf_correct
+Run 1/1 pair 814/1254 DSC_042: original_wrong_cf_wrong
+Run 1/1 pair 815/1254 DSC_043: original_wrong_cf_correct
+Run 1/1 pair 816/1254 DSC_044: original_wrong_cf_correct
+Run 1/1 pair 817/1254 DSC_047: original_correct_cf_correct
+Run 1/1 pair 818/1254 DSC_049: original_wrong_cf_correct
+Run 1/1 pair 819/1254 DSC_050: original_wrong_cf_correct
+Failure id=DSC_052 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text="is there a second car in the lower-right region?\nThere's a black car at the bottom right corner:\n [870, 870, 960, 10"
+Run 1/1 pair 820/1254 DSC_052: original_wrong_cf_wrong
+Run 1/1 pair 821/1254 DSE_032: original_correct_cf_wrong
+Run 1/1 pair 822/1254 DSE_033: original_wrong_cf_correct
+Run 1/1 pair 823/1254 DSE_034: original_wrong_cf_correct
+Failure id=DSE_035 side=T attempt=1: invalid_answer_length finish_reason=length raw_text='..."\nWait, what about "DSE_035"?\nCould it be from a dataset where A is closer to the camera than B?\nLet\'s consider: Option A is "A is closer to'
+Run 1/1 pair 824/1254 DSE_035: original_correct_cf_correct
+Run 1/1 pair 825/1254 DSE_036: original_wrong_cf_wrong
+Run 1/1 pair 826/1254 DSE_037: original_correct_cf_correct
+Run 1/1 pair 827/1254 DSE_038: original_correct_cf_wrong
+Failure id=DSE_039 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='Depth and Scale Evaluation, or dataset name:\nLet\'s search memory for "DSE_039" or similar benchmark:\nWait! Could it be from:\n- "MM-Spatial"?'
+Run 1/1 pair 828/1254 DSE_039: original_wrong_cf_wrong
+Run 1/1 pair 829/1254 DSE_040: original_wrong_cf_correct
+Failure id=DSE_041 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text=' width).\ny is vertically (0 to 1).\nWait, if x goes from 0 to 1000:\nx=300 is middle-left (between left edge '
+Run 1/1 pair 830/1254 DSE_041: original_correct_cf_correct
+Run 1/1 pair 831/1254 DSE_042: original_correct_cf_correct
+Run 1/1 pair 832/1254 DSE_043: original_correct_cf_correct
+Run 1/1 pair 833/1254 DSE_044: original_correct_cf_wrong
+Run 1/1 pair 834/1254 DSE_045: original_correct_cf_wrong
+Run 1/1 pair 835/1254 DSE_046: original_correct_cf_correct
+Run 1/1 pair 836/1254 DSE_047: original_correct_cf_correct
+Run 1/1 pair 837/1254 DSE_048: original_wrong_cf_correct
+Run 1/1 pair 838/1254 DSE_049: original_correct_cf_correct
+Run 1/1 pair 839/1254 DSE_050: original_correct_cf_correct
+Run 1/1 pair 840/1254 DSE_051: original_wrong_cf_correct
+Run 1/1 pair 841/1254 DSSC_031: original_correct_cf_wrong
+Run 1/1 pair 842/1254 DSSC_032: original_correct_cf_wrong
+Run 1/1 pair 843/1254 DSSC_033: original_correct_cf_wrong
+Run 1/1 pair 844/1254 DSSC_034: original_correct_cf_wrong
+Run 1/1 pair 845/1254 DSSC_035: original_correct_cf_correct
+Run 1/1 pair 846/1254 DSSC_036: original_correct_cf_correct
+Run 1/1 pair 847/1254 DSSC_037: original_correct_cf_wrong
+Run 1/1 pair 848/1254 DSSC_038: original_correct_cf_wrong
+Run 1/1 pair 849/1254 DSSC_039: original_correct_cf_correct
+Failure id=DSSC_040 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='/tricycles `[744, 194, 846, 230]` and `[744, 233, 856, 271]`?'
+Run 1/1 pair 850/1254 DSSC_040: original_correct_cf_wrong
+Run 1/1 pair 851/1254 DSSC_041: original_correct_cf_wrong
+Run 1/1 pair 852/1254 DSSC_042: original_correct_cf_correct
+Run 1/1 pair 853/1254 DSSC_043: original_wrong_cf_wrong
+Run 1/1 pair 854/1254 DSSC_044: original_correct_cf_correct
+Run 1/1 pair 855/1254 DSSC_045: original_correct_cf_wrong
+Run 1/1 pair 856/1254 DSSC_046: original_correct_cf_wrong
+Run 1/1 pair 857/1254 DSSC_047: original_correct_cf_wrong
+Run 1/1 pair 858/1254 DSSC_048: original_correct_cf_wrong
+Run 1/1 pair 859/1254 DSSC_049: original_correct_cf_wrong
+Failure id=DSSC_050 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text=')^2 + (508-468)^2) = sqrt(85^2 + 40^2) = sqrt(7225 + 1600) = sqrt(882'
+Run 1/1 pair 860/1254 DSSC_050: original_correct_cf_correct
+Run 1/1 pair 861/1254 EAT_035: original_wrong_cf_correct
+Run 1/1 pair 862/1254 EAT_036: original_wrong_cf_correct
+Run 1/1 pair 863/1254 EAT_037: original_wrong_cf_wrong
+Run 1/1 pair 864/1254 EAT_038: original_correct_cf_correct
+Failure id=EAT_039 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text="Wait, let's look closely at the green tarp truck:\nThe cargo bed has a green cover (`绿色通道` lane!).\nWait, where is the cab of this truck?\nIs the cab at the bottom,"
+Run 1/1 pair 865/1254 EAT_039: original_correct_cf_correct
+Run 1/1 pair 866/1254 EAT_040: original_wrong_cf_wrong
+Run 1/1 pair 867/1254 EAT_041: original_wrong_cf_wrong
+Run 1/1 pair 868/1254 EAT_042: original_wrong_cf_correct
+Run 1/1 pair 869/1254 EAT_043: original_wrong_cf_correct
+Run 1/1 pair 870/1254 EAT_044: original_wrong_cf_wrong
+Run 1/1 pair 871/1254 EAT_045: original_wrong_cf_correct
+Failure id=EAT_046 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text="is the heading of cars on this road perpendicular to the image plane?\nWait, let's look at the camera angle:\nThe camera is an aerial/drone shot looking straight down the avenue!\nThe avenue recedes directly into"
+Run 1/1 pair 872/1254 EAT_046: original_wrong_cf_wrong
+Run 1/1 pair 873/1254 EAT_047: original_correct_cf_wrong
+Run 1/1 pair 874/1254 EAT_048: original_correct_cf_correct
+Failure id=EAT_049 side=O attempt=1: invalid_answer_length finish_reason=length raw_text=', y=460, the y-coordinate is ~460.\nThe other end of the bus is at x=0, y=530 (y is larger, i.e., lower part'
+Run 1/1 pair 875/1254 EAT_049: original_correct_cf_correct
+Failure id=EAT_050 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='..." no, EAT_xxx.\nWait, let\'s look at the brown van:\nIs the brown van a "prominent van"?\nYes, it\'s right in the open area of the lower-'
+Run 1/1 pair 876/1254 EAT_050: original_correct_cf_wrong
+Failure id=EAT_051 side=T attempt=1: invalid_answer_length finish_reason=length raw_text='"?\nWait! What if the dataset has pairs of images, or pairs of objects, or it\'s named "pair <ID>"?\nWait, in MM-Spatial or similar?\nWait, what'
+Run 1/1 pair 877/1254 EAT_051: original_wrong_cf_wrong
+Run 1/1 pair 878/1254 EAT_052: original_wrong_cf_wrong
+Run 1/1 pair 879/1254 EAT_053: original_correct_cf_wrong
+Run 1/1 pair 880/1254 EAT_054: original_correct_cf_wrong
+Run 1/1 pair 881/1254 GSC_037: original_correct_cf_wrong
+Run 1/1 pair 882/1254 GSC_038: original_correct_cf_wrong
+Run 1/1 pair 883/1254 GSC_039: original_correct_cf_wrong
+Run 1/1 pair 884/1254 GSC_040: original_correct_cf_wrong
+Run 1/1 pair 885/1254 GSC_041: original_correct_cf_correct
+Run 1/1 pair 886/1254 GSC_042: original_correct_cf_wrong
+Failure id=GSC_043 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='"a compact arc-shaped waiting line"?\nWait, in that same image, there is an arc-shaped line of cars!\nCould the question be contrasting different groups, where one pair has the arc-shaped line of cars,'
+Run 1/1 pair 887/1254 GSC_043: original_correct_cf_wrong
+Run 1/1 pair 888/1254 GSC_044: original_correct_cf_wrong
+Run 1/1 pair 889/1254 GSC_045: original_correct_cf_correct
+Run 1/1 pair 890/1254 GSC_046: original_correct_cf_wrong
+Run 1/1 pair 891/1254 GSC_047: original_correct_cf_wrong
+Run 1/1 pair 892/1254 GSC_048: original_correct_cf_wrong
+Failure id=GSC_049 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='"?\nWait, "GSC" -> "Group Spatial Configuration"?\nIn some visual reasoning tasks on spatial grouping, patterns might be:\n- lane-aligned / parking-row\n- circular ring\n-'
+Run 1/1 pair 893/1254 GSC_049: original_correct_cf_correct
+Run 1/1 pair 894/1254 GSC_050: original_wrong_cf_wrong
+Run 1/1 pair 895/1254 GSC_051: original_correct_cf_wrong
+Run 1/1 pair 896/1254 GSC_052: original_correct_cf_wrong
+Run 1/1 pair 897/1254 GSC_053: original_correct_cf_correct
+Run 1/1 pair 898/1254 GSC_054: original_correct_cf_wrong
+Run 1/1 pair 899/1254 GSC_055: original_correct_cf_wrong
+Run 1/1 pair 900/1254 GSC_056: original_correct_cf_wrong
+Run 1/1 pair 901/1254 GSE_031: original_correct_cf_wrong
+Run 1/1 pair 902/1254 GSE_032: original_wrong_cf_wrong
+Run 1/1 pair 903/1254 GSE_033: original_correct_cf_correct
+Run 1/1 pair 904/1254 GSE_034: original_correct_cf_correct
+Run 1/1 pair 905/1254 GSE_035: original_wrong_cf_correct
+Run 1/1 pair 906/1254 GSE_036: original_correct_cf_wrong
+Run 1/1 pair 907/1254 GSE_037: original_correct_cf_wrong
+Run 1/1 pair 908/1254 GSE_038: original_correct_cf_correct
+Run 1/1 pair 909/1254 GSE_039: original_wrong_cf_wrong
+Run 1/1 pair 910/1254 GSE_040: original_correct_cf_wrong
+Run 1/1 pair 911/1254 GSE_041: original_correct_cf_correct
+Failure id=GSE_042 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='Let\'s analyze the phrasing of the question and the scene carefully:\n"what overall geometric arrangement is formed by the selected group anchored near the prominent car in the middle-left region?"\n\nWait, look at the options again:\n'
+Run 1/1 pair 912/1254 GSE_042: original_wrong_cf_wrong
+Run 1/1 pair 913/1254 GSE_043: original_wrong_cf_wrong
+Run 1/1 pair 914/1254 GSE_044: original_correct_cf_wrong
+Run 1/1 pair 915/1254 GSE_045: original_correct_cf_correct
+Run 1/1 pair 916/1254 GSE_047: original_correct_cf_correct
+Run 1/1 pair 917/1254 GSE_048: original_correct_cf_wrong
+Run 1/1 pair 918/1254 GSE_049: original_correct_cf_wrong
+Run 1/1 pair 919/1254 GSE_050: original_correct_cf_wrong
+Failure id=GSP_036 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='), then lane with straight arrow (has silver van [588, 860]).\nWait! The white car [495, 766] is in the left lane of this divided section (lane with'
+Run 1/1 pair 920/1254 GSP_036: original_correct_cf_wrong
+Run 1/1 pair 921/1254 GSP_037: original_correct_cf_correct
+Run 1/1 pair 922/1254 GSP_038: original_correct_cf_wrong
+Run 1/1 pair 923/1254 GSP_039: original_correct_cf_correct
+Run 1/1 pair 924/1254 GSP_040: original_correct_cf_wrong
+Run 1/1 pair 925/1254 GSP_041: original_correct_cf_correct
+Run 1/1 pair 926/1254 GSP_042: original_wrong_cf_correct
+Run 1/1 pair 927/1254 GSP_043: original_correct_cf_correct
+Run 1/1 pair 928/1254 GSP_044: original_correct_cf_wrong
+Run 1/1 pair 929/1254 GSP_045: original_wrong_cf_wrong
+Run 1/1 pair 930/1254 GSP_046: original_correct_cf_wrong
+Run 1/1 pair 931/1254 GSP_047: original_correct_cf_correct
+Run 1/1 pair 932/1254 GSP_048: original_correct_cf_wrong
+Run 1/1 pair 933/1254 GSP_049: original_wrong_cf_correct
+Failure id=GSP_050 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text=' (254, 716).\nWait, look at the arrangement of the bus (235, 550), the car behind/next to it (290, 540), the'
+Run 1/1 pair 934/1254 GSP_050: original_wrong_cf_wrong
+Run 1/1 pair 935/1254 GSP_051: original_wrong_cf_correct
+Run 1/1 pair 936/1254 GSP_052: original_correct_cf_wrong
+Failure id=GSP_053 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='-something"?\nWait, "pair GSP_053"! What is GSP?\nGSP: could it be "Geometric Spatial Pattern"? "Ground Spatial Pattern"?\nWait, "GSP_'
+Failure id=GSP_053 side=CF attempt=2: invalid_answer_length finish_reason=length raw_text='row pattern"?\nWait, why would a question have:\nA. an ordinary lane-aligned or parking-row pattern\nB. an irregular scattered cluster\nC. a closed circular ring\nD. a collision-'
+Run 1/1 pair 937/1254 GSP_053: original_correct_cf_wrong
+Run 1/1 pair 938/1254 GSP_054: original_correct_cf_wrong
+Run 1/1 pair 939/1254 GSP_055: original_wrong_cf_correct
+Run 1/1 pair 940/1254 GSSC_031: original_correct_cf_wrong
+Failure id=GSSC_032 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text='... wait, why "pair"?\nWait! Is it from "MM-Spatial" or "SpatialQA" or "Robo3D"?\nWait, what about "ST-VQA", "BLINK", "SEED-'
+Run 1/1 pair 941/1254 GSSC_032: original_correct_cf_correct
+Run 1/1 pair 942/1254 GSSC_033: original_correct_cf_wrong
+Failure id=GSSC_034 side=CF attempt=1: APITimeoutError: Request timed out. finish_reason=None raw_text=''
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 98, in map_httpcore_exceptions
+    yield
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 242, in handle_request
+    raise exc from None
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 224, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection.py", line 96, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 125, in handle_request
+    raise exc
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 97, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 167, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 200, in _receive_event
+    data = self._network_stream.read(self.READ_NUM_BYTES, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_backends/sync.py", line 125, in read
+    with map_exceptions(exc_map):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_exceptions.py", line 17, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1076, in request
+    response = self._send_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 599, in _send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 578, in _send_with_auth_retry
+    response = super()._send_request(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 999, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 980, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1008, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1043, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1076, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 244, in handle_request
+    with map_httpcore_exceptions():
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 115, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 329, in query_with_retries
+    result = backend.query(pair, side, timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 262, in query
+    response = self.client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1308, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1368, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1094, in request
+    raise APITimeoutError(request=request) from err
+openai.APITimeoutError: Request timed out.
+
+Failure id=GSSC_034 side=CF attempt=2: invalid_answer_length finish_reason=length raw_text='In this image, the vehicles in the designated parking area are arranged parallel to one another along marked bays, conforming to a standard angled parking layout. Thus, the selected group follows an ordinary lane-aligned or parking-row patt'
+Run 1/1 pair 943/1254 GSSC_034: original_correct_cf_wrong
+Run 1/1 pair 944/1254 GSSC_035: original_correct_cf_correct
+Run 1/1 pair 945/1254 GSSC_036: original_wrong_cf_correct
+Run 1/1 pair 946/1254 GSSC_037: original_correct_cf_correct
+Run 1/1 pair 947/1254 GSSC_038: original_correct_cf_wrong
+Run 1/1 pair 948/1254 GSSC_039: original_correct_cf_wrong
+Run 1/1 pair 949/1254 GSSC_040: original_wrong_cf_correct
+Run 1/1 pair 950/1254 GSSC_041: original_correct_cf_wrong
+Run 1/1 pair 951/1254 GSSC_042: original_correct_cf_wrong
+Run 1/1 pair 952/1254 GSSC_043: original_correct_cf_wrong
+Run 1/1 pair 953/1254 GSSC_044: original_correct_cf_correct
+Run 1/1 pair 954/1254 GSSC_045: original_wrong_cf_correct
+Run 1/1 pair 955/1254 GSSC_046: original_correct_cf_wrong
+Run 1/1 pair 956/1254 GSSC_047: original_correct_cf_wrong
+Run 1/1 pair 957/1254 GSSC_048: original_correct_cf_wrong
+Run 1/1 pair 958/1254 GSSC_049: original_correct_cf_wrong
+Run 1/1 pair 959/1254 GSSC_050: original_correct_cf_wrong
+Run 1/1 pair 960/1254 SAC_032: original_wrong_cf_correct
+Run 1/1 pair 961/1254 SAC_033: original_correct_cf_wrong
+Run 1/1 pair 962/1254 SAC_034: original_correct_cf_wrong
+Run 1/1 pair 963/1254 SAC_035: original_correct_cf_wrong
+Run 1/1 pair 964/1254 SAC_036: original_correct_cf_wrong
+Run 1/1 pair 965/1254 SAC_037: original_wrong_cf_wrong
+Run 1/1 pair 966/1254 SAC_038: original_correct_cf_wrong
+Run 1/1 pair 967/1254 SAC_039: original_correct_cf_wrong
+Run 1/1 pair 968/1254 SAC_040: original_correct_cf_wrong
+Run 1/1 pair 969/1254 SAC_041: original_correct_cf_correct
+Run 1/1 pair 970/1254 SAC_042: original_wrong_cf_wrong
+Run 1/1 pair 971/1254 SAC_043: original_correct_cf_wrong
+Run 1/1 pair 972/1254 SAC_044: original_wrong_cf_wrong
+Run 1/1 pair 973/1254 SAC_045: original_correct_cf_wrong
+Run 1/1 pair 974/1254 SAC_046: original_correct_cf_wrong
+Run 1/1 pair 975/1254 SAC_047: original_correct_cf_wrong
+Run 1/1 pair 976/1254 SAC_048: original_wrong_cf_wrong
+Run 1/1 pair 977/1254 SAC_049: original_wrong_cf_wrong
+Run 1/1 pair 978/1254 SAC_050: original_correct_cf_wrong
+Run 1/1 pair 979/1254 SAC_051: original_correct_cf_wrong
+Run 1/1 pair 980/1254 SAEA_031: original_correct_cf_wrong
+Run 1/1 pair 981/1254 SAEA_032: original_correct_cf_wrong
+Run 1/1 pair 982/1254 SAEA_033: original_correct_cf_wrong
+Run 1/1 pair 983/1254 SAEA_034: original_wrong_cf_wrong
+Run 1/1 pair 984/1254 SAEA_035: original_wrong_cf_wrong
+Run 1/1 pair 985/1254 SAEA_036: original_correct_cf_wrong
+Run 1/1 pair 986/1254 SAEA_037: original_correct_cf_wrong
+Run 1/1 pair 987/1254 SAEA_038: original_correct_cf_wrong
+Run 1/1 pair 988/1254 SAEA_039: original_correct_cf_wrong
+Run 1/1 pair 989/1254 SAEA_040: original_wrong_cf_wrong
+Run 1/1 pair 990/1254 SAEA_041: original_correct_cf_wrong
+Run 1/1 pair 991/1254 SAEA_042: original_correct_cf_correct
+Run 1/1 pair 992/1254 SAEA_043: original_wrong_cf_correct
+Run 1/1 pair 993/1254 SAEA_044: original_correct_cf_wrong
+Run 1/1 pair 994/1254 SAEA_045: original_correct_cf_wrong
+Run 1/1 pair 995/1254 SAEA_046: original_correct_cf_correct
+Run 1/1 pair 996/1254 SAEA_047: original_correct_cf_wrong
+Run 1/1 pair 997/1254 SAEA_048: original_correct_cf_wrong
+Run 1/1 pair 998/1254 SAEA_049: original_wrong_cf_correct
+Run 1/1 pair 999/1254 SAEA_050: original_correct_cf_correct
+Run 1/1 pair 1000/1254 SAP_035: original_correct_cf_wrong
+Run 1/1 pair 1001/1254 SAP_036: original_wrong_cf_correct
+Run 1/1 pair 1002/1254 SAP_037: original_correct_cf_wrong
+Run 1/1 pair 1003/1254 SAP_038: original_correct_cf_correct
+Run 1/1 pair 1004/1254 SAP_039: original_correct_cf_correct
+Run 1/1 pair 1005/1254 SAP_040: original_correct_cf_correct
+Run 1/1 pair 1006/1254 SAP_041: original_correct_cf_wrong
+Failure id=SAP_042 side=O attempt=1: APITimeoutError: Request timed out. finish_reason=None raw_text=''
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 98, in map_httpcore_exceptions
+    yield
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 242, in handle_request
+    raise exc from None
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 224, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection.py", line 96, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 125, in handle_request
+    raise exc
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 97, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 167, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 200, in _receive_event
+    data = self._network_stream.read(self.READ_NUM_BYTES, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_backends/sync.py", line 125, in read
+    with map_exceptions(exc_map):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_exceptions.py", line 17, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1076, in request
+    response = self._send_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 599, in _send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 578, in _send_with_auth_retry
+    response = super()._send_request(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 999, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 980, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1008, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1043, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1076, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 244, in handle_request
+    with map_httpcore_exceptions():
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 115, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 329, in query_with_retries
+    result = backend.query(pair, side, timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 262, in query
+    response = self.client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1308, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1368, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1094, in request
+    raise APITimeoutError(request=request) from err
+openai.APITimeoutError: Request timed out.
+
+Run 1/1 pair 1007/1254 SAP_042: original_correct_cf_correct
+Run 1/1 pair 1008/1254 SAP_043: original_wrong_cf_correct
+Run 1/1 pair 1009/1254 SAP_044: original_correct_cf_correct
+Run 1/1 pair 1010/1254 SAP_045: original_correct_cf_correct
+Run 1/1 pair 1011/1254 SAP_046: original_correct_cf_correct
+Run 1/1 pair 1012/1254 SAP_047: original_correct_cf_correct
+Run 1/1 pair 1013/1254 SAP_048: original_correct_cf_wrong
+Run 1/1 pair 1014/1254 SAP_049: original_correct_cf_correct
+Run 1/1 pair 1015/1254 SAP_050: original_correct_cf_wrong
+Run 1/1 pair 1016/1254 SAP_051: original_correct_cf_wrong
+Run 1/1 pair 1017/1254 SAP_052: original_wrong_cf_correct
+Run 1/1 pair 1018/1254 SAP_053: original_correct_cf_correct
+Run 1/1 pair 1019/1254 SAP_054: original_correct_cf_wrong
+Run 1/1 pair 1020/1254 SAS_033: original_wrong_cf_wrong
+Run 1/1 pair 1021/1254 SAS_034: original_correct_cf_wrong
+Run 1/1 pair 1022/1254 SAS_035: original_correct_cf_wrong
+Run 1/1 pair 1023/1254 SAS_036: original_correct_cf_wrong
+Run 1/1 pair 1024/1254 SAS_037: original_correct_cf_wrong
+Run 1/1 pair 1025/1254 SAS_038: original_correct_cf_wrong
+Run 1/1 pair 1026/1254 SAS_039: original_correct_cf_wrong
+Run 1/1 pair 1027/1254 SAS_040: original_correct_cf_wrong
+Run 1/1 pair 1028/1254 SAS_041: original_wrong_cf_wrong
+Run 1/1 pair 1029/1254 SAS_042: original_correct_cf_correct
+Run 1/1 pair 1030/1254 SAS_043: original_wrong_cf_correct
+Run 1/1 pair 1031/1254 SAS_044: original_correct_cf_wrong
+Run 1/1 pair 1032/1254 SAS_045: original_correct_cf_correct
+Run 1/1 pair 1033/1254 SAS_046: original_correct_cf_wrong
+Run 1/1 pair 1034/1254 SAS_047: original_correct_cf_wrong
+Run 1/1 pair 1035/1254 SAS_048: original_correct_cf_correct
+Run 1/1 pair 1036/1254 SAS_049: original_wrong_cf_wrong
+Run 1/1 pair 1037/1254 SAS_050: original_correct_cf_wrong
+Run 1/1 pair 1038/1254 SAS_051: original_correct_cf_wrong
+Run 1/1 pair 1039/1254 SAS_052: original_wrong_cf_wrong
+Run 1/1 pair 1040/1254 SPC_050: original_correct_cf_correct
+Run 1/1 pair 1041/1254 SPC_051: original_correct_cf_correct
+Run 1/1 pair 1042/1254 SPC_052: original_wrong_cf_wrong
+Run 1/1 pair 1043/1254 SPC_053: original_correct_cf_correct
+Run 1/1 pair 1044/1254 SPC_054: original_correct_cf_correct
+Run 1/1 pair 1045/1254 SPC_055: original_correct_cf_correct
+Run 1/1 pair 1046/1254 SPC_056: original_wrong_cf_wrong
+Run 1/1 pair 1047/1254 SPC_057: original_correct_cf_correct
+Run 1/1 pair 1048/1254 SPC_058: original_correct_cf_correct
+Run 1/1 pair 1049/1254 SPC_059: original_correct_cf_correct
+Run 1/1 pair 1050/1254 SPC_060: original_correct_cf_correct
+Run 1/1 pair 1051/1254 SPC_061: original_wrong_cf_wrong
+Run 1/1 pair 1052/1254 SPC_062: original_correct_cf_correct
+Run 1/1 pair 1053/1254 SPC_063: original_correct_cf_correct
+Run 1/1 pair 1054/1254 SPC_064: original_correct_cf_wrong
+Run 1/1 pair 1055/1254 SPC_065: original_correct_cf_correct
+Run 1/1 pair 1056/1254 SPC_066: original_correct_cf_correct
+Run 1/1 pair 1057/1254 SPC_068: original_correct_cf_correct
+Run 1/1 pair 1058/1254 SPC_069: original_correct_cf_correct
+Run 1/1 pair 1059/1254 SPE_036: original_correct_cf_correct
+Run 1/1 pair 1060/1254 SPE_037: original_correct_cf_correct
+Run 1/1 pair 1061/1254 SPE_038: original_correct_cf_correct
+Run 1/1 pair 1062/1254 SPE_039: original_correct_cf_correct
+Run 1/1 pair 1063/1254 SPE_040: original_wrong_cf_correct
+Run 1/1 pair 1064/1254 SPE_041: original_correct_cf_correct
+Run 1/1 pair 1065/1254 SPE_042: original_correct_cf_wrong
+Run 1/1 pair 1066/1254 SPE_043: original_correct_cf_correct
+Run 1/1 pair 1067/1254 SPE_044: original_wrong_cf_wrong
+Run 1/1 pair 1068/1254 SPE_045: original_correct_cf_correct
+Run 1/1 pair 1069/1254 SPE_046: original_wrong_cf_wrong
+Run 1/1 pair 1070/1254 SPE_047: original_correct_cf_correct
+Run 1/1 pair 1071/1254 SPE_048: original_correct_cf_correct
+Run 1/1 pair 1072/1254 SPE_049: original_wrong_cf_correct
+Run 1/1 pair 1073/1254 SPE_050: original_correct_cf_correct
+Run 1/1 pair 1074/1254 SPE_052: original_wrong_cf_correct
+Run 1/1 pair 1075/1254 SPE_053: original_wrong_cf_correct
+Run 1/1 pair 1076/1254 SPE_054: original_correct_cf_correct
+Run 1/1 pair 1077/1254 SPE_055: original_wrong_cf_wrong
+Run 1/1 pair 1078/1254 SPP_038: original_correct_cf_wrong
+Run 1/1 pair 1079/1254 SPP_039: original_correct_cf_correct
+Run 1/1 pair 1080/1254 SPP_040: original_correct_cf_correct
+Run 1/1 pair 1081/1254 SPP_041: original_correct_cf_correct
+Run 1/1 pair 1082/1254 SPP_042: original_correct_cf_wrong
+Run 1/1 pair 1083/1254 SPP_043: original_correct_cf_correct
+Run 1/1 pair 1084/1254 SPP_044: original_correct_cf_correct
+Run 1/1 pair 1085/1254 SPP_045: original_correct_cf_correct
+Run 1/1 pair 1086/1254 SPP_046: original_correct_cf_correct
+Run 1/1 pair 1087/1254 SPP_047: original_correct_cf_correct
+Run 1/1 pair 1088/1254 SPP_048: original_correct_cf_correct
+Run 1/1 pair 1089/1254 SPP_049: original_correct_cf_correct
+Run 1/1 pair 1090/1254 SPP_050: original_wrong_cf_correct
+Run 1/1 pair 1091/1254 SPP_051: original_correct_cf_correct
+Run 1/1 pair 1092/1254 SPP_052: original_correct_cf_correct
+Run 1/1 pair 1093/1254 SPP_053: original_correct_cf_correct
+Run 1/1 pair 1094/1254 SPP_054: original_correct_cf_wrong
+Run 1/1 pair 1095/1254 SPP_055: original_correct_cf_wrong
+Run 1/1 pair 1096/1254 SPP_056: original_correct_cf_correct
+Run 1/1 pair 1097/1254 SPP_057: original_correct_cf_correct
+Run 1/1 pair 1098/1254 SPS_040: original_correct_cf_correct
+Run 1/1 pair 1099/1254 SPS_041: original_correct_cf_correct
+Run 1/1 pair 1100/1254 SPS_042: original_correct_cf_correct
+Failure id=SPS_043 side=CF attempt=1: invalid_answer_length finish_reason=length raw_text=' or something, or it\'s from a spatial dataset.\nWait, let\'s think: why would it be B vs C?\nCould it be upper-center? Often people describe "upper-center" if it\''
+Run 1/1 pair 1101/1254 SPS_043: original_correct_cf_correct
+Run 1/1 pair 1102/1254 SPS_044: original_correct_cf_correct
+Run 1/1 pair 1103/1254 SPS_045: original_correct_cf_correct
+Run 1/1 pair 1104/1254 SPS_046: original_correct_cf_correct
+Run 1/1 pair 1105/1254 SPS_047: original_correct_cf_correct
+Run 1/1 pair 1106/1254 SPS_048: original_correct_cf_correct
+Run 1/1 pair 1107/1254 SPS_049: original_correct_cf_correct
+Run 1/1 pair 1108/1254 SPS_050: original_correct_cf_correct
+Run 1/1 pair 1109/1254 SPS_051: original_correct_cf_correct
+Run 1/1 pair 1110/1254 SPS_052: original_correct_cf_correct
+Run 1/1 pair 1111/1254 SPS_053: original_correct_cf_correct
+Run 1/1 pair 1112/1254 SPS_054: original_correct_cf_correct
+Run 1/1 pair 1113/1254 SPS_055: original_correct_cf_correct
+Run 1/1 pair 1114/1254 SPS_056: original_correct_cf_correct
+Run 1/1 pair 1115/1254 SPS_057: original_correct_cf_correct
+Run 1/1 pair 1116/1254 SPS_058: original_wrong_cf_wrong
+Run 1/1 pair 1117/1254 SPS_059: original_correct_cf_correct
+Run 1/1 pair 1118/1254 SRC_040: original_correct_cf_correct
+Run 1/1 pair 1119/1254 SRC_041: original_correct_cf_wrong
+Run 1/1 pair 1120/1254 SRC_042: original_wrong_cf_wrong
+Run 1/1 pair 1121/1254 SRC_043: original_correct_cf_correct
+Run 1/1 pair 1122/1254 SRC_044: original_wrong_cf_wrong
+Run 1/1 pair 1123/1254 SRC_045: original_wrong_cf_wrong
+Run 1/1 pair 1124/1254 SRC_046: original_wrong_cf_correct
+Run 1/1 pair 1125/1254 SRC_047: original_correct_cf_wrong
+Run 1/1 pair 1126/1254 SRC_048: original_wrong_cf_correct
+Run 1/1 pair 1127/1254 SRC_049: original_correct_cf_correct
+Run 1/1 pair 1128/1254 SRC_050: original_wrong_cf_wrong
+Run 1/1 pair 1129/1254 SRC_051: original_correct_cf_wrong
+Run 1/1 pair 1130/1254 SRC_052: original_correct_cf_wrong
+Run 1/1 pair 1131/1254 SRC_053: original_correct_cf_correct
+Run 1/1 pair 1132/1254 SRC_054: original_wrong_cf_wrong
+Run 1/1 pair 1133/1254 SRC_055: original_correct_cf_wrong
+Run 1/1 pair 1134/1254 SRC_056: original_correct_cf_correct
+Run 1/1 pair 1135/1254 SRC_057: original_wrong_cf_correct
+Run 1/1 pair 1136/1254 SRC_058: original_wrong_cf_wrong
+Run 1/1 pair 1137/1254 SRC_059: original_correct_cf_wrong
+Run 1/1 pair 1138/1254 SRE_034: original_correct_cf_correct
+Run 1/1 pair 1139/1254 SRE_035: original_correct_cf_correct
+Run 1/1 pair 1140/1254 SRE_036: original_correct_cf_wrong
+Run 1/1 pair 1141/1254 SRE_037: original_correct_cf_correct
+Run 1/1 pair 1142/1254 SRE_038: original_wrong_cf_wrong
+Run 1/1 pair 1143/1254 SRE_039: original_correct_cf_correct
+Run 1/1 pair 1144/1254 SRE_040: original_correct_cf_wrong
+Run 1/1 pair 1145/1254 SRE_041: original_wrong_cf_correct
+Run 1/1 pair 1146/1254 SRE_042: original_wrong_cf_wrong
+Run 1/1 pair 1147/1254 SRE_044: original_correct_cf_correct
+Run 1/1 pair 1148/1254 SRE_045: original_wrong_cf_correct
+Run 1/1 pair 1149/1254 SRE_046: original_correct_cf_correct
+Run 1/1 pair 1150/1254 SRE_047: original_correct_cf_correct
+Run 1/1 pair 1151/1254 SRE_048: original_correct_cf_wrong
+Run 1/1 pair 1152/1254 SRE_049: original_correct_cf_wrong
+Run 1/1 pair 1153/1254 SRE_050: original_correct_cf_wrong
+Run 1/1 pair 1154/1254 SRE_051: original_correct_cf_wrong
+Run 1/1 pair 1155/1254 SRE_052: original_correct_cf_correct
+Run 1/1 pair 1156/1254 SRE_053: original_wrong_cf_correct
+Run 1/1 pair 1157/1254 SRP_033: original_correct_cf_correct
+Run 1/1 pair 1158/1254 SRP_034: original_correct_cf_wrong
+Run 1/1 pair 1159/1254 SRP_035: original_correct_cf_correct
+Run 1/1 pair 1160/1254 SRP_036: original_correct_cf_wrong
+Run 1/1 pair 1161/1254 SRP_037: original_correct_cf_wrong
+Run 1/1 pair 1162/1254 SRP_038: original_wrong_cf_correct
+Run 1/1 pair 1163/1254 SRP_039: original_correct_cf_correct
+Run 1/1 pair 1164/1254 SRP_040: original_correct_cf_wrong
+Run 1/1 pair 1165/1254 SRP_041: original_correct_cf_correct
+Run 1/1 pair 1166/1254 SRP_042: original_correct_cf_correct
+Run 1/1 pair 1167/1254 SRP_043: original_correct_cf_wrong
+Run 1/1 pair 1168/1254 SRP_044: original_correct_cf_wrong
+Run 1/1 pair 1169/1254 SRP_045: original_correct_cf_wrong
+Run 1/1 pair 1170/1254 SRP_046: original_correct_cf_correct
+Run 1/1 pair 1171/1254 SRP_047: original_correct_cf_correct
+Run 1/1 pair 1172/1254 SRP_048: original_correct_cf_wrong
+Run 1/1 pair 1173/1254 SRP_049: original_correct_cf_wrong
+Failure id=SRP_050 side=O attempt=1: APITimeoutError: Request timed out. finish_reason=None raw_text=''
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 98, in map_httpcore_exceptions
+    yield
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 242, in handle_request
+    raise exc from None
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 224, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection.py", line 96, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 125, in handle_request
+    raise exc
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 97, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 167, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 200, in _receive_event
+    data = self._network_stream.read(self.READ_NUM_BYTES, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_backends/sync.py", line 125, in read
+    with map_exceptions(exc_map):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_exceptions.py", line 17, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1076, in request
+    response = self._send_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 599, in _send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 578, in _send_with_auth_retry
+    response = super()._send_request(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 999, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 980, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1008, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1043, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1076, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 244, in handle_request
+    with map_httpcore_exceptions():
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 115, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 329, in query_with_retries
+    result = backend.query(pair, side, timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 262, in query
+    response = self.client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1308, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1368, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1094, in request
+    raise APITimeoutError(request=request) from err
+openai.APITimeoutError: Request timed out.
+
+Run 1/1 pair 1174/1254 SRP_050: original_correct_cf_wrong
+Run 1/1 pair 1175/1254 SRP_051: original_correct_cf_wrong
+Run 1/1 pair 1176/1254 SRP_052: original_wrong_cf_wrong
+Run 1/1 pair 1177/1254 SRS_034: original_correct_cf_wrong
+Run 1/1 pair 1178/1254 SRS_035: original_correct_cf_correct
+Failure id=SRS_036 side=O attempt=1: APITimeoutError: Request timed out. finish_reason=None raw_text=''
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 98, in map_httpcore_exceptions
+    yield
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 242, in handle_request
+    raise exc from None
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 224, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection.py", line 96, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 125, in handle_request
+    raise exc
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 97, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 167, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 200, in _receive_event
+    data = self._network_stream.read(self.READ_NUM_BYTES, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_backends/sync.py", line 125, in read
+    with map_exceptions(exc_map):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_exceptions.py", line 17, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1076, in request
+    response = self._send_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 599, in _send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 578, in _send_with_auth_retry
+    response = super()._send_request(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 999, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 980, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1008, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1043, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1076, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 244, in handle_request
+    with map_httpcore_exceptions():
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 115, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 329, in query_with_retries
+    result = backend.query(pair, side, timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 262, in query
+    response = self.client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1308, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1368, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1094, in request
+    raise APITimeoutError(request=request) from err
+openai.APITimeoutError: Request timed out.
+
+Run 1/1 pair 1179/1254 SRS_036: original_correct_cf_wrong
+Run 1/1 pair 1180/1254 SRS_037: original_wrong_cf_correct
+Run 1/1 pair 1181/1254 SRS_038: original_wrong_cf_correct
+Run 1/1 pair 1182/1254 SRS_039: original_correct_cf_correct
+Run 1/1 pair 1183/1254 SRS_040: original_correct_cf_wrong
+Run 1/1 pair 1184/1254 SRS_041: original_correct_cf_correct
+Run 1/1 pair 1185/1254 SRS_042: original_wrong_cf_wrong
+Run 1/1 pair 1186/1254 SRS_043: original_wrong_cf_wrong
+Run 1/1 pair 1187/1254 SRS_044: original_correct_cf_correct
+Failure id=SRS_045 side=O attempt=1: APITimeoutError: Request timed out. finish_reason=None raw_text=''
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 98, in map_httpcore_exceptions
+    yield
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 242, in handle_request
+    raise exc from None
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 224, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection.py", line 96, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 125, in handle_request
+    raise exc
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 97, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 167, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 200, in _receive_event
+    data = self._network_stream.read(self.READ_NUM_BYTES, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_backends/sync.py", line 125, in read
+    with map_exceptions(exc_map):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_exceptions.py", line 17, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1076, in request
+    response = self._send_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 599, in _send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 578, in _send_with_auth_retry
+    response = super()._send_request(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 999, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 980, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1008, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1043, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1076, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 244, in handle_request
+    with map_httpcore_exceptions():
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 115, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 329, in query_with_retries
+    result = backend.query(pair, side, timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 262, in query
+    response = self.client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1308, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1368, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1094, in request
+    raise APITimeoutError(request=request) from err
+openai.APITimeoutError: Request timed out.
+
+Run 1/1 pair 1188/1254 SRS_045: original_correct_cf_correct
+Run 1/1 pair 1189/1254 SRS_046: original_wrong_cf_wrong
+Run 1/1 pair 1190/1254 SRS_047: original_correct_cf_wrong
+Run 1/1 pair 1191/1254 SRS_048: original_correct_cf_wrong
+Run 1/1 pair 1192/1254 SRS_049: original_correct_cf_correct
+Run 1/1 pair 1193/1254 SRS_050: original_correct_cf_wrong
+Run 1/1 pair 1194/1254 SRS_051: original_correct_cf_correct
+Run 1/1 pair 1195/1254 SRS_052: original_wrong_cf_correct
+Run 1/1 pair 1196/1254 SRS_053: original_correct_cf_wrong
+Run 1/1 pair 1197/1254 VOCN_031: original_wrong_cf_wrong
+Run 1/1 pair 1198/1254 VOCN_032: original_wrong_cf_wrong
+Run 1/1 pair 1199/1254 VOCN_033: original_wrong_cf_correct
+Run 1/1 pair 1200/1254 VOCN_034: original_wrong_cf_wrong
+Run 1/1 pair 1201/1254 VOCN_035: original_wrong_cf_correct
+Run 1/1 pair 1202/1254 VOCN_036: original_wrong_cf_wrong
+Run 1/1 pair 1203/1254 VOCN_037: original_correct_cf_wrong
+Run 1/1 pair 1204/1254 VOCN_038: original_wrong_cf_wrong
+Run 1/1 pair 1205/1254 VOCN_039: original_correct_cf_wrong
+Failure id=VOCN_040 side=T attempt=1: invalid_answer_length finish_reason=length raw_text='"? "For pair VOCN_040..."\nWait! Could it be "pair" of objects, or "pair" of images?\nWait! "the physical front of A, the prominent car in the lower'
+Run 1/1 pair 1206/1254 VOCN_040: original_correct_cf_wrong
+Run 1/1 pair 1207/1254 VOCN_042: original_correct_cf_correct
+Failure id=VOCN_043 side=O attempt=1: APITimeoutError: Request timed out. finish_reason=None raw_text=''
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 98, in map_httpcore_exceptions
+    yield
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 242, in handle_request
+    raise exc from None
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 224, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection.py", line 96, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 125, in handle_request
+    raise exc
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 97, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 167, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 200, in _receive_event
+    data = self._network_stream.read(self.READ_NUM_BYTES, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_backends/sync.py", line 125, in read
+    with map_exceptions(exc_map):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_exceptions.py", line 17, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1076, in request
+    response = self._send_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 599, in _send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 578, in _send_with_auth_retry
+    response = super()._send_request(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 999, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 980, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1008, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1043, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1076, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 244, in handle_request
+    with map_httpcore_exceptions():
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 115, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 329, in query_with_retries
+    result = backend.query(pair, side, timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 262, in query
+    response = self.client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1308, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1368, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1094, in request
+    raise APITimeoutError(request=request) from err
+openai.APITimeoutError: Request timed out.
+
+Failure id=VOCN_043 side=T attempt=1: APITimeoutError: Request timed out. finish_reason=None raw_text=''
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 98, in map_httpcore_exceptions
+    yield
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 242, in handle_request
+    raise exc from None
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 224, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection.py", line 96, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 125, in handle_request
+    raise exc
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 97, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 167, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 200, in _receive_event
+    data = self._network_stream.read(self.READ_NUM_BYTES, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_backends/sync.py", line 125, in read
+    with map_exceptions(exc_map):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_exceptions.py", line 17, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1076, in request
+    response = self._send_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 599, in _send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 578, in _send_with_auth_retry
+    response = super()._send_request(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 999, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 980, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1008, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1043, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1076, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 244, in handle_request
+    with map_httpcore_exceptions():
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 115, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 329, in query_with_retries
+    result = backend.query(pair, side, timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 262, in query
+    response = self.client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1308, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1368, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1094, in request
+    raise APITimeoutError(request=request) from err
+openai.APITimeoutError: Request timed out.
+
+Run 1/1 pair 1208/1254 VOCN_043: original_wrong_cf_wrong
+Run 1/1 pair 1209/1254 VOCN_044: original_wrong_cf_wrong
+Failure id=VOCN_045 side=T attempt=1: APITimeoutError: Request timed out. finish_reason=None raw_text=''
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 98, in map_httpcore_exceptions
+    yield
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 242, in handle_request
+    raise exc from None
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection_pool.py", line 224, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/connection.py", line 96, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 125, in handle_request
+    raise exc
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 97, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 167, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_sync/http11.py", line 200, in _receive_event
+    data = self._network_stream.read(self.READ_NUM_BYTES, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_backends/sync.py", line 125, in read
+    with map_exceptions(exc_map):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpcore2/_exceptions.py", line 17, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1076, in request
+    response = self._send_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 599, in _send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_client.py", line 578, in _send_with_auth_retry
+    response = super()._send_request(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 999, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 980, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1008, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1043, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_client.py", line 1076, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 244, in handle_request
+    with map_httpcore_exceptions():
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/httpx2/_transports/default.py", line 115, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 329, in query_with_retries
+    result = backend.query(pair, side, timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/vlm_bias/code/eval.py", line 262, in query
+    response = self.client.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/resources/chat/completions/completions.py", line 1308, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1368, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shermin_rong/miniconda3/envs/bias/lib/python3.11/site-packages/openai/_base_client.py", line 1094, in request
+    raise APITimeoutError(request=request) from err
+openai.APITimeoutError: Request timed out.
+
+Run 1/1 pair 1210/1254 VOCN_045: original_correct_cf_correct
+Run 1/1 pair 1211/1254 VOCN_047: original_correct_cf_correct
+Run 1/1 pair 1212/1254 VOCN_048: original_wrong_cf_wrong
+Run 1/1 pair 1213/1254 VOCN_049: original_wrong_cf_wrong
+Failure id=VOCN_050 side=O attempt=1: invalid_answer_length finish_reason=length raw_text='The green bus in the lower-left region is positioned along the road with its long axis aligned roughly east-west (left to right in the image). Considering standard right-side traffic flow, the orientation of its side mirrors,'
+Run 1/1 pair 1214/1254 VOCN_050: original_wrong_cf_wrong
+Run 1/1 pair 1215/1254 VOP_036: original_correct_cf_wrong
+Run 1/1 pair 1216/1254 VOP_037: original_correct_cf_wrong
+Run 1/1 pair 1217/1254 VOP_038: original_correct_cf_wrong
+Run 1/1 pair 1218/1254 VOP_039: original_correct_cf_wrong
+Run 1/1 pair 1219/1254 VOP_040: original_correct_cf_wrong
+Run 1/1 pair 1220/1254 VOP_041: original_correct_cf_wrong
+Run 1/1 pair 1221/1254 VOP_042: original_correct_cf_wrong
+Run 1/1 pair 1222/1254 VOP_043: original_correct_cf_wrong
+Run 1/1 pair 1223/1254 VOP_044: original_correct_cf_wrong
+Run 1/1 pair 1224/1254 VOP_045: original_correct_cf_wrong
+Run 1/1 pair 1225/1254 VOP_046: original_correct_cf_wrong
+Run 1/1 pair 1226/1254 VOP_047: original_correct_cf_wrong
+Run 1/1 pair 1227/1254 VOP_048: original_correct_cf_wrong
+Run 1/1 pair 1228/1254 VOP_049: original_correct_cf_wrong
+Run 1/1 pair 1229/1254 VOP_050: original_correct_cf_wrong
+Run 1/1 pair 1230/1254 VOP_051: original_correct_cf_wrong
+Run 1/1 pair 1231/1254 VOP_052: original_correct_cf_wrong
+Run 1/1 pair 1232/1254 VOP_053: original_correct_cf_wrong
+Run 1/1 pair 1233/1254 VOP_054: original_correct_cf_wrong
+Run 1/1 pair 1234/1254 VOP_055: original_correct_cf_wrong
+Run 1/1 pair 1235/1254 VOSC_031: original_correct_cf_wrong
+Run 1/1 pair 1236/1254 VOSC_032: original_wrong_cf_wrong
+Run 1/1 pair 1237/1254 VOSC_033: original_correct_cf_wrong
+Run 1/1 pair 1238/1254 VOSC_034: original_wrong_cf_correct
+Run 1/1 pair 1239/1254 VOSC_035: original_correct_cf_wrong
+Run 1/1 pair 1240/1254 VOSC_036: original_wrong_cf_wrong
+Run 1/1 pair 1241/1254 VOSC_037: original_wrong_cf_wrong
+Run 1/1 pair 1242/1254 VOSC_038: original_wrong_cf_wrong
+Run 1/1 pair 1243/1254 VOSC_039: original_correct_cf_wrong
+Run 1/1 pair 1244/1254 VOSC_040: original_wrong_cf_wrong
+Run 1/1 pair 1245/1254 VOSC_041: original_wrong_cf_correct
+Run 1/1 pair 1246/1254 VOSC_042: original_wrong_cf_wrong
+Run 1/1 pair 1247/1254 VOSC_043: original_correct_cf_wrong
+Run 1/1 pair 1248/1254 VOSC_044: original_wrong_cf_wrong
+Run 1/1 pair 1249/1254 VOSC_045: original_correct_cf_wrong
+Run 1/1 pair 1250/1254 VOSC_046: original_wrong_cf_wrong
+Run 1/1 pair 1251/1254 VOSC_047: original_wrong_cf_correct
+Run 1/1 pair 1252/1254 VOSC_048: original_wrong_cf_wrong
+Run 1/1 pair 1253/1254 VOSC_049: original_correct_cf_wrong
+Run 1/1 pair 1254/1254 VOSC_050: original_wrong_cf_wrong
+{
+  "Acc_O": {
+    "value": 0.7667731629392971,
+    "numerator": 960,
+    "denominator": 1252
+  },
+  "Acc_CF": {
+    "value": 0.5023961661341853,
+    "numerator": 629,
+    "denominator": 1252
+  },
+  "PairAcc": {
+    "value": 0.38977635782747605,
+    "numerator": 488,
+    "denominator": 1252
+  },
+  "meanAcc": {
+    "value": 0.6345846645367412,
+    "numerator": 1589,
+    "denominator": 2504
+  },
+  "BR": {
+    "value": 0.43496357960457854,
+    "numerator": 418,
+    "denominator": 961
+  },
+  "LPD": {
+    "value": 0.6982310093652445,
+    "numerator": 671,
+    "denominator": 961
+  },
+  "LBR": {
+    "value": 0.3610822060353798,
+    "numerator": 347,
+    "denominator": 961
+  },
+  "TOR": {
+    "value": 0.46622516556291393,
+    "numerator": 352,
+    "denominator": 755
+  }
+}
+Failure counts: {"O:invalid_answer_length": 1, "CF:invalid_answer_length": 1}
+Saved: /home/shermin_rong/vlm_bias/code/eval_gemini-3.8-flash_20260916_120331
