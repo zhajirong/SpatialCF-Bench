@@ -1,52 +1,0 @@
-Run: evaluation_InternVL3-8B_20260916_104255_093852
-Log: /home/shermin_rong/vlm_bias/code/logs/evaluation_InternVL3-8B_20260916_104255_093852.log
-FlashAttention2 is not installed.
-Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|##5       | 1/4 [00:02<00:06,  2.25s/it]Loading checkpoint shards:  50%|#####     | 2/4 [00:03<00:03,  1.88s/it]Loading checkpoint shards:  75%|#######5  | 3/4 [00:05<00:01,  1.75s/it]Loading checkpoint shards: 100%|##########| 4/4 [00:05<00:00,  1.20s/it]Loading checkpoint shards: 100%|##########| 4/4 [00:05<00:00,  1.46s/it]
-Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
-Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
-Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
-Run 1/1 pair 1/1 DSC_001: original_correct_cf_correct
-{
-  "Acc_O": {
-    "value": 1.0,
-    "numerator": 1,
-    "denominator": 1
-  },
-  "Acc_CF": {
-    "value": 1.0,
-    "numerator": 1,
-    "denominator": 1
-  },
-  "PairAcc": {
-    "value": 1.0,
-    "numerator": 1,
-    "denominator": 1
-  },
-  "meanAcc": {
-    "value": 1.0,
-    "numerator": 2,
-    "denominator": 2
-  },
-  "BR": {
-    "value": 0.0,
-    "numerator": 0,
-    "denominator": 1
-  },
-  "LPD": {
-    "value": 1.0,
-    "numerator": 1,
-    "denominator": 1
-  },
-  "LBR": {
-    "value": 0.0,
-    "numerator": 0,
-    "denominator": 1
-  },
-  "TOR": {
-    "value": 0.0,
-    "numerator": 0,
-    "denominator": 1
-  }
-}
-Failure counts: {}
-Saved: /home/shermin_rong/vlm_bias/results/evaluation_InternVL3-8B_20260916_104255_093852
