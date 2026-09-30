@@ -1,4 +1,4 @@
-# Spatial Bias Benchmark and Mitigation
+# Spatial Bias in VLMs
 
 Paired spatial-bias evaluation, prompt-based mitigation, and LoRA fine-tuning for vision-language models.
 
