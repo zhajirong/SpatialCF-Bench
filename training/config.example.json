@@ -1,0 +1,13 @@
+{
+  "output_root": "<PATH_TO_P4_RUN_DIRECTORY>",
+  "baseline_root": "<PATH_TO_BASELINE_RESULTS>",
+  "images_dir": "<PATH_TO_IMAGE_DIRECTORY>",
+  "model_path": "<PATH_TO_BASE_MODEL>",
+  "allowed_host": "<OPTIONAL_COMPUTE_HOSTNAME>",
+  "seed": 20260920,
+  "demo_ids": [],
+  "split_fractions": {"train": 0.7, "val": 0.1, "test": 0.2},
+  "lora": {"r": 16, "lora_alpha": 32, "lora_dropout": 0.05, "bias": "none"},
+  "train": {"learning_rate": 0.00005, "epochs": 3, "max_sequence_length": 4096},
+  "scheduler": {"poll_seconds": 30, "train_free_mib": 20000}
+}

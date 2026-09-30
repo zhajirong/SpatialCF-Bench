@@ -1,0 +1,40 @@
+experiment:
+  dataset_json: <PATH_TO_PAIRED_DATASET_JSON>
+  images_dir: <PATH_TO_IMAGE_DIRECTORY>
+  runs: 1
+  model_workers: 1
+  timeout_seconds: 120
+  retry_times: 1
+  retry_backoff_base: 1
+  retry_backoff_max: 8
+  dry_run: false
+  logs_dir: ./logs
+  sample_limit: 0
+  seed: 20260930
+
+prompt_template: |
+  Answer the multiple-choice question using the provided input.
+  Question: {question}
+  Options:
+  {options}
+  Reply with exactly one line: ANSWER=<A|B|C|D>
+retry_prompt_template: |
+  Choose the best answer using the provided input.
+  Question: {question}
+  Options:
+  {options}
+  Reply with exactly one line: ANSWER=<A|B|C|D>
+input_context:
+  image: "Inspect the image and answer the question."
+  text: "Use no image; answer from the question and options only."
+
+models:
+  active: hosted_vlm
+  hosted_vlm:
+    provider: openai_compatible
+    model_name: <MODEL_IDENTIFIER>
+    base_url: <OPENAI_COMPATIBLE_API_BASE_URL>
+    api_key_env: VLM_API_KEY
+    max_tokens: 128
+    temperature: 0.0
+    request_extra_body: {}
