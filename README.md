@@ -11,8 +11,6 @@ mitigation/              P0-P4 mitigation inference and validation scripts
 training/                P4 data preparation and LoRA training scripts
 ```
 
-Benchmark data, images, model checkpoints, adapters, and provider credentials are not included. Obtain data and model weights through their approved distribution channels. Replace path placeholders with local paths. Do not commit credentials or private data.
-
 ## Requirements and Installation
 
 Python 3.10 or newer is required. Create an environment and install dependencies:
@@ -112,8 +110,3 @@ python training/training.py --smoke
 python training/training.py
 ```
 
-Do not run both P4 trainers against the same output directory. The InternVL3.5 and Qwen3-VL training paths use model-specific data formatting and runtime dependencies. Training and inference outputs remain local and are excluded from Git.
-
-## Reproducibility
-
-Record the dataset version, model identifier and revision, prompt configuration, decoding settings, code revision, hardware, and API provider/date. Keep all comparisons on identical test IDs. Add the paper citation, code license, and dataset/model license notices before public release.
