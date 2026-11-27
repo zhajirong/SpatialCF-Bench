@@ -106,10 +106,24 @@ python mitigation/train.py --smoke
 python mitigation/train.py
 ```
 
-For the standalone Qwen3-VL trainer, the matching `training/common.py` and `training/prepare.py` files use their own frozen-run schema and require a prepared run directory with `inputs/`, `data/`, a data manifest, and CPU preflight record. Configure `training/config.json` from the example and populate those inputs before running:
+For the standalone Qwen3-VL trainer, the matching `training/common.py` and `training/prepare.py` files use their own frozen-run schema and require a prepared run directory with `inputs/`, `data/`, and a data manifest. Configure `training/config.json` from the example and populate those inputs before running:
 
 ```bash
 python training/training.py --smoke
 python training/training.py
 ```
 
+### Citation
+
+If you find this work helpful, please cite it as:
+
+```bibtex
+@inproceedings{zha2026aircopbench,
+  title={Aircopbench: A benchmark for multi-drone collaborative embodied perception and reasoning},
+  author={Zha, Jirong and Fan, Yuxuan and Zhang, Tianyu and Chen, Geng and Chen, Yingfeng and Gao, Chen and Chen, Xinlei},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume={40},
+  number={2},
+  pages={1507--1515},
+  year={2026}
+}
