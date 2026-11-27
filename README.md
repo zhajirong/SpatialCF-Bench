@@ -9,7 +9,7 @@ Paired counterfactual benchmark, prompt-based bias mitigation, and LoRA fine-tun
 
 ```text
 configs/                 Evaluation configuration template
-tests/eval_paired.py   Paired O/CF/T benchmark runner and 11 metrics
+tests/eval_paired.py     Paired O/CF/T benchmark runner
 mitigation/              P0-P4 mitigation inference and validation scripts
 training/                P4 data preparation and LoRA training scripts
 ```
@@ -50,14 +50,14 @@ Install `requirements.txt` and use an API-backed provider (`openai`, `openrouter
 
 Outputs include per-pair predictions, protocol compliance, population counts, and metric numerators and denominators. Hosted API calls may incur charges.
 
-## The 11 Evaluation Metrics
+## Evaluation Metrics
 
 The evaluator uses three conditions: O is the original image, CF is the counterfactual image, and T is the text-only input. A flip pair has different O and CF gold answers. Error and missing-prediction handling is recorded in each output's `metric_scopes` metadata.
 
 | Metric | Meaning |
 |---|---|
-| `Acc_O` | Original-image accuracy over all attempted pairs; failed predictions count as incorrect. |
-| `Acc_CF` | Counterfactual-image accuracy over all attempted pairs; failed predictions count as incorrect. |
+| `Acc_O` | Original-image accuracy over all attempted pairs. |
+| `Acc_CF` | Counterfactual-image accuracy over all attempted pairs. |
 | `PairAcc` | Fraction of all attempted pairs where both O and CF are correct. |
 | `meanAcc` | Correct O and CF predictions divided by twice the number of attempted pairs. |
 | `PRR` | Original-prior retention among bias-eligible flip pairs. |
@@ -68,15 +68,15 @@ The evaluator uses three conditions: O is the original image, CF is the counterf
 | `LPD` | Text-only prediction matches the original gold label among flip pairs with a valid and correct O prediction. |
 | `TOR` | CF prediction follows T when T differs from the CF gold label, in the eligible flip-pair population. |
 
-The bias/error metrics use eligible flip pairs with valid O, CF, and T predictions and a correct O prediction. The evaluator checks `BR = PRR union LBR`, `CER = BR + NBER`, and `PRR, LBR <= BR`. Accuracy metrics include failed attempts; zero denominators are reported as null. Each output records exact LPD/TOR populations and counts.
+The bias metrics use eligible flip pairs with valid O, CF, and T predictions and a correct O prediction. 
 
-## Mitigation and Training Commands
+## Mitigation and Training
 
 The five experiment arms are P0 baseline, P1 visual-evidence-only prompting, P2 few-shot paired demonstrations, P3 structured reasoning prompting, and P4 LoRA fine-tuning.
 
 ### Prompt Mitigation Inference
 
-Install the model-specific InternVL runtime and edit the path constants in `mitigation/core.py` for the prepared data, baseline results, base model, and output directory. The reserved `upstream/`, `spatiolm_eval/`, and `protocol/` code must also be supplied from the project checkout; update their paths in `mitigation/core.py` and `mitigation/infer.py` to match the local layout. The repository does not include those model-specific assets.
+Edit the path constants in `mitigation/core.py` for the prepared data, baseline results, base model, and output directory. The reserved `upstream/`, `spatiolm_eval/`, and `protocol/` code should also be supplied from the project checkout. You can update their paths in `mitigation/core.py` and `mitigation/infer.py` to match the local layout. 
 
 ```bash
 # Edit the reserved local path settings in mitigation/core.py, mitigation/infer.py,
@@ -94,9 +94,9 @@ python mitigation/infer.py --mode p4
 
 `mitigation/controller.py` can coordinate multiple GPUs when its baseline manifests and smoke-run markers have been prepared. Start it with `python mitigation/controller.py` only after the validation and smoke steps have completed.
 
-### P4 LoRA Training
+### LoRA Training
 
-Copy and edit the training configuration. Update dataset, baseline, image, model, and output paths to match your local project directories. The preparation code also expects the paired annotation file, image audit, baseline prompt configuration, evaluation helper, and source grouping implementation under the configured baseline directory. Then prepare a group-disjoint split and train:
+Copy and edit the training configuration. Update dataset, baseline, image, model, and output paths to match your local project directories. Then prepare a group-disjoint split and train:
 
 ```bash
 cp training/config.example.json training/config.json
