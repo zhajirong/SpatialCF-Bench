@@ -3,7 +3,7 @@
 Paired counterfactual benchmark, prompt-based bias mitigation, and LoRA fine-tuning for vision-language models.
 
 - **Paper**: 
-- **Dataset**: https://huggingface.co/datasets/EasonFan/AirCopBench/tree/main
+- **Dataset**: https://huggingface.co/datasets/JirongZha/SpatialCF-Bench
 
 ## Repository Contents
 
