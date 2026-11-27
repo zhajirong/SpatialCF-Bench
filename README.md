@@ -1,6 +1,9 @@
-# Spatial Bias in VLMs
+# SpatialCF-Bench: An Empirical Study of Spatial Bias in Vision-Language Models via Counterfactuals
 
 Paired spatial-bias evaluation, prompt-based mitigation, and LoRA fine-tuning for vision-language models.
+
+- **Paper**: 
+- **Dataset**: https://huggingface.co/datasets/EasonFan/AirCopBench/tree/main
 
 ## Repository Contents
 
