@@ -2,7 +2,7 @@
 
 Paired counterfactual benchmark, prompt-based bias mitigation, and LoRA fine-tuning for vision-language models.
 
-- **Paper**: 
+- **Paper**: https://arxiv.org/pdf/2611.38120
 - **Dataset**: https://huggingface.co/datasets/JirongZha/SpatialCF-Bench
 
 ## Repository Contents
@@ -118,12 +118,9 @@ python training/training.py
 If you find this work helpful, please cite it as:
 
 ```bibtex
-@inproceedings{zha2026aircopbench,
-  title={Aircopbench: A benchmark for multi-drone collaborative embodied perception and reasoning},
-  author={Zha, Jirong and Fan, Yuxuan and Zhang, Tianyu and Chen, Geng and Chen, Yingfeng and Gao, Chen and Chen, Xinlei},
-  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
-  volume={40},
-  number={2},
-  pages={1507--1515},
+@article{zha2026seeing,
+  title={Seeing or Guessing? An Empirical Study of Spatial Bias in Vision-Language Models via Counterfactuals},
+  author={Zha, Jirong and Zhang, Jiarui and Yu, Yaoshen and Wei, Lesi and Liao, Yanwei and Lu, Feng and Yuan, Chun},
+  journal={arXiv preprint arXiv:2611.38120},
   year={2026}
 }
